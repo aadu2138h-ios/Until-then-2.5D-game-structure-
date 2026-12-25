@@ -1,0 +1,169 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/pause_settings_overlay.gd" id="1_pause"]
+
+[node name="PauseSettingsOverlay" type="Control"]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_pause")
+
+[node name="DimRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.02, 0.025, 0.05, 0.78)
+
+[node name="Panel" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -380.0
+offset_top = -245.0
+offset_right = 380.0
+offset_bottom = 245.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="Panel"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="TopBar" type="HBoxContainer" parent="Panel/VBox"]
+layout_mode = 2
+
+[node name="HeaderLbl" type="Label" parent="Panel/VBox/TopBar"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "PAUSED"
+
+[node name="CloseBtn" type="Button" parent="Panel/VBox/TopBar"]
+layout_mode = 2
+text = "Close [ESC]"
+
+[node name="TabRow" type="HBoxContainer" parent="Panel/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="TabPauseBtn" type="Button" parent="Panel/VBox/TabRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Menu & Save"
+
+[node name="TabSettingsBtn" type="Button" parent="Panel/VBox/TabRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Audio & Display"
+
+[node name="PausePane" type="VBoxContainer" parent="Panel/VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 12
+
+[node name="TopBtns" type="HBoxContainer" parent="Panel/VBox/PausePane"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="ResumeBtn" type="Button" parent="Panel/VBox/PausePane/TopBtns"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Resume"
+
+[node name="MainMenuBtn" type="Button" parent="Panel/VBox/PausePane/TopBtns"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Main Menu"
+
+[node name="QuitBtn" type="Button" parent="Panel/VBox/PausePane/TopBtns"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Quit"
+
+[node name="SlotsScroll" type="ScrollContainer" parent="Panel/VBox/PausePane"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="SlotsBox" type="VBoxContainer" parent="Panel/VBox/PausePane/SlotsScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 10
+
+[node name="StatusLbl" type="Label" parent="Panel/VBox/PausePane"]
+layout_mode = 2
+text = ""
+
+[node name="SettingsPane" type="VBoxContainer" parent="Panel/VBox"]
+visible = false
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 16
+
+[node name="MasterRow" type="HBoxContainer" parent="Panel/VBox/SettingsPane"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="MasterLbl" type="Label" parent="Panel/VBox/SettingsPane/MasterRow"]
+custom_minimum_size = Vector2(180, 0)
+layout_mode = 2
+text = "Master Volume"
+
+[node name="MasterSlider" type="HSlider" parent="Panel/VBox/SettingsPane/MasterRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+min_value = -40.0
+max_value = 6.0
+step = 1.0
+
+[node name="MusicRow" type="HBoxContainer" parent="Panel/VBox/SettingsPane"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="MusicLbl" type="Label" parent="Panel/VBox/SettingsPane/MusicRow"]
+custom_minimum_size = Vector2(180, 0)
+layout_mode = 2
+text = "Music Volume"
+
+[node name="MusicSlider" type="HSlider" parent="Panel/VBox/SettingsPane/MusicRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+min_value = -40.0
+max_value = 6.0
+step = 1.0
+
+[node name="SfxRow" type="HBoxContainer" parent="Panel/VBox/SettingsPane"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="SfxLbl" type="Label" parent="Panel/VBox/SettingsPane/SfxRow"]
+custom_minimum_size = Vector2(180, 0)
+layout_mode = 2
+text = "SFX Volume"
+
+[node name="SfxSlider" type="HSlider" parent="Panel/VBox/SettingsPane/SfxRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+min_value = -40.0
+max_value = 6.0
+step = 1.0
+
+[node name="TogglesRow" type="HBoxContainer" parent="Panel/VBox/SettingsPane"]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="FullscreenCheck" type="CheckButton" parent="Panel/VBox/SettingsPane/TogglesRow"]
+layout_mode = 2
+text = "Fullscreen"
+
+[node name="TouchCheck" type="CheckButton" parent="Panel/VBox/SettingsPane/TogglesRow"]
+layout_mode = 2
+text = "Touch Controls"

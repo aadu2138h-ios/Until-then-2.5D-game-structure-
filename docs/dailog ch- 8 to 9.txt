@@ -1,0 +1,351 @@
+**CHAPTER 8: SHADOWS IN THE HALLWAY**
+
+---
+
+**SCENE 8.1 — THE IMPOSSIBLE CORRIDOR**
+
+**[LOCATION]** Manali’s pitch-black bedroom, immediately after the bedside lamp shatters. Faint shards of glass glint on the floor. The red digital alarm clock on the nightstand is frozen permanently at **2:14**.
+
+**[PLAYABLE CHARACTER]** Manali.
+
+**[UI STATE]** Bottom-left HUD shows **FLASHLIGHT [F]** (flickering slightly at 85% battery) and the **PHONE SIGNAL BAR** humming with a low, jagged green static line.
+
+**[MUSIC & SFX]** Total dead silence for two seconds, broken by the slow, dry *creeeak* of hinges.
+
+*When Manali sweeps her flashlight beam back toward the wardrobe, it stands wide open and completely empty. Her bedroom door—locked solid ten seconds ago—now hangs ajar by three inches, revealing a thin vertical slice of dark hallway.*
+
+**MANALI (Voice tight, breath shallow):** "...Nobody's in here. Just breathe. Get to the front door. Get out onto the street."
+
+**[GAMEPLAY]** Player walks Manali out of her bedroom into the upstairs corridor.
+
+**[ENVIRONMENTAL SHIFT — THE LOOP]**
+*The familiar short hallway of her house is wrong. The wallpaper is damp and peeling, smelling of wet concrete. The stairwell down to the ground floor is gone—replaced by an impossibly long, narrow 2D corridor lined with three identical dark wooden doors on the background wall, and one heavy iron-bolted **BASEMENT/BACK DOOR** at the far right end.*
+
+*If the player walks all the way left, the screen subtly fades and loops Manali seamlessly back onto the right side of her bedroom doorway.*
+
+**MANALI (Stopping dead, flashlight trembling):** "Wait. The stairs were right here. Why am I back at my room?"
+
+**[MANDATORY INSPECTION — THE HEAVY END DOOR]**
+*At the far right of the corridor stands a dark, rain-warped wooden door sealed by **THREE HEAVY BRASS DEADBOLTS**, each glowing faintly when the flashlight passes over it. Scratched deeply into the wood between the bolts are two jagged words: **CLOSED DOOR**.*
+
+> **[UI PROMPT — PUZZLE OBJECTIVE]** *The hallway is looping. Three deadbolts hold the exit shut. Follow the static inside the rooms to break the locks.*
+
+*Just as Manali steps back from the door, her flashlight catches the tall decorative wall mirror mounted beside it.*
+
+**[SCARE BEAT — THE MIRROR]**
+*In the real corridor, Manali stands completely alone. Inside the mirror's reflection, the pale, rain-soaked apparition of **AADARSH** stands ten feet behind her—head tilted slightly, dark hoodie dripping water onto the floorboards. He does not lunge. Slowly, he raises one pale hand and points straight at **DOOR 1**.*
+
+*Manali whips around. The hallway behind her is empty—except for a single wet, muddy sneaker print on the floor directly in front of Door 1.*
+
+---
+
+**SCENE 8.2 — DEADBOLT 1: NOISE & CROWD (DOOR 1)**
+
+**[LOCATION]** Stepping through Door 1 does not lead to the guest room. It opens into a warped, pitch-black fusion of **Manali’s living room and the Chapter 1 evening market**.
+
+**[VISUALS]** Warm amber string lights hang crookedly from the living room ceiling fan, flickering sickly yellow. Dozens of motionless, faceless shadow-mannequins crowd the sofa, dining chairs, and rug, all turned silently toward Manali.
+
+**[AUDIO]** Muffled, overlapping market chatter erupts the moment Manali crosses the threshold—sharp, suffocating whispers layered over an old tabletop radio screeching static.
+
+> **[UI ALERT — PHONE STATIC SPIKING]**
+> *Proximity distortion active. Screen edges darken like Aadarsh’s old anxiety vignette.*
+
+**MANALI (Clenching her jaw, stepping carefully between the silhouettes):** "What is this... why does it sound so loud in here?"
+
+**[GAMEPLAY — MEMORY PUZZLE 1]**
+*As Manali walks between the faceless figures, their heads slowly swivel to track her flashlight beam. Moving too fast causes the crowd whispers to swell into an ear-piercing screech that pushes her back toward the door.*
+
+* **OBJECT 1 — LIVING ROOM COFFEE TABLE:** Sixteen cracked wristwatches tick wildly out of sync beside an overturned paper cone of roasted peanuts.
+**MANALI (Whispering, recognition hitting hard):** "The market stall... he talked about those stupid watches for twenty minutes..."
+* **OBJECT 2 — THE SCREECHING RADIO (FAR CORNER):** Beside the radio sits a warped park bench fused straight into her living room wall. Taped to the radio dial is a faded purple **Torn Bus Ticket**—the words *"Don't spam"* smeared like wet ink.
+
+> **[PLAYER ACTION — SOLVE THE MEMORY]**
+> *Manali must tune the radio dial left/right until the harsh crowd static drops out and a tiny snippet of warm lo-fi guitar plays cleanly for two seconds.*
+
+**[AUDIO TRIGGER]** The moment the frequency locks in, a clear echo of Aadarsh’s laugh from Chapter 1 rings softly out of the speaker:
+**ECHO (AADARSH):** *"A tracking chip in my molar? You didn't even blink!"*
+
+*Instantly, every faceless shadow in the room vanishes into thin grey smoke. The string lights snap off.*
+
+**[SFX]** Out in the corridor, a loud metallic **CLACK-THUNK** echoes—**Deadbolt 1 slides open.**
+
+*On the empty bench sits a damp, cold brass tag reading **50**. Manali exhales shakily and steps back into the corridor.*
+
+---
+
+**SCENE 8.3 — DEADBOLT 2: BEHIND CLOSED WALLS (DOOR 2)**
+
+**[LOCATION]** Door 2 opens onto a narrow, dimly lit hallway mimicking Manali’s childhood corridor—ending at her parents’ closed bedroom door.
+
+**[AUDIO]** Before she even takes two steps, the floorboards vibrate. From behind the closed door ahead comes the deafening, distorted echo from Chapter 3: **furious male shouting, the sharp CRASH of shattering plates, and a woman's choked sob.**
+
+**[SPRITE EVENT]** Manali’s movement speed drops automatically. Her shoulders hunch; her sprite instinctively lifts one hand toward her ear.
+
+**MANALI (Breath hitching, reverting instantly to childhood instinct):** "No. No, I'm not going in there. One. Two. Three. Four..."
+
+> **[PLAYER CHOICE — BREAKING THE CYCLE]**
+> **1.** *(Cover ears and back out of the room.)* — *If chosen, the door slams shut, the shouting doubles in volume, and Manali loops right back into the corridor with Deadbolt 2 still locked.*
+> **2.** *(Drop your hand, raise the flashlight, and walk straight toward the shouting.)* — *Advances the puzzle.*
+
+**[IF CHOICE 2 — STEPPING INTO THE NOISE]**
+*Every step toward the rattling door shakes the 2D camera. The shouting overlaps with her own cold voice from Chapter 5: *"Close the door. Close the door. Close the door."* Manali forces her hand onto the freezing brass knob and throws it open.*
+
+**[VISUAL SHIFT]**
+*The screaming cuts to absolute, breathless silence.*
+
+*Behind the door is not her parents’ bedroom. It is the **concrete rooftop terrace from Chapter 3** under an endless, pitch-black starless void. Rain falls upward in slow motion. Resting face-up on the concrete parapet is Aadarsh’s glowing smartphone flashlight, casting a soft white circle on the ledge.*
+
+**[INTERACTION — THE PHONE ON THE LEDGE]**
+*Player walks Manali over to the parapet and presses [E].*
+
+*A warped audio clip plays softly from the phone’s speaker—Aadarsh’s quiet, steady voice from the blackout night:*
+**ECHO (AADARSH):** *"Loving someone isn't supposed to feel like surviving a war... I'll just sit outside your door until you feel safe."*
+
+*Manali’s sprite lowers her flashlight. For three full seconds, she just stares at the glowing phone on the concrete.*
+
+**MANALI (Voice cracking, barely audible):** "...You promised you wouldn't make me regret telling you. Then why did you leave?"
+
+*A sudden cold gust sweeps across the terrace. The flashlight beam flickers—and illuminated briefly on the dark brick stairwell wall across the roof, wet red rain traces a strange geometric shape: a **diamond intersected by two parallel rail lines**.*
+
+**[SFX]** **CLACK-THUNK.** **Deadbolt 2 slides open.**
+
+---
+
+**SCENE 8.4 — DEADBOLT 3: THE THING IN THE CORRIDOR (DOOR 3 & CHASE)**
+
+**[LOCATION]** Back in the main looping corridor. Only one deadbolt remains on the exit door. Door 3 now stands cracked open—spilling thick, freezing white **underpass fog** straight across the wooden hallway floorboards.
+
+**[MUSIC & SFX]** A low, guttural cello drone builds. The Phone Static Bar spikes straight into crimson red.
+
+**[GAMEPLAY — THE FINAL LOCK & SURVIVAL BEAT]**
+*Manali steps toward Door 3. Before she reaches it, every lightbulb along the ceiling bursts one by one from left to right—plunging the corridor into pitch darkness except for her narrow flashlight cone.*
+
+*Out of Door 3’s fog steps the wet, shadowy silhouette of **AADARSH**. This time, the distortion is terrifying—his figure flickers like a corrupted VHS tape, dripping black rainwater, cellular static shrieking from his open mouth whenever the flashlight hits him directly.*
+
+**MANALI (Gasping, stumbling backward):** "Stay back! Stay away from me!"
+
+> **[UI PROMPT — RUN!]** *Hold [SHIFT] to sprint right toward the Exit Door!*
+
+**[CHASE SEQUENCE]**
+*The corridor stretches wildly as Manali sprints right. Behind her, the flickering apparition glides closer through the fog—not running, simply blinking forward ten feet every time the static bursts. Locked doors slam shut along the left wall as she passes them.*
+
+*Manali hits the **HEAVY EXIT DOOR** at the end of the hall and yanks violently on the handle. Deadbolt 3 is still jammed tight!*
+
+**MANALI (Pounding the wood with her fist, tears streaming freely now):** "Open! Please, open! I'm sorry—okay?! I'm sorry I lied, I'm sorry I said 50-50, just let me out!"
+
+*Her flashlight battery flickers dead. Total darkness.*
+
+*The deafening static stops right behind her shoulder. Freezing cold air brushes the back of her neck.*
+
+*Manali squeezes her eyes shut, pressing her back flat against the wood, bracing for an attack.*
+
+*Nothing touches her.*
+
+*Instead, right beside her ear, a pale, trembling hand reaches past her shoulder—not toward her throat, but onto the small **frosted glass pane** of the locked door. A single fingertip drags slowly across the fogged glass, leaving clear wet lines before fading away.*
+
+**[SFX]** *CLACK.* **Deadbolt 3 unlocks by itself.**
+
+*A blinding wash of cold, pale morning light floods through the glass pane, burning away the fog and the impossible corridor in an instant.*
+
+---
+
+**SCENE 8.5 — COLD DAWN**
+
+**[LOCATION]** Manali’s real back porch and narrow residential lane. 6:15 AM. Overcast, pale grey morning sky.
+
+*Manali stumbles forward out the open door onto the damp concrete steps, gasping for air, clutching her chest. She spins around to stare back into her house.*
+
+*Inside, everything is completely normal. Dry floors. Intact bedroom lamp upstairs. Quiet dining table. No fog. No mannequins.*
+
+*Except—when Manali looks down at the frosted glass of the back door she just ran through, condensed in morning dew on the inside pane, sits a freshly traced **diamond-and-rail symbol**—and beside the threshold lies a single damp smear of dark grey mud.*
+
+**MANALI (Whispering, heart pounding):** "He wasn't trying to hurt me... he was trying to push me out."
+
+*She pulls her oversized jacket tight around her shoulders, grabs her keys from the hook inside the door, and sets off fast down the grey lane toward Akshu’s apartment.*
+
+**[FADE TO BLACK — END OF CHAPTER 8]**
+
+---
+
+---
+
+**CHAPTER 9: TWO VOICES**
+
+---
+
+**SCENE 9.1 — CRACKS IN THE ARMOR**
+
+**[LOCATION]** Akshu’s cozy, cluttered second-floor apartment. 4:30 PM. Heavy dark storm clouds press against the balcony window, turning the living room a bruised purple-grey. Thunder rumbles distantly.
+
+**[PLAYABLE CHARACTER]** Manali.
+
+**[MUSIC & SFX]** Low pattering rain begins against the window glass. No music yet—just quiet domestic stillness that feels unbearably heavy.
+
+*Akshu opens the front door and freezes at the sight of Manali standing on the doormat—hair damp, dark bruises of sleeplessness under her eyes, fingers gripping her jacket sleeves so hard her knuckles are white.*
+
+**AKSHU (Instantly dropping her guarded expression):** "Manali? God, you look like you haven't slept in a week. Come inside, it's about to pour."
+
+*Manali steps in silently. Akshu shuts the door, clicks the chain, and fetches a dry towel and two mugs of tea from the kitchen. Manali doesn't sit on the sofa; she stands rigidly near the bookshelf, staring at the rain-streaked glass.*
+
+**AKSHU (Setting a mug down gently):** "Drink something warm. You're shaking."
+
+**MANALI (Trying to sound flat, failing as her voice cracks):** "I'm fine. I just... needed to ask you something. Yesterday at the memorial, you said there was something you needed to tell me about the night he died."
+
+*Akshu pauses, her fingers tightening around her own mug. She looks down at the floorboards.*
+
+**MANALI (Stepping closer, voice rising with frayed desperation):** "Akshu, something happened at my house last night. I know how this sounds—I swear I'm not losing my mind—but my doors locked by themselves. His disconnected number called me at 2:14 in the morning. It played my own voice back at me. And I saw... I saw him pointing at the door."
+
+*Akshu looks up slowly, her eyes wide—not with mockery, but with sudden, terrible dread.*
+
+**AKSHU (Whispering):** "Manali... sit down. Please."
+
+**MANALI:** "Don't tell me to calm down! Just tell me what you know!"
+
+---
+
+**SCENE 9.2 — THE CONFESSION**
+
+**[CAMERA]** Pulls into a tight two-shot across the small wooden coffee table. Rain streaks heavily down the window behind them.
+
+**[MUSIC]** Thin, aching solo piano enters—playing softly beneath the storm.
+
+**AKSHU (Voice trembling, eyes filling with tears):** "The night Aadarsh died... right after you hung up on him and told him you were 'closing the door'... I couldn't take it anymore."
+
+*Manali goes completely still.*
+
+**MANALI:** "...What did you do, Akshu?"
+
+**AKSHU:** "I texted him to meet me by the bench on Station Road at quarter to eleven. I thought—God, I thought if he knew the truth, he wouldn't think you hated him. I didn't know what else to do, Manali! You were calling me every night at 2 AM sobbing until you choked, and then turning around and acting like ice to his face!"
+
+**MANALI (Voice dropping to a horrified whisper):** "You told him."
+
+**AKSHU (Tears spilling over):** "I told him you cried every night because you actually loved him—and that you were terrified because of your dad. And... I told him Krutik came back."
+
+*The room goes dead silent except for the hammering rain outside.*
+
+*Manali steps back half a pace, her legs hitting the edge of the sofa as she sinks down weakly. The entire night clicks into horrifying focus in her head.*
+
+**MANALI (Staring blankly at the floor):** "He... he knew about Krutik? He knew I was lying to him when I said there was no future?"
+
+**AKSHU (Sobbing softly, covering her face):** "He didn't even yell, Manali. He just stood under the lamppost looking like somebody hollowed him out. He said *'at least someone was honest with me'*, told me to get home safe... and walked toward the underpass instead of going home. Three hours later, he was dead. It's my fault. If I had just kept my mouth shut—"
+
+> **[PLAYER CHOICE — MANALI’S RESPONSE]**
+> **1.** *"You had no right to tell him! That was mine to hide!"* *(Lash out / Deflect guilt)*
+> **2.** *"It wasn't your fault, Akshu. I'm the one who locked him out."* *(Armor finally breaking)*
+> **3.** *(Stare silently at your trembling hands.)* *(Shock / Collapse)*
+
+**[IF CHOICE 1]**
+**MANALI (Standing up sharply, voice shaking with misplaced rage):** "You had no right! I trusted you! I called you because I couldn't fall apart in front of anyone else, and you handed all of it to him?!"
+**AKSHU (Looking up, heartbroken):** "I did it because you were both drowning, Manali! Because you never once told the only guy who actually saw past your walls that you cared!"
+*Manali opens her mouth to snap back—and the anger collapses instantly into a ragged, choked gasp. She drops back onto the couch, pressing both palms hard against her eyes.*
+
+**[IF CHOICE 2]**
+**MANALI (Voice breaking completely, hot tears finally falling unchecked in front of someone else):** "Stop saying it's your fault. You didn't lie to him. You didn't hide Krutik behind a '50-50' excuse because you were too cowardly to let someone love you. I did that. He walked into that fog because of me."
+*Akshu moves across the table and pulls Manali awkwardly into her shoulder. For the first time in her life, Manali doesn't push away or count to a hundred—she just shakes silently.*
+
+**[IF CHOICE 3]**
+*Manali stares at her shaking palms on her knees. One tear drops onto her dark sleeve, then another, then a third. She doesn't wipe them away.*
+**MANALI (Hollow, broken):** "He told me he'd sit outside the door until I felt safe. And I didn't even open it once..."
+
+---
+
+**SCENE 9.3 — WHAT THE POLICE OVERLOOKED (THE TWIST)**
+
+**[SCENE TRANSITION]** After a heavy beat of silence, Akshu wipes her face on her sleeve, stands up quickly, and crosses to her wooden study desk. She unlocks the bottom drawer and pulls out a small, slightly crumpled **brown paper envelope**.
+
+**AKSHU (Voice steadying, urgent):** "Wait. Manali—there's something else. Something I didn't tell the police because they already closed the report before I could even finish speaking."
+
+*She sits back down beside Manali and slides the envelope across the table.*
+
+> **[UI PROMPT]** *Press [E] to inspect the envelope.*
+
+**AKSHU:** "The morning after they found him... I couldn't stop blaming myself, so I walked down near the construction lane beside the underpass before the cleanup crew arrived. The police taped off the main concrete drop-off where they said he slipped, right? They never bothered checking twenty yards back inside the rusted tin alley."
+
+*Manali pulls two items from the envelope. A full-screen **2D FORENSIC INSERT** opens.*
+
+* **ITEM 1 — A TORN, BLOOD-SMUDGED NOTEBOOK PAGE:**
+Ripped violently along the top spiral edge, stained along the lower corner with dried rust-brown blood. Written in Aadarsh’s frantic, unmistakable slanted handwriting:
+* A hand-sketched **diamond intersected by two rail lines** *(the exact symbol traced on Manali's door glass in Chapter 8)*.
+* Partial license digits: **...04-819**.
+* Two hasty lines underneath: **"GREY VAN — CONDEMNED LANE — SAME AS FLYER."**
+
+
+* **ITEM 2 — A SPARE BRASS KEY:**
+Snapped off a cheap metal keychain ring, scratched along the bow, tucked neatly with a small folded label from Aadarsh’s desk tag: **SPARE — ROOF / TERRACE SHED**.
+
+**[AUDIO HIT]** A sharp, chilling low synth note slams in as Manali’s eyes lock onto the sketched symbol.
+
+**MANALI (Breath catching sharply):** "Wait... no. No way."
+
+**AKSHU:** "What is it? Do you recognize that drawing?"
+
+**MANALI (Standing up slowly, staring down at the blood-stained paper):** "I saw this exact symbol last night. Twice. On the wall in my nightmare... and fogged onto my back door glass when the lock opened."
+
+**AKSHU (Chills visibly running down her arms):** "Manali... look at the blood on the edge of the page. Look at what he wrote. Aadarsh didn't wander out there and trip because he was depressed."
+
+**MANALI (Her voice dropping—the panicked confusion hardening into cold, sharp clarity):** "He went down that alley because he's too curious for his own good. He saw something he wasn't supposed to see... he tried to write it down..."
+
+*She looks up at Akshu, eyes locked and intensely focused.*
+
+**MANALI:** "Somebody killed him, Akshu. And made it look like an accident."
+
+> **[UI NOTIFICATION — MURDER BOARD UNLOCKED]**
+> *New Evidence Added: **Blood-Smudged Notebook Page (04-819 / Rail-Diamond Symbol)** & **Aadarsh’s Spare Key**. Press [TAB] anytime to review clues.*
+
+**AKSHU (Grabbing Manali’s wrist in alarm):** "Manali, wait—where are you going?! If somebody actually murdered him, we have to take this straight to the police station!"
+
+**MANALI (Carefully folding the notebook page into her inner jacket pocket):** "The same police who closed his file in twelve hours without checking twenty feet past the crime tape? Without proof—without his phone or whoever owns that van—they'll just call it a prank or say I'm hysterical."
+
+**AKSHU:** "Then at least stay here tonight! Look at the storm outside, it's already pitch dark!"
+
+**MANALI (Pulling her hood up, glancing at her phone screen):** "I need to clear my head first. And... I need to talk to Krutik. I can't carry this alone anymore. Lock your door after I leave, okay?"
+
+*Akshu watches helplessly as Manali slips out into the stairwell.*
+
+---
+
+**SCENE 9.4 — HEAVY FOOTSTEPS IN THE RAIN (THE STORMY SHORTCUT)**
+
+**[LOCATION]** A narrow, poorly lit pedestrian shortcut behind the local transit bazaar leading back toward Manali’s neighborhood. 7:15 PM. Torrential rain slashes diagonally across the 2D frame. Puddles ripple violently beneath flickering pale blue streetlamps.
+
+**[PLAYABLE CHARACTER]** Manali.
+
+**[MUSIC & SFX]** Roaring downpour, gusting wind, distant rolling thunder.
+
+**[GAMEPLAY]** Player walks Manali left-to-right along the flooded alleyway. Halfway past a row of shuttered metal garages, her **PHONE SIGNAL BAR** suddenly crackles—not the wild, shrieking red static of the house loop, but a low, steady, pulsing amber hum.
+
+**MANALI (Stopping, glancing back over her shoulder):** "Not again... Aadarsh? Are you there?"
+
+*She holds still. The rain pours down.*
+
+**[AUDIO SHIFT — NEW HORROR CUE]**
+*Beneath the hiss of the storm, twenty yards back down the dark alley, comes a sound completely unlike anything from Chapter 8:*
+
+**[SFX]** *SPLASH... THUD. SPLASH... THUD.*
+
+*Heavy, measured, **living** work-boot footsteps sloshing steadily through the deep puddles.*
+
+*Manali’s flashlight beam snaps backward down the lane.*
+
+*Empty rain. Just wet asphalt and overflowing drainpipes.*
+
+*She walks faster—nearly jogging toward the lit main road ahead.*
+
+**[SFX]** *SPLASH... THUD. SPLASH... THUD.*
+*The footsteps speed up slightly to match her exact pace—staying deliberately just outside the reach of her flashlight beam.*
+
+**[LIGHTNING FLASH]**
+*A blinding crack of white lightning splits the sky for a single split second, illuminating the entire length of the alley behind Manali.*
+
+*Forty feet back, standing completely motionless beside a rusted dumpster, is a **tall, broad-shouldered figure in a dripping dark rain-slicked maintenance coat**—solid, breathing, casting a real black shadow across the wet pavement. On the chest pocket of the coat sits a faded **diamond-and-rail patch**.*
+
+*Thunder detonates overhead. The darkness snaps back.*
+
+*When Manali spins her flashlight onto the dumpster a second later, the spot is empty—except for ripples spreading outward across the deep puddle where a heavy boot just lifted away.*
+
+**MANALI (Breathing violently, breaking into a full sprint toward the main street lights):** "That wasn't a ghost... oh god, that wasn't a ghost!"
+
+*She bursts out onto the busy wet road, gasping beneath a glowing bus shelter awning, clutching the blood-stained notebook page tight inside her coat pocket as the screen cuts sharply to black.*
+
+**[END OF CHAPTER 9]**
+

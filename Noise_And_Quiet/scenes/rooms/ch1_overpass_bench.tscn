@@ -1,0 +1,242 @@
+[gd_scene load_steps=16 format=3]
+
+[ext_resource type="Script" path="res://scripts/rooms/ch1_overpass_bench.gd" id="1_room"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/dusk_sky.png" id="2_sky"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/overpass_view.png" id="3_view"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/foreground_wires.png" id="4_wires"]
+[ext_resource type="Texture2D" path="res://assets/sprites/props/park_bench.png" id="5_bench"]
+[ext_resource type="Texture2D" path="res://assets/sprites/props/street_lamp.png" id="6_lamp"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui/bus_ticket_icon.png" id="7_ticket"]
+[ext_resource type="Texture2D" path="res://assets/sprites/vfx/radial_light.png" id="8_light"]
+[ext_resource type="Script" path="res://scripts/core/npc_actor.gd" id="9_npc"]
+[ext_resource type="Script" path="res://scripts/core/interactable_area.gd" id="10_interact"]
+[ext_resource type="Script" path="res://scripts/core/walk_trigger_area.gd" id="11_trigger"]
+[ext_resource type="PackedScene" path="res://scenes/core/player.tscn" id="12_player"]
+[ext_resource type="Script" path="res://scripts/core/cinematic_camera.gd" id="13_cam"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud_overlay.tscn" id="14_hud"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_floor"]
+size = Vector2(760, 40)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_int"]
+size = Vector2(44, 52)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_trig"]
+size = Vector2(24, 96)
+
+[node name="OverpassRoom" type="Node2D"]
+script = ExtResource("1_room")
+
+[node name="BgParallax" type="ParallaxBackground" parent="."]
+layer = -100
+
+[node name="SkyLayer" type="ParallaxLayer" parent="BgParallax"]
+motion_scale = Vector2(0, 0)
+motion_mirroring = Vector2(480, 0)
+
+[node name="SkySprite" type="Sprite2D" parent="BgParallax/SkyLayer"]
+texture_filter = 1
+texture = ExtResource("2_sky")
+centered = false
+
+[node name="ViewLayer" type="ParallaxLayer" parent="BgParallax"]
+motion_scale = Vector2(0.14, 0)
+motion_mirroring = Vector2(480, 0)
+
+[node name="ViewSprite" type="Sprite2D" parent="BgParallax/ViewLayer"]
+texture_filter = 1
+texture = ExtResource("3_view")
+centered = false
+
+[node name="RoomLighting" type="CanvasModulate" parent="." groups=["room_lighting"]]
+color = Color(0.86, 0.78, 0.82, 1)
+
+[node name="GroundBody" type="StaticBody2D" parent="."]
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="GroundBody"]
+position = Vector2(360, 252)
+shape = SubResource("RectangleShape2D_floor")
+
+[node name="GroundExtension" type="ColorRect" parent="."]
+offset_left = -64.0
+offset_top = 266.0
+offset_right = 784.0
+offset_bottom = 336.0
+color = Color(0.16, 0.125, 0.155, 1)
+
+[node name="GroundTiles" type="Node2D" parent="."]
+
+[node name="RailingTiles" type="Node2D" parent="."]
+z_index = 1
+
+[node name="StairsDecor" type="Node2D" parent="."]
+z_index = 1
+
+[node name="Step1" type="ColorRect" parent="StairsDecor"]
+offset_left = 640.0
+offset_top = 222.0
+offset_right = 666.0
+offset_bottom = 270.0
+color = Color(0.26, 0.21, 0.25, 1)
+
+[node name="Step2" type="ColorRect" parent="StairsDecor"]
+offset_left = 666.0
+offset_top = 232.0
+offset_right = 692.0
+offset_bottom = 270.0
+color = Color(0.2, 0.16, 0.21, 1)
+
+[node name="Step3" type="ColorRect" parent="StairsDecor"]
+offset_left = 692.0
+offset_top = 244.0
+offset_right = 720.0
+offset_bottom = 270.0
+color = Color(0.14, 0.11, 0.16, 1)
+
+[node name="StairRail" type="ColorRect" parent="StairsDecor"]
+offset_left = 638.0
+offset_top = 195.0
+offset_right = 642.0
+offset_bottom = 224.0
+color = Color(0.21, 0.19, 0.28, 1)
+
+[node name="StreetLamp" type="Sprite2D" parent="."]
+texture_filter = 1
+z_index = 1
+position = Vector2(262, 105)
+texture = ExtResource("6_lamp")
+centered = false
+
+[node name="ParkBench" type="Sprite2D" parent="."]
+texture_filter = 1
+z_index = 1
+position = Vector2(308, 197)
+texture = ExtResource("5_bench")
+centered = false
+
+[node name="BenchTicketVisual" type="Sprite2D" parent="."]
+visible = false
+texture_filter = 1
+z_index = 3
+position = Vector2(342, 215)
+scale = Vector2(0.55, 0.55)
+texture = ExtResource("7_ticket")
+
+[node name="LampLight" type="PointLight2D" parent="."]
+position = Vector2(298, 148)
+color = Color(1, 0.82, 0.48, 1)
+energy = 1.35
+texture = ExtResource("8_light")
+texture_scale = 2.8
+
+[node name="Manali" type="Node2D" parent="."]
+z_index = 2
+position = Vector2(356, 232)
+script = ExtResource("9_npc")
+character_id = "manali"
+initial_anim = "sit_peanut"
+initial_facing = 1
+
+[node name="Bystander1" type="Node2D" parent="."]
+visible = false
+z_index = 2
+position = Vector2(28, 232)
+script = ExtResource("9_npc")
+character_id = "bystander"
+initial_anim = "idle"
+initial_facing = 1
+
+[node name="Bystander2" type="Node2D" parent="."]
+visible = false
+z_index = 2
+position = Vector2(54, 232)
+script = ExtResource("9_npc")
+character_id = "bystander"
+initial_anim = "idle"
+initial_facing = 1
+
+[node name="Interactables" type="Node2D" parent="."]
+
+[node name="RailingInteract" type="Area2D" parent="Interactables"]
+position = Vector2(180, 232)
+script = ExtResource("10_interact")
+prompt_label = "Overpass View"
+event_id = "ch1_overpass_railing"
+once_flag = "ch1_inspected_overpass_view"
+glint_offset = Vector2(0, -34)
+prompt_offset = Vector2(0, -52)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Interactables/RailingInteract"]
+position = Vector2(0, -24)
+shape = SubResource("RectangleShape2D_int")
+
+[node name="BenchAfterInteract" type="Area2D" parent="Interactables"]
+position = Vector2(340, 232)
+script = ExtResource("10_interact")
+prompt_label = "Empty Bench"
+event_id = "ch1_overpass_bench_after"
+once_flag = "ch1_inspected_bench_after"
+glint_offset = Vector2(0, -24)
+prompt_offset = Vector2(0, -44)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Interactables/BenchAfterInteract"]
+position = Vector2(0, -22)
+shape = SubResource("RectangleShape2D_int")
+
+[node name="Triggers" type="Node2D" parent="."]
+
+[node name="FirstContactTrigger" type="Area2D" parent="Triggers"]
+position = Vector2(278, 212)
+script = ExtResource("11_trigger")
+event_id = "ch1_overpass_first_contact"
+once_flag = "ch1_met_manali"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Triggers/FirstContactTrigger"]
+shape = SubResource("RectangleShape2D_trig")
+
+[node name="StairsExitTrigger" type="Area2D" parent="Triggers"]
+position = Vector2(655, 212)
+script = ExtResource("11_trigger")
+event_id = "ch1_overpass_stairs_exit"
+once_flag = "ch1_overpass_exited"
+required_flag = "ch1_met_manali"
+blocked_event_id = "ch1_overpass_stairs_blocked"
+push_back_dx = -24.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Triggers/StairsExitTrigger"]
+shape = SubResource("RectangleShape2D_trig")
+
+[node name="Player" parent="." instance=ExtResource("12_player")]
+z_index = 3
+position = Vector2(114, 232)
+min_x = 40.0
+max_x = 685.0
+
+[node name="DriftingLeaves" type="Node2D" parent="."]
+z_index = 4
+
+[node name="CinematicCamera" type="Camera2D" parent="."]
+script = ExtResource("13_cam")
+left_limit = 0
+right_limit = 720
+top_limit = 0
+bottom_limit = 320
+follow_y = 135.0
+
+[node name="FgParallax" type="ParallaxBackground" parent="."]
+layer = 2
+
+[node name="WiresLayer" type="ParallaxLayer" parent="FgParallax"]
+motion_scale = Vector2(1.14, 0)
+motion_mirroring = Vector2(480, 0)
+
+[node name="WiresSprite" type="Sprite2D" parent="FgParallax/WiresLayer"]
+texture_filter = 1
+texture = ExtResource("4_wires")
+centered = false
+
+[node name="HudOverlay" parent="." instance=ExtResource("14_hud")]
+
+[connection signal="draw" from="DriftingLeaves" to="." method="_on_drifting_leaves_draw"]

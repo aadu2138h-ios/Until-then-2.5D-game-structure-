@@ -1,0 +1,168 @@
+# Game Design Document: *Fifty-Fifty (The Closed Door)*
+
+*(Working Title — 2D Psychological Horror & Murder Mystery)*
+
+## 1. High-Level Concept
+
+| Element | Specification |
+| --- | --- |
+| **Genre** | 2D Psychological Horror / Thriller / Murder Mystery |
+| **Perspective & Style** | Top-down 2D pixel art or hand-drawn dark indie aesthetic (similar to *Detention*, *Omori*, or *Signalis*) |
+| **Structure** | 15 Chapters across 3 Acts (~6–8 hours of gameplay) |
+| **Playable Protagonists** | **Act I (Ch. 1–6):** Aadarsh → **Acts II & III (Ch. 7–15):** Manali |
+| **Core Themes** | Unspoken love, emotional walls built by childhood trauma, betrayal, grief, and uncovering a buried murder |
+
+**The Narrative Hook:** What starts as a grounded, bittersweet story about a deeply devoted guy and an emotionally guarded girl shatters when mixed signals, a secret ex, and a sudden death collide. When Aadarsh dies under suspicious circumstances, control shifts to Manali—trapping her between haunting visions of the boy she pushed away and a very real killer hiding in the dark.
+
+---
+
+## 2. Character Profiles
+
+| Character | Role | Personality & Key Traits | Narrative Arc |
+| --- | --- | --- | --- |
+| **Aadarsh** | Protagonist (Ch. 1–6) | Confident in one-on-one talks, talkative, fiercely curious, deeply devoted to Manali. Suffers from mild social anxiety in crowded public spaces. | Falls completely for Manali’s hidden warmth. Devastated when she closes the door on him, his restless curiosity during his lowest night leads him straight into a fatal murder trap. |
+| **Manali** | Protagonist (Ch. 7–15) | Appears cold-hearted and detached; hides her love behind sarcasm and distance. Has sudden chaotic, funny bursts that disarm Aadarsh. Gives painful mixed signals. | Shaped by watching her father abuse her mother, she equates vulnerability with danger. After Aadarsh’s death, horror strips away her walls as she uncovers how he really died and confronts her suppressed love. |
+| **Krutik** | Manali’s Ex | Smooth, familiar, emotionally shallow. Represents Manali’s old comfort zone and avoidance. | Secretly returns to Manali’s life, causing her to pull away from Aadarsh. When supernatural and real terror hits Manali, he believes she has lost her mind and abandons her. |
+| **Akshu** | Manali’s Best Friend | Empathetic, observant, caught in the middle. The only person who sees Manali’s tears. | Listens to Manali cry on late-night calls and breaks silence to tell Aadarsh the truth—unintentionally setting the tragic chain of events in motion. Later becomes Manali’s crucial clue-holder. |
+| **The Faceless Stalker** | Hidden Antagonist | Methodical local killer operating behind staged "accidents" in the city’s quiet streets. | Kills Aadarsh when Aadarsh’s curiosity exposes him, staging the scene to look like a depressed tragedy. Begins hunting Manali once Aadarsh’s posthumous clues lead her toward the truth. |
+
+---
+
+## 3. Core 2D Gameplay Mechanics
+
+The mid-game protagonist switch changes not only the story, but how the game *plays*:
+
+### Phase 1: Playing as Aadarsh (Chapters 1–6)
+
+* **Curiosity & Inspection:** Aadarsh talks a lot and notices details others miss. Interacting with objects unlocks witty internal monologues, hidden environmental clues (which become vital later when Manali visits the same locations), and dialogue trees.
+* **Public Anxiety Meter:** In crowded streets, cafes, or transit stations, Aadarsh’s heartbeat rises, screen edges blur, and ambient chatter distorts into sharp noise. Players must steady his breathing (timing minigame), find a quiet corner, or stay close to Manali to calm down.
+* **Phone Call Sequences:** Interactive late-night calls where dialogue timing and silence carry emotional weight, visually represented by flickering signal bars and shifting room shadows.
+
+### Phase 2: Playing as Manali (Chapters 7–15)
+
+* **The "Closed Door" Mechanic:** Doors symbolize Manali’s emotional defenses. Locked doors across her house and town shift layouts in nightmares; players must collect memory fragments and physical evidence to unlock both literal rooms and repressed truths.
+* **Phone Static & Signal Tracking:** Manali’s phone acts as a horror radar—crackling with distorted audio from her old "50-50" call whenever either Aadarsh’s restless presence or the real killer is nearby.
+* **Stealth, Chases & Evidence Board:** Classic 2D survival horror. Hide in lockers/alleys, manage flashlight battery, solve environmental puzzles, and piece together forensic contradictions on a murder board (autopsy anomalies, cut voice notes, witness sketches).
+
+---
+
+## 4. The 15-Chapter Story & Level Breakdown
+
+### Act I: Warmth, Cracks, and the Closed Door *(Playable: Aadarsh)*
+
+#### Chapter 1: Noise & Quiet
+
+* **Setting:** A busy evening market and a quiet rooftop/park bench.
+* **Story:** Introduces Aadarsh’s talkative, curious personality and his public anxiety mechanic in the crowded market. He meets Manali; her deadpan, cold exterior contrasts with a sudden absurd, funny stunt she pulls to distract him from a panic attack.
+* **Horror Seed:** While walking home alone, Aadarsh notices missing-person flyers and a strange figure watching from across an unlit street—briefly brushed off as background noise.
+
+#### Chapter 2: Unscripted Chaos
+
+* **Setting:** Local streets, a small cafe, and a rainy bus stop.
+* **Story:** The honeymoon phase. Playable mini-events showcase Manali’s unpredictable, crazy, and funny side—the exact moments that make Aadarsh fall head over heels—mixed with sudden cold silences whenever he gets too emotionally close.
+* **Gameplay:** Light exploration, choice-based banter, and collecting small keepsakes (a torn ticket, a photo booth strip) that will turn eerie in Act II.
+
+#### Chapter 3: Behind Closed Walls *(Backstory Scene)*
+
+* **Setting:** A quiet late-night terrace during a power outage, lit only by phone flashlights.
+* **Story:** Aadarsh notices Manali flinch at a loud argument coming from a neighboring flat. Slowly, through careful dialogue choices, Manali drops her cold facade for the first time. She tells Aadarsh about growing up watching her father beat her mother—explaining why she refuses to let anyone see her weak, why love feels dangerous to her, and why she acts like she doesn’t care.
+* **Emotional Anchor:** Aadarsh promises he will never be like her father. For one fragile night, she lets him in.
+
+#### Chapter 4: Static on the Line (50-50)
+
+* **Setting:** Aadarsh’s dimly lit bedroom and rain-soaked streets.
+* **Story:** The sudden shift begins. Manali starts cancelling plans, giving cold one-word replies, then suddenly acting warm again. During an agonizing playable phone call, Manali tells Aadarsh she isn’t sure if they have a future—"it’s 50-50 chances."
+* **Horror Shift:** Visual tone desaturates. Shadows in Aadarsh’s room subtly stretch during silences on the call. While walking to clear his head, Aadarsh spots Manali briefly from a distance talking to an unfamiliar guy (Krutik), though she hides it when asked.
+
+#### Chapter 5: The Closed Door
+
+* **Setting:** A dimly lit street outside Manali’s neighborhood and Aadarsh’s apartment.
+* **Story:** Manali makes the final call: she tells Aadarsh she is "closing the door" because they have no future and she doesn’t want a relationship—never mentioning that Krutik has come back into her life. That night, Akshu texts Aadarsh to meet urgently. Akshu reveals the truth: Manali calls her late at night crying uncontrollably, torn between her fear, her lingering feelings, and Krutik’s return.
+* **Gameplay:** Aadarsh’s anxiety meter spikes even without crowds; the UI itself begins glitching with isolation.
+
+#### Chapter 6: The Last Curiosity *(Act I Finale)*
+
+* **Setting:** Foggy midnight underpass and an abandoned construction lane near town.
+* **Story:** Spiraling into deep depression and unable to sleep, Aadarsh wanders the empty night streets recording an unsent voice note for Manali. His natural curiosity pulls him toward metallic scraping sounds and a flickering streetlamp in a back alley—where he stumbles onto a fresh crime scene in progress.
+* **Climax:** A frantic, unwinnable 2D chase sequence through the fog. Aadarsh drops his phone as a shadowy figure corners him. The screen cuts to black with a flatline tone and a chilling whisper: *"You shouldn’t have looked."* Aadarsh is dead.
+
+---
+
+### Act II: The Haunting & The Fracture *(Playable: Manali)*
+
+#### Chapter 7: The News
+
+* **Setting:** Manali’s quiet house and Aadarsh’s memorial/street corner.
+* **Story:** Control permanently switches to Manali. The police rule Aadarsh’s sudden death an accidental fall/tragedy linked to his recent depression. Manali maintains her cold exterior in public, refusing to cry in front of anyone—until she returns home alone and finds every door in her house locked from the inside.
+* **First Scare:** Her phone rings at 2:14 AM from Aadarsh’s disconnected number. All she hears is heavy breathing and her own voice echoing back: *"50-50."*
+
+#### Chapter 8: Shadows in the Hallway
+
+* **Setting:** Manali’s house at night (transformed into a shifting 2D maze).
+* **Story:** Psychological horror escalates. Familiar rooms warp into distorted versions of the places she went with Aadarsh. An apparition resembling Aadarsh appears in mirrors and down hallways—not speaking clearly, only pointing toward a locked basement/back door.
+* **Gameplay:** First survival-horror puzzle sequence. Manali must solve memories from Chapters 1–3 to escape the house loop.
+
+#### Chapter 9: Two Voices
+
+* **Setting:** Akshu’s apartment and a stormy shortcut back home.
+* **Story:** Shaken, Manali visits Akshu. Akshu admits she told Aadarsh about Manali’s late-night crying and Krutik’s return before he died. Guilt slams into Manali, cracking her cold armor. Akshu hands Manali an envelope police overlooked—a spare key and a blood-smudged notebook page found near the alley where Aadarsh died.
+* **Mystery Twist:** The page contains Aadarsh’s hurried handwriting describing a license plate and a symbol—proving his death wasn’t an accident or despair. He was killed.
+
+#### Chapter 10: Cracks in Reality
+
+* **Setting:** The cafe and bus stop from Chapter 2, now eerie, empty, and storm-lit.
+* **Story:** Manali retraces Aadarsh’s final days. Every time she finds a real physical clue, the world shifts into nightmare horror—crowds of faceless silhouettes mimic Aadarsh’s social anxiety, forcing Manali to finally experience the fear he lived with.
+* **Horror Escalation:** For the first time, Manali realizes she is being followed not just by a ghost, but by a living silhouette with a heavy footsteps audio cue.
+
+#### Chapter 11: "You’re Losing Your Mind"
+
+* **Setting:** Krutik’s apartment and a rain-lashed street outside.
+* **Story:** Terrified and desperate for safety, Manali breaks down and tells Krutik everything—the impossible phone calls, the doors locking by themselves, the apparition of Aadarsh, and her belief that Aadarsh was murdered.
+* **Betrayal:** Instead of supporting her, Krutik grows cold and uncomfortable. He tells her grief and guilt have made her crazy, accuses her of hallucinating, and walks out on her—closing the door in her face. Completely abandoned, Manali is forced to stand on her own.
+
+---
+
+### Act III: The Truth Behind the Door *(Playable: Manali)*
+
+#### Chapter 12: The Unsent Recording
+
+* **Setting:** The foggy underpass and construction lane from Chapter 6.
+* **Story:** Alone in the rain, Manali uses Aadarsh’s clue trail to reach the exact alley where he died. Navigating stealth hazards as the real killer patrols the perimeter, she recovers Aadarsh’s shattered phone wedged inside a drainage grate.
+* **Revelation:** Playing the recovered voice note reveals two things: Aadarsh’s heartbreaking final words saying he understood why she was scared to love, followed by the sudden sound of a struggle and the killer’s real voice.
+
+#### Chapter 13: The House of Echoes
+
+* **Setting:** A surreal nightmare fusion of Manali’s childhood home and the killer’s hideout.
+* **Story:** The killer realizes Manali has the phone and hunts her down. During a grueling chase, horror and childhood trauma collide—visions of her father’s shouting overlap with locked doors blocking her escape.
+* **Character Growth:** To escape the nightmare segment, Manali must stop running from the apparition of Aadarsh and walk *toward* it. The terrifying distorted figure clears into Aadarsh’s real face—revealing he was never haunting her out of anger; he was trying to lead her away from the killer and unlock the truth.
+
+#### Chapter 14: The Killer’s Face
+
+* **Setting:** An abandoned warehouse / transit depot linked to the city’s staged-accident murders.
+* **Story:** The murder mystery reaches its peak. Manali confronts the Faceless Stalker (a local transit/security worker who used his access to stage quiet night murders as tragic falls). Using Aadarsh’s observational notes from Act I and environmental traps, Manali survives a tense multi-stage 2D boss stealth/escape sequence, broadcasts the voice note to Akshu and emergency services, and brings the killer down.
+
+#### Chapter 15: Open Door *(Emotional Finale)*
+
+* **Setting:** The quiet rooftop/terrace from Chapter 3 at dawn.
+* **Story:** With the killer arrested and Aadarsh’s name cleared, the horror fades into stillness. Manali returns to the terrace where she first told Aadarsh about her parents. One final phone buzz plays the quiet last ten seconds of Aadarsh’s voice note that had been corrupted until now—him joking about one of her crazy moments and telling her she deserves a love that doesn’t hurt.
+* **Final Interactive Choice:** Manali stands before a symbolic white door in the dawn light. For the first time in her life, she drops the cold mask, cries openly, and unlocks it—saying aloud the love she hid behind "50-50." The apparition of Aadarsh smiles softly, his anxiety gone, and fades with the morning light.
+
+---
+
+## 5. Ending Variations (Replayability)
+
+* **True Ending (*Open Door*):** Unlocked if Manali collects all 5 of Aadarsh’s memory keepsakes and uncovers the full voice note. She heals from her trauma, honors Aadarsh’s memory openly, and breaks her cycle of emotional isolation.
+* **Bittersweet Ending (*50-50*):** Unlocked if Manali solves the murder and survives, but leaves key emotional memories locked. The killer is caught, yet Manali remains haunted by unspoken words—ending on an ambiguous ringing phone.
+
+---
+
+## 6. Visual & Sound Direction Tips for a 2D Build
+
+* **Color Palette Shift:** Act I uses warm streetlights, amber interiors, and muted blues. Act II shifts to sickly greens, harsh whites, and deep pitch-black shadows around Manali’s flashlight cone. Chapter 15 slowly restores warm golden dawn tones.
+* **Audio Motifs:**
+* **Aadarsh’s Motif:** Soft lo-fi guitar paired with a rhythmic heartbeat during crowd anxiety.
+* **Manali’s Motif:** Minimalist solo piano with abrupt silences—mirroring her cold exterior and hidden depth.
+* **Horror Cue:** The click of a deadbolt locking, followed by garbled cellular static whenever danger is near.
+
+
+* **Recommended 2D Engines:** **Godot** (best lightweight free option for 2D lighting, shaders, and dialogue trees), **RPG Maker MZ** (fastest for story-heavy 15-chapter horror games like *Ib* or *Corpse Party*), or **Unity 2D**.

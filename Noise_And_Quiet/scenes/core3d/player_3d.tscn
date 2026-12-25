@@ -1,0 +1,44 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/core3d/player_3d.gd" id="1_p3d"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_body"]
+radius = 0.24
+height = 1.65
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_det"]
+radius = 1.45
+
+[node name="Player" type="CharacterBody3D"]
+collision_layer = 2
+collision_mask = 1
+script = ExtResource("1_p3d")
+
+[node name="AnimatedSprite3D" type="AnimatedSprite3D" parent="."]
+offset = Vector2(0, 64)
+pixel_size = 0.0155
+shaded = true
+alpha_cut = 1
+cast_shadow = 1
+texture_filter = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.825, 0)
+shape = SubResource("CapsuleShape3D_body")
+
+[node name="InteractionDetector" type="Area3D" parent="."]
+collision_layer = 0
+collision_mask = 4
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="InteractionDetector"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.85, 0)
+shape = SubResource("SphereShape3D_det")
+
+[node name="Flashlight" type="SpotLight3D" parent="."]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0.15, 1.15, 0.25)
+visible = false
+light_color = Color(0.84, 0.9, 1, 1)
+light_energy = 2.6
+shadow_enabled = true
+spot_range = 8.0
+spot_angle = 32.0

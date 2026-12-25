@@ -1,0 +1,349 @@
+**CHAPTER 6: THE LAST CURIOSITY**
+
+---
+
+**SCENE 6.1 — REC 00:47 (THE FOGGY UNDERPASS)**
+
+**[LOCATION]** The concrete pedestrian walkway running alongside the railway underpass. 11:22 PM. Thick, milky mist rolls across the ground, swallowing everything beyond twelve feet in either direction. Wet concrete walls are streaked with rust and peeling campaign posters.
+
+**[PLAYABLE CHARACTER]** Aadarsh.
+
+**[UI STATE]** In the top-left corner, a small red recording indicator pulses steadily: **REC 00:47**. The Anxiety Meter sits at a low, hollowed-out **42%**—jittering subtly whenever the wind shifts.
+
+**[MUSIC & SFX]** No soundtrack. Only the steady drip of condensation off overhead concrete girders, Aadarsh's muffled sneakers on damp grit, and the faint, intermittent *scraaaape* of metal dragging somewhere ahead in the fog.
+
+**[GAMEPLAY]** Player walks Aadarsh right through the dim tunnel toward the abandoned construction lane. As he moves, he keeps his phone raised near his mouth, speaking quietly into the voice recorder.
+
+**AADARSH (Speaking into phone, voice hoarse, tired):** "...And the worst part is, I'm not even angry at you, Manali. I wish I was. Anger would be way easier to sleep with. Akshu told me you cry at night. And I just keep thinking about that rooftop—about you counting to a hundred behind your door."
+
+*Aadarsh slows near a flickering overhead tube light. A few moths slam softly against the buzzing glass.*
+
+**AADARSH (Voice softening, a faint, broken chuckle):** "I get it, okay? I get why you ran back to something familiar instead of taking a chance on me. When everything you knew growing up hurt, something safe feels like a trap. Still... remember the market? The government tracking chip in my left molar? Nobody else on earth could pull that off with a straight face. You're actually insane, you know that?"
+
+*Ahead, the underpass opens into a narrow, unlit **abandoned construction lane** lined with corrugated tin sheets and stacked cement sacks. The metallic scraping stops abruptly.*
+
+**[MANDATORY INSPECTION 1 — PARKED SERVICE VAN]**
+*Half-tucked behind a stack of rusted scaffolding sits an unmarked dark grey utility van, engine ticking softly as it cools. Aadarsh pauses, his natural curiosity overriding his exhaustion. He lowers his phone slightly—still recording.*
+
+> **[UI PROMPT — CURIOSITY SYSTEM]** *Press [E] to inspect the van.*
+
+**AADARSH (Whispering to himself):** "Who parks a maintenance van down a condemned lane at half past eleven? Wait—that's a transit depot sticker peeled off the side door..."
+
+*Close-up 2D insert: Half-scratched paint reveals a faded **diamond-and-rail emblem** above a mud-splattered rear plate: **...04-819**. Wet tire tracks lead straight into the dark alley mouth beside the scaffolding.*
+
+*Habit kicks in. Aadarsh pulls his crumpled pocket notebook and stubby pen from his hoodie pocket and jots the symbol and partial digits down quickly.*
+
+**AADARSH (Internal):** "Same lane from the missing person flyer. Don't be an idiot, Aadarsh. Just take a photo and call the police from the main road."
+
+*Before he can switch apps, a wet, heavy **THUD** echoes twenty feet deeper into the construction lane—followed by a ragged, choked gasp.*
+
+*Aadarsh freezes. His sprite turns slowly toward the alley.*
+
+> **[PLAYER CHOICE — INSTINCT]**
+> **1.** *"Hello? Is someone hurt in there?"* *(Call out)*
+> **2.** *(Step quietly around the corrugated tin wall to look first.)* *(Investigate silently)*
+
+**[IF CHOICE 1]**
+**AADARSH (Voice trembling, stepping closer):** "Hey! Did someone fall? Do you need an ambulance—"
+*Dead silence. Instantly, the single working floodlight down the alley flickers violently.*
+
+**[IF CHOICE 2]**
+*Aadarsh clicks his tongue nervously and edges past the rusted tin barrier, holding his breath so his shoes don't crunch on the gravel.*
+
+---
+
+**SCENE 6.2 — THE CRIME SCENE**
+
+**[LOCATION]** A cramped dead-end pocket between unfinished brick pillars and a deep concrete drainage drop-off. One broken construction lamp swings slowly in the wind, throwing wild, sweeping cones of harsh yellow light across the wet ground.
+
+**[SPRITE EVENT]**
+*At the edge of the light, a motionless figure lies slumped beside a torn black plastic tarp—one pale arm hanging limp, a silver wristwatch cracked at **11:18**. Standing directly over the body is the tall, broad-shouldered silhouette from Chapter 1, wearing a dark rain-slicked maintenance coat and gripping a heavy iron pry-bar.*
+
+*Its face is completely obscured by deep shadow and a high collar. Only the faint reflection of the swinging lamp catches the steel bar.*
+
+*Aadarsh gasps sharply—stumbling back half a step. His heel strikes an empty glass bottle.*
+
+**[SFX]** *CLINK-SKITTER.*
+
+*The tall figure goes completely rigid. Slowly—unnaturally slowly—its head turns 180 degrees toward Aadarsh.*
+
+> **[UI ALERT — ANXIETY METER SHATTERS]**
+> *The percentage spikes past **100%**, cracks into jagged red static, and vanishes from the HUD. A deafening, irregular heartbeat replaces all ambient audio.*
+
+**AADARSH (Breath hitching):** "Oh—oh god—I didn't see anything, I—"
+
+*The silhouette drops the tarp and lunges forward with terrifying, silent speed.*
+
+---
+
+**SCENE 6.3 — THE LAST STEPS (UNWINNABLE CHASE)**
+
+**[GAMEPLAY — SURVIVAL CHASE SEQUENCE]**
+*Camera pulls back slightly and shakes with every footstep. Aadarsh sprints left back through the construction lane and into the foggy underpass.*
+
+> **[UI PROMPT]** *Hold [SHIFT] to sprint! Press [SPACE] to vault debris!*
+
+**[CHASE BEAT 1 — THE TIN CORRIDOR]**
+*Heavy, rhythmic bootsteps pound right behind Aadarsh's heels—paired with the ear-splitting **screech** of the iron bar dragging along the corrugated metal wall beside him.*
+
+*Aadarsh vaults a fallen barricade of cement bags. A loose nail snags his hoodie pocket—ripping open his small notebook. One torn, blood-smudged page bearing the **04-819** sketch flutters out and catches beneath a loose brick near the alley entrance.*
+
+**[CHASE BEAT 2 — THE CLOSED DOORS]**
+*Aadarsh bursts back into the underpass walkway. Three recessed maintenance doors line the left wall. The player is prompted to try them for shelter:*
+
+* **Door 1:** *CLACK.* Locked.
+* **Door 2:** *CLACK.* Locked.
+* **Door 3:** *CLACK.* Locked from the inside.
+
+**AADARSH (Panting violently, voice breaking):** "Come on—open—please, somebody open up—!"
+
+*Aadarsh trips hard over an upturned concrete slab beside a rusted storm drain, slamming palm-first onto the wet asphalt. His phone flies from his grip, slides across the slick pavement, and drops straight through the iron bars of the **drainage grate**.*
+
+**[CAMERA CUT — CLOSE-UP ON THE DRAINAGE GRATE]**
+*Deep inside the dark, damp grate, the cracked phone screen still glows faintly upward.*
+**REC 03:12... 03:13... 03:14...**
+
+---
+
+**SCENE 6.4 — YOU SHOULDN'T HAVE LOOKED**
+
+**[LOCATION]** The high concrete retaining ledge where the underpass walkway narrows beside the dark drop-off. No exit ahead—a padlocked chain-link construction fence blocks the stairs up to the main road.
+
+**[PLAYABLE CHARACTER]** Aadarsh (controls heavily slowed; limping).
+
+*Aadarsh scrambles backward against the rattling chain-link fence, clutching his scraped wrist. His breathing is ragged and loud in the fog.*
+
+*Out of the white mist walks the Faceless Stalker—unhurried, breathing completely steady, shadows swallowing its features.*
+
+**AADARSH (Back pressed against the fence, staring up, voice shaking yet desperately trying to talk his way out):** "Wait—wait, listen to me! I don't know who you are! I didn't even see your face, I swear! Just let me walk away, nobody's going to believe me anyway, I—"
+
+*The Stalker stops two feet away. The overhead streetlamp sputters once and dies, plunging the frame into near-total blackness except for the dull white fog behind the fence.*
+
+*A faint, dry, calm male voice—cold and completely ordinary—speaks from the dark.*
+
+**THE STALKER (Whispering):** "You shouldn't have looked."
+
+**[SFX]** *A single sharp, sickening metallic swing—cut off abruptly at impact by a piercing, high-pitched **FLATLINE TONE**.*
+
+*The screen snaps violently to pitch black.*
+
+*For three full seconds, the flatline rings uninterrupted. Beneath it, muffled as if picked up through an iron grate, comes the sound of heavy footsteps walking calmly away, followed by the soft, steady patter of water dripping onto glass.*
+
+**[TITLE CARD — WHITE TEXT ON BLACK]**
+*ACT I: END*
+
+*The white text flickers, glitches into cellular static, and dissolves into a single loud **DEADBOLT CLICK**.*
+
+---
+
+---
+
+**CHAPTER 7: THE NEWS**
+
+---
+
+**SCENE 7.1 — COLD RAIN, DRY EYES**
+
+**[TRANSITION]** Three days later. 4:40 PM.
+
+**[LOCATION]** The main street corner overlooking the railway underpass. Overcast, washed-out slate grey daylight. A light, miserable drizzle falls diagonally across the 2D screen.
+
+**[PLAYABLE CHARACTER — PERMANENT SWITCH]** **Manali.**
+
+> **[HUD SHIFT]** *Aadarsh's Anxiety Meter and Curiosity prompts are permanently gone. In the bottom-left corner sits a stark, minimalist white UI: **FLASHLIGHT [F]** and a dimmed **PHONE SIGNAL BAR** currently reading **NO SERVICE**.*
+
+**[MUSIC & SFX]** Sparse, ice-cold solo piano—single notes hanging too long in the grey rain. Muffled traffic hums distantly behind the yellow police tape stretched across the underpass stairs.
+
+**[GAMEPLAY]** Player walks Manali slowly along the wet sidewalk toward the makeshift memorial beside the lamppost. Her walk cycle is straight-backed, hands shoved deep into her dark oversized jacket, chin tilted down.
+
+*Two neighborhood bystanders stand under an umbrella nearby, whispering as Manali passes.*
+
+**BYSTANDER 1 (Muffled):** "...police closed it already. Said he slipped off the wet retaining wall in the fog. Poor kid."
+**BYSTANDER 2:** "Heard he'd been super depressed all week. Wandering around midnight by himself... tragic."
+
+*Manali doesn't slow down. Her expression portrait remains utterly blank—stone-faced, dry-eyed.*
+
+**[MANDATORY INSPECTION — THE MEMORIAL]**
+*At the base of the lamppost sit soggy marigold garlands, three half-melted wax candles shielded by a plastic cup, and a small laminated school photo of Aadarsh—smiling mid-sentence, caught off guard.*
+
+> **[UI PROMPT]** *Press [E] to look.*
+
+**MANALI (Internal, flat, tightly controlled):** "Don't look at the eyes. If you look at the eyes, your throat closes. Just count. One. Two. Three. Four..."
+
+*Her hand twitches once inside her jacket pocket, fingers brushing against a crumpled piece of paper—a faded purple bus stub.*
+
+**[SPRITE EVENT]**
+*Heavy footsteps hurry up behind her. **AKSHU** stops three paces away, holding a black umbrella, her eyes swollen red from crying.*
+
+**AKSHU (Voice cracking):** "Manali... I didn't think you'd come. Everybody from his lane was here earlier, they said—"
+
+**MANALI (Not turning around, voice clipped and icy):** "I was passing through the market. Don't make it dramatic."
+
+*Akshu stares at Manali's rigid back, disbelief flashing across her face.*
+
+**AKSHU:** "Are you serious right now? Manali, he's *gone*. You haven't answered my calls since yesterday, you didn't even go to the cremation, and now you're standing here acting like you barely knew him?"
+
+> **[PLAYER CHOICE — MANALI'S ARMOR]**
+> **1.** *"What do you want me to do, Akshu? Scream in the middle of the street so everyone stares?"* *(Defensive / Cold)*
+> **2.** *"It was an accident. Feeling guilty isn't going to bring him back."* *(Detached / Numb)*
+> **3.** *(Say nothing. Keep staring at the rain.)* *(Silent wall)*
+
+**[IF CHOICE 1]**
+**MANALI (Turning halfway, jaw tight, eyes bone-dry):** "What do you want from me? You want me to collapse on the pavement so the whole neighborhood gets a show? Crying doesn't fix anything. It never has."
+**AKSHU (Stepping back, hurt):** "God, Manali... you really are terrified of letting anyone see you're human."
+
+**[IF CHOICE 2]**
+**MANALI:** "The police already said he slipped in the fog. End of story. Sitting around tearing ourselves apart won't change what happened."
+**AKSHU (Voice dropping, shaky):** "You don't actually believe that. And... there's something I need to tell you about the night he died, Manali. Please, just come to my place tonight—"
+
+**[IF CHOICE 3]**
+*Manali says nothing. She simply turns her shoulder away from Akshu, staring straight through the yellow tape down into the dark underpass.*
+**AKSHU (Wiping her cheek, trembling):** "Fine. Lock everyone out again. Just... when that wall finally caves in, don't say I didn't try to stand with you."
+
+**[SCENE CONTINUES]**
+**MANALI:** "I'm going home, Akshu. Leave me alone."
+
+*Manali walks away down the grey street. Halfway down the block, her phone buzzes once in her pocket. A banner slides down the top of the screen:*
+
+> **KRUTIK:** *Hey, just heard about that guy from your colony. Rough news. Don't sit alone overthinking it—call me later, okay?*
+
+*Manali locks the screen without replying.*
+
+**MANALI (Internal):** "Five. Six. Seven. Don't think. Just get inside and close the door."
+
+---
+
+**SCENE 7.2 — THE QUIET HOUSE**
+
+**[LOCATION]** Interior of Manali's two-story home. 11:30 PM. Cold blue moonlight cuts sharp rectangles across the living room tile. The house is completely silent.
+
+**[PLAYABLE CHARACTER]** Manali.
+
+**[GAMEPLAY]** Player explores the darkened ground floor.
+
+**[INTERACTION 1 — DINING TABLE NOTE]**
+*A neatly folded piece of paper rests under a steel tumbler.*
+
+> **NOTE:** *"Manali — staying over at your aunt's tonight since your father left on his work trip. Food is in the fridge. Lock the front bolt properly before sleeping. — Ma"*
+
+**MANALI (Internal):** "Nobody yelling tonight. Nobody slamming plates. The whole house is finally quiet. So why does my chest feel like it's caving in?"
+
+**[INTERACTION 2 — BATHROOM MIRROR]**
+*Manali turns on the harsh fluorescent tube above the sink and splashes cold water on her face. When she looks up at the mirror, her reflection stares back—pale, dark rings under her eyes.*
+
+*For half a second, the harsh silence breaks. Her bottom lip trembles violently. A single hot tear slips over her lower lid—*
+
+*Manali slams both palms flat onto the porcelain sink edge, breathing sharply through her nose, wiping her cheek roughly with the back of her hand.*
+
+**MANALI (Whispering fiercely to her reflection):** "Stop it. Don't start. You told him it was over. You closed the door. Act like it."
+
+*She clicks off the bathroom switch and steps out into the dark hallway.*
+
+---
+
+**SCENE 7.3 — EVERY DOOR LOCKED**
+
+**[AUDIO TRIGGER]**
+*The instant Manali steps into the hallway, a heavy, unmistakable metallic sound echoes from the front entrance:*
+
+**[SFX]** *CLACK-THUNK.*
+
+*The front deadbolt just threw itself shut.*
+
+*Manali stops dead. Her **PHONE SIGNAL BAR** in the HUD flickers wildly—jumping from **NO SERVICE** to a crackling, jagged **STATIC WAVEFORM**.*
+
+> **[UI TUTORIAL — PHONE STATIC]**
+> *Your phone crackles when something unnatural—or someone unseen—is nearby. Press [F] to turn on your Flashlight.*
+
+**MANALI (Voice low, tense):** "...Ma? Did you come back?"
+
+*No answer. Only the hum of the refrigerator from the kitchen.*
+
+**[GAMEPLAY — HOUSE CHECK]**
+*Player sweeps the circular white flashlight cone across the darkened living room and checks the exits.*
+
+* **FRONT DOOR [E]:** Manali twists the brass handle. It refuses to budge. The deadbolt is jammed tight from the *inside*—the metal freezing cold to the touch.
+> **[SYSTEM TEXT]** *The deadbolt won't turn. Something is holding the latch.*
+> **MANALI:** "What the—I didn't even lock this yet..."
+
+
+* **KITCHEN BACK DOOR [E]:** *CLACK.* Before Manali is even five feet away, the iron slide-bolt snaps across by itself in the beam of her flashlight.
+**MANALI (Breath catching):** "Okay... no. No, that's the wind. The hinges are loose."
+* **BALCONY DOOR UPSTAIRS [E]:** Locked solid. Beyond the frosted glass, the dark outline of the empty street stands completely still—no wind at all. The clothesline outside isn't even swaying.
+
+*Every time Manali tries a locked door, the static humming from her jacket pocket grows slightly louder—almost carrying the ghost of a familiar voice beneath the white noise.*
+
+*Shaken, Manali hurries into her bedroom, flips on the bedside lamp, and sits rigidly against her headboard with her knees pulled tightly to her chest—the exact posture from Chapter 3.*
+
+**MANALI (Whispering to the empty room):** "One. Two. Three. Four. You're exhausted. You haven't slept in forty-eight hours. Just close your eyes..."
+
+**[TRANSITION]** The warm bedside lamp dims slowly into darkness. A digital red clock on the nightstand ticks across the black screen:
+
+**12:41 AM ... 1:19 AM ... 2:13 AM ...**
+
+---
+
+**SCENE 7.4 — 2:14 AM (FIRST SCARE)**
+
+**[CLOCK DISPLAY]** **2:14 AM.**
+
+**[SFX]** *BAM!*
+
+*Manali's bedroom door slams violently shut on its own. Instantly, the brass lock clicks into place from the inside.*
+
+*Manali jerks upright off the bed. Control returns to the player in total darkness except for the faint red glow of the alarm clock and her flashlight beam.*
+
+*She rushes to the bedroom door and yanks the handle. Frozen solid.*
+
+**MANALI (Panic breaking through her cold voice for the first time):** "Open! Come on—open the damn door!"
+
+**[SFX — SHARP, DEAFENING RINGTONE]**
+*Behind her on the nightstand, her smartphone erupts with blinding cold white light, vibrating violently across the wood.*
+
+*Manali slowly turns her flashlight beam toward the bed. The camera zooms in on the glowing screen.*
+
+> **INCOMING CALL**
+> **AADARSH**
+> *(Subtext in red glitching font: NUMBER DISCONNECTED)*
+
+*The ringtone begins to warp—slowing down, dropping half an octave into a hollow, metallic chime.*
+
+**MANALI (Backing up a step, whispering):** "No. No, his sim was deactivated yesterday. His brother told everyone—that's not possible..."
+
+> **[PLAYER ACTION — ANSWER / DECLINE]**
+> *(If player selects **DECLINE**, the button shatters into red static, the ringtone doubles in volume, and the screen violently auto-answers after two seconds.)*
+
+**[CALL CONNECTED — 00:00]**
+
+*Manali lifts the phone with a violently shaking hand and presses it to her ear. Every other sound in the room cuts dead.*
+
+**MANALI (Barely a whisper):** "...Hello? Who is this? If this is a sick joke—"
+
+**[AUDIO ON THE LINE]**
+*First, only cold, damp silence. Then—wet, shallow, ragged breathing, far too close to the microphone. Beneath it, the distant rhythmic drip of water falling onto concrete inside a dark drain.*
+
+*A faint, chilling metallic **scrape** drags across stone.*
+
+*Manali's flashlight flickers wildly.*
+
+**MANALI (Tears finally spilling over, voice shaking):** "Aadarsh...? Stop—whoever this is, stop—"
+
+**[AUDIO SHIFT]**
+*The breathing stops abruptly. Cellular static shrieks for half a second—and then **MANALI'S OWN VOICE** echoes back out of the speaker, hollow, stretched, and painfully cold:*
+
+**DISTORTED VOICE (OVER PHONE):** *"...It's 50-50 chances, Aadarsh... 50-50... I'm closing the door..."*
+
+**MANALI (Gasping, dropping the phone onto the carpet):** "No—no, stop it!"
+
+*Even from the floor, the speaker keeps looping her own words softer and closer—no longer just from the phone, but echoing softly from inside the room itself.*
+
+**WHISPER (BEHIND HER):** *"...fifty... fifty..."*
+
+**[FINAL SCARE BEAT]**
+*The flashlight beam trembles as Manali spins around toward the far wall. The wooden wardrobe door—which had been shut tight—creaks slowly open inch by inch on its own.*
+
+*Standing motionless inside the pitch-black gap is a pale, rain-soaked silhouette in a dark hoodie, head tilted slightly sideways, one hand raised slowly—not to grab her, but pointing straight toward the locked hallway door.*
+
+*Its mouth opens—and instead of a voice, a piercing burst of cellular static blasts across the screen as the bedroom lamp explodes in a shower of sparks.*
+
+**[SMASH CUT TO BLACK — END OF CHAPTER 7]**

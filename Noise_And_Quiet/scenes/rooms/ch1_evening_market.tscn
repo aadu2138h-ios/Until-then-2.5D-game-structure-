@@ -1,0 +1,420 @@
+[gd_scene load_steps=20 format=3]
+
+[ext_resource type="Script" path="res://scripts/rooms/ch1_evening_market.gd" id="1_room"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/dusk_sky.png" id="2_sky"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/dusk_skyline.png" id="3_skyline"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/foreground_wires.png" id="4_wires"]
+[ext_resource type="Texture2D" path="res://assets/sprites/props/shutter_wall.png" id="5_shutter"]
+[ext_resource type="Texture2D" path="res://assets/sprites/props/watch_stall.png" id="6_watch"]
+[ext_resource type="Texture2D" path="res://assets/sprites/props/fruit_cart.png" id="7_fruit"]
+[ext_resource type="Texture2D" path="res://assets/sprites/props/sugarcane_cart.png" id="8_sugar"]
+[ext_resource type="Texture2D" path="res://assets/sprites/props/tea_shop.png" id="9_tea"]
+[ext_resource type="Texture2D" path="res://assets/sprites/props/torn_poster.png" id="10_poster"]
+[ext_resource type="Texture2D" path="res://assets/sprites/vfx/radial_light.png" id="11_light"]
+[ext_resource type="Script" path="res://scripts/core/crowd_walker.gd" id="12_crowd"]
+[ext_resource type="Script" path="res://scripts/core/npc_actor.gd" id="13_npc"]
+[ext_resource type="Script" path="res://scripts/core/interactable_area.gd" id="14_interact"]
+[ext_resource type="Script" path="res://scripts/core/walk_trigger_area.gd" id="15_trigger"]
+[ext_resource type="PackedScene" path="res://scenes/core/player.tscn" id="16_player"]
+[ext_resource type="Script" path="res://scripts/core/cinematic_camera.gd" id="17_cam"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud_overlay.tscn" id="18_hud"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_floor"]
+size = Vector2(1380, 40)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_int_wide"]
+size = Vector2(46, 54)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_int_narrow"]
+size = Vector2(28, 54)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_trig"]
+size = Vector2(24, 96)
+
+[node name="EveningMarket" type="Node2D"]
+script = ExtResource("1_room")
+
+[node name="BgParallax" type="ParallaxBackground" parent="."]
+layer = -100
+
+[node name="SkyLayer" type="ParallaxLayer" parent="BgParallax"]
+motion_scale = Vector2(0, 0)
+motion_mirroring = Vector2(480, 0)
+
+[node name="SkySprite" type="Sprite2D" parent="BgParallax/SkyLayer"]
+texture_filter = 1
+texture = ExtResource("2_sky")
+centered = false
+
+[node name="SkylineLayer" type="ParallaxLayer" parent="BgParallax"]
+motion_scale = Vector2(0.16, 0)
+motion_mirroring = Vector2(480, 0)
+
+[node name="SkylineSprite" type="Sprite2D" parent="BgParallax/SkylineLayer"]
+texture_filter = 1
+texture = ExtResource("3_skyline")
+centered = false
+
+[node name="RoomLighting" type="CanvasModulate" parent="." groups=["room_lighting"]]
+color = Color(0.83, 0.72, 0.76, 1)
+
+[node name="GroundBody" type="StaticBody2D" parent="."]
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="GroundBody"]
+position = Vector2(660, 256)
+shape = SubResource("RectangleShape2D_floor")
+
+[node name="GroundExtension" type="ColorRect" parent="."]
+offset_left = -64.0
+offset_top = 266.0
+offset_right = 1384.0
+offset_bottom = 336.0
+color = Color(0.16, 0.125, 0.155, 1)
+
+[node name="GroundTiles" type="Node2D" parent="."]
+
+[node name="Props" type="Node2D" parent="."]
+z_index = 1
+
+[node name="LeftShutter" type="Sprite2D" parent="Props"]
+texture_filter = 1
+position = Vector2(44, 184)
+texture = ExtResource("5_shutter")
+
+[node name="WatchStall" type="Sprite2D" parent="Props"]
+texture_filter = 1
+position = Vector2(225, 192)
+texture = ExtResource("6_watch")
+
+[node name="FruitCart" type="Sprite2D" parent="Props"]
+texture_filter = 1
+position = Vector2(395, 200)
+texture = ExtResource("7_fruit")
+
+[node name="SugarcaneCart" type="Sprite2D" parent="Props"]
+texture_filter = 1
+position = Vector2(670, 196)
+texture = ExtResource("8_sugar")
+
+[node name="TeaShop" type="Sprite2D" parent="Props"]
+texture_filter = 1
+position = Vector2(925, 180)
+texture = ExtResource("9_tea")
+
+[node name="TornPoster" type="Sprite2D" parent="Props"]
+texture_filter = 1
+z_index = 1
+position = Vector2(1005, 196)
+texture = ExtResource("10_poster")
+
+[node name="ShutterWallRight" type="Sprite2D" parent="Props"]
+texture_filter = 1
+position = Vector2(1135, 184)
+texture = ExtResource("5_shutter")
+
+[node name="StepsHintRect" type="ColorRect" parent="Props"]
+offset_left = 1220.0
+offset_top = 208.0
+offset_right = 1320.0
+offset_bottom = 228.0
+color = Color(0.24, 0.19, 0.25, 0.9)
+
+[node name="StringLightsLayer" type="Node2D" parent="."]
+z_index = 4
+
+[node name="Lights" type="Node2D" parent="."]
+
+[node name="WatchLight" type="PointLight2D" parent="Lights"]
+position = Vector2(246, 176)
+color = Color(1, 0.76, 0.42, 1)
+energy = 1.05
+texture = ExtResource("11_light")
+texture_scale = 1.45
+
+[node name="FruitLight" type="PointLight2D" parent="Lights"]
+position = Vector2(400, 172)
+color = Color(1, 0.78, 0.45, 1)
+energy = 0.9
+texture = ExtResource("11_light")
+texture_scale = 1.35
+
+[node name="SugarLight" type="PointLight2D" parent="Lights"]
+position = Vector2(665, 168)
+color = Color(1, 0.74, 0.42, 1)
+energy = 0.95
+texture = ExtResource("11_light")
+texture_scale = 1.4
+
+[node name="TeaLight" type="PointLight2D" parent="Lights"]
+position = Vector2(925, 152)
+color = Color(1, 0.76, 0.4, 1)
+energy = 1.2
+texture = ExtResource("11_light")
+texture_scale = 1.75
+
+[node name="StepsLight" type="PointLight2D" parent="Lights"]
+position = Vector2(1205, 162)
+color = Color(0.95, 0.74, 0.5, 1)
+energy = 0.85
+texture = ExtResource("11_light")
+texture_scale = 1.4
+
+[node name="CrowdLayer" type="Node2D" parent="."]
+
+[node name="CrowdEarlyA" type="Node2D" parent="CrowdLayer"]
+z_index = 2
+position = Vector2(280, 232)
+script = ExtResource("12_crowd")
+variant = 0
+walk_speed = 32.0
+direction = 1
+min_x = 150.0
+max_x = 500.0
+anxiety_radius = 44.0
+anxiety_rate = 3.2
+
+[node name="CrowdEarlyB" type="Node2D" parent="CrowdLayer"]
+z_index = 4
+position = Vector2(430, 240)
+script = ExtResource("12_crowd")
+variant = 1
+walk_speed = 38.0
+direction = -1
+min_x = 180.0
+max_x = 540.0
+anxiety_radius = 44.0
+anxiety_rate = 3.5
+
+[node name="CrowdCluster1A" type="Node2D" parent="CrowdLayer"]
+z_index = 2
+position = Vector2(540, 232)
+script = ExtResource("12_crowd")
+variant = 0
+walk_speed = 40.0
+direction = 1
+min_x = 470.0
+max_x = 770.0
+anxiety_radius = 52.0
+anxiety_rate = 6.5
+
+[node name="CrowdCluster1B" type="Node2D" parent="CrowdLayer"]
+z_index = 4
+position = Vector2(610, 242)
+script = ExtResource("12_crowd")
+variant = 1
+walk_speed = 43.0
+direction = -1
+min_x = 490.0
+max_x = 800.0
+anxiety_radius = 52.0
+anxiety_rate = 6.5
+
+[node name="CrowdCluster2A" type="Node2D" parent="CrowdLayer"]
+z_index = 2
+position = Vector2(695, 232)
+script = ExtResource("12_crowd")
+variant = 1
+walk_speed = 34.0
+direction = 1
+min_x = 560.0
+max_x = 880.0
+anxiety_radius = 54.0
+anxiety_rate = 7.0
+
+[node name="CrowdCluster2B" type="Node2D" parent="CrowdLayer"]
+z_index = 4
+position = Vector2(745, 241)
+script = ExtResource("12_crowd")
+variant = 0
+walk_speed = 46.0
+direction = -1
+min_x = 580.0
+max_x = 900.0
+anxiety_radius = 54.0
+anxiety_rate = 7.0
+
+[node name="CrowdCluster3A" type="Node2D" parent="CrowdLayer"]
+z_index = 2
+position = Vector2(820, 232)
+script = ExtResource("12_crowd")
+variant = 0
+walk_speed = 38.0
+direction = -1
+min_x = 650.0
+max_x = 970.0
+anxiety_radius = 50.0
+anxiety_rate = 6.0
+
+[node name="CrowdCluster3B" type="Node2D" parent="CrowdLayer"]
+z_index = 4
+position = Vector2(890, 240)
+script = ExtResource("12_crowd")
+variant = 1
+walk_speed = 35.0
+direction = 1
+min_x = 700.0
+max_x = 1040.0
+anxiety_radius = 48.0
+anxiety_rate = 5.5
+
+[node name="CrowdLate" type="Node2D" parent="CrowdLayer"]
+z_index = 2
+position = Vector2(1040, 234)
+script = ExtResource("12_crowd")
+variant = 0
+walk_speed = 42.0
+direction = -1
+min_x = 860.0
+max_x = 1130.0
+anxiety_radius = 44.0
+anxiety_rate = 4.0
+
+[node name="BumpShopper" type="Node2D" parent="."]
+visible = false
+z_index = 3
+position = Vector2(1275, 236)
+script = ExtResource("13_npc")
+character_id = "bystander"
+initial_anim = "idle"
+initial_facing = -1
+
+[node name="Interactables" type="Node2D" parent="."]
+
+[node name="WatchStallInteract" type="Area2D" parent="Interactables"]
+position = Vector2(225, 236)
+script = ExtResource("14_interact")
+prompt_label = "Old Watches"
+event_id = "ch1_watch_stall"
+repeat_event_id = "ch1_watch_stall_repeat"
+once_flag = "ch1_inspected_watch_stall"
+glint_offset = Vector2(-12, -38)
+prompt_offset = Vector2(0, -56)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Interactables/WatchStallInteract"]
+position = Vector2(0, -24)
+shape = SubResource("RectangleShape2D_int_wide")
+
+[node name="FruitCartInteract" type="Area2D" parent="Interactables"]
+position = Vector2(395, 236)
+script = ExtResource("14_interact")
+prompt_label = "Fruit Cart"
+event_id = "ch1_fruit_cart"
+once_flag = "ch1_inspected_fruit_cart"
+glint_offset = Vector2(0, -34)
+prompt_offset = Vector2(0, -50)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Interactables/FruitCartInteract"]
+position = Vector2(0, -24)
+shape = SubResource("RectangleShape2D_int_wide")
+
+[node name="SugarcaneCartInteract" type="Area2D" parent="Interactables"]
+position = Vector2(670, 236)
+script = ExtResource("14_interact")
+prompt_label = "Sugarcane Juicer"
+event_id = "ch1_sugarcane_cart"
+once_flag = "ch1_inspected_sugarcane_cart"
+glint_offset = Vector2(0, -38)
+prompt_offset = Vector2(0, -54)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Interactables/SugarcaneCartInteract"]
+position = Vector2(0, -24)
+shape = SubResource("RectangleShape2D_int_wide")
+
+[node name="TeaShopInteract" type="Area2D" parent="Interactables"]
+position = Vector2(912, 236)
+script = ExtResource("14_interact")
+prompt_label = "Tea Shop"
+event_id = "ch1_tea_shop"
+once_flag = "ch1_inspected_tea_shop"
+glint_offset = Vector2(-8, -44)
+prompt_offset = Vector2(0, -62)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Interactables/TeaShopInteract"]
+position = Vector2(0, -24)
+shape = SubResource("RectangleShape2D_int_wide")
+
+[node name="TornPosterInteract" type="Area2D" parent="Interactables"]
+position = Vector2(1005, 236)
+script = ExtResource("14_interact")
+prompt_label = "Torn Poster"
+event_id = "ch1_torn_poster"
+repeat_event_id = "ch1_torn_poster_repeat"
+once_flag = "ch1_inspected_torn_poster"
+glint_offset = Vector2(0, -44)
+prompt_offset = Vector2(0, -60)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Interactables/TornPosterInteract"]
+position = Vector2(0, -24)
+shape = SubResource("RectangleShape2D_int_narrow")
+
+[node name="ShutterInteract" type="Area2D" parent="Interactables"]
+position = Vector2(1135, 236)
+script = ExtResource("14_interact")
+prompt_label = "Closed Shutter"
+event_id = "ch1_shutter_alley"
+once_flag = "ch1_inspected_shutter_alley"
+glint_offset = Vector2(0, -36)
+prompt_offset = Vector2(0, -52)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Interactables/ShutterInteract"]
+position = Vector2(0, -24)
+shape = SubResource("RectangleShape2D_int_wide")
+
+[node name="Triggers" type="Node2D" parent="."]
+
+[node name="BottleneckTrigger" type="Area2D" parent="Triggers"]
+position = Vector2(525, 215)
+script = ExtResource("15_trigger")
+event_id = "ch1_bottleneck_rise"
+once_flag = "ch1_market_bottleneck_done"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Triggers/BottleneckTrigger"]
+shape = SubResource("RectangleShape2D_trig")
+
+[node name="BottleneckPeakTrigger" type="Area2D" parent="Triggers"]
+position = Vector2(765, 215)
+script = ExtResource("15_trigger")
+event_id = "ch1_bottleneck_peak"
+once_flag = "ch1_market_peak_done"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Triggers/BottleneckPeakTrigger"]
+shape = SubResource("RectangleShape2D_trig")
+
+[node name="BumpExitTrigger" type="Area2D" parent="Triggers"]
+position = Vector2(1195, 215)
+script = ExtResource("15_trigger")
+event_id = "ch1_market_bump_exit"
+once_flag = "ch1_market_exited"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Triggers/BumpExitTrigger"]
+shape = SubResource("RectangleShape2D_trig")
+
+[node name="Player" parent="." instance=ExtResource("16_player")]
+z_index = 3
+position = Vector2(88, 236)
+min_x = 42.0
+max_x = 1280.0
+
+[node name="CinematicCamera" type="Camera2D" parent="."]
+script = ExtResource("17_cam")
+left_limit = 0
+right_limit = 1320
+top_limit = 0
+bottom_limit = 320
+follow_y = 135.0
+
+[node name="FgParallax" type="ParallaxBackground" parent="."]
+layer = 2
+
+[node name="WiresLayer" type="ParallaxLayer" parent="FgParallax"]
+motion_scale = Vector2(1.16, 0)
+motion_mirroring = Vector2(480, 0)
+
+[node name="WiresSprite" type="Sprite2D" parent="FgParallax/WiresLayer"]
+texture_filter = 1
+texture = ExtResource("4_wires")
+centered = false
+
+[node name="HudOverlay" parent="." instance=ExtResource("18_hud")]

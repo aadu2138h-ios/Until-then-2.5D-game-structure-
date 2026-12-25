@@ -1,0 +1,270 @@
+**CHAPTER 4: STATIC ON THE LINE (50-50)**
+
+---
+
+**SCENE 4.1 — UNREAD MESSAGES**
+
+**[LOCATION]** Aadarsh's small bedroom at 8:30 PM. Rain taps steadily against the barred windowpane. The warm amber tones from earlier chapters have drained away into muted greys and pale streetlight blue.
+
+**[PLAYABLE CHARACTER]** Aadarsh.
+
+**[MUSIC & SFX]** No guitar theme. Only the steady hiss of rain outside and the faint mechanical tick of a wall clock.
+
+**[GAMEPLAY]** Player moves freely around the bedroom while Aadarsh waits for his phone to buzz.
+
+**[INTERACTION 1 — STUDY DESK]**
+*Player inspects the faded purple bus ticket from Chapter 1, tucked under the edge of his desk lamp.*
+
+**AADARSH (Internal):** "Two weeks ago she wrote *Don't spam* on this. Yesterday I sent four messages and got back a single *Hmm*. Funny how a three-letter word can feel heavier than a brick."
+
+**[INTERACTION 2 — BEDROOM MIRROR]**
+*Player inspects the small wall mirror. For a split second, Aadarsh's reflection lags half a beat behind his movement.*
+
+**AADARSH (Internal):** "You're overthinking again, man. Maybe her dad was yelling at home. Maybe she's just tired. Stop turning every quiet afternoon into a crime scene."
+
+**[TRIGGER — PHONE BUZZES ON THE BED]**
+*The screen lights up: **INCOMING CALL — MANALI**. A thin green signal bar hovers in the top-right corner of the UI.*
+
+> **[UI PROMPT]** *Press [E] to answer.*
+
+---
+
+**SCENE 4.2 — FIFTY-FIFTY**
+
+**[CAMERA]** Locks onto a moody half-screen composition: Aadarsh sitting on the edge of his bed on the left; a pulsing audio waveform representing Manali's voice on the right.
+
+**[SFX]** Faint cellular static hums beneath the line.
+
+**AADARSH (Trying to sound light, upbeat):** "Hey! Look who finally remembered her phone makes outgoing calls. I was about to file a missing person report—wait, bad joke, ignore that. How was your day?"
+
+*Three full seconds of dead air. Just soft static and the distant sound of a ceiling fan on her end.*
+
+**MANALI (Flat, distant):** "Fine."
+
+**AADARSH:** "Just 'fine'? That's suspiciously calm for you. Did you eat? Because if you skipped dinner again—"
+
+**MANALI (Cutting in softly):** "Aadarsh. Stop talking for a second."
+
+*The room lights dim subtly by 10%. The audio waveform flattens into a thin jagged line.*
+
+**AADARSH (Voice dropping):** "...Okay. I'm listening. What happened? Is everything okay at home?"
+
+**MANALI:** "It's not home. It's... us."
+
+*The wall clock in Aadarsh's room seems to slow down. Its ticks grow louder.*
+
+**MANALI:** "I've been thinking a lot these past few days. About where this is even going. And honestly... I don't know if we have a future, Aadarsh."
+
+**AADARSH (Blinking, caught completely off guard):** "Whoa—hold on. Where is this coming from? On the terrace you said—"
+
+**MANALI (Sharp, defensive):** "That was one night. Don't make it bigger than it was."
+
+*A sharp crackle of static spikes through the speakers. The shadows behind Aadarsh's wardrobe stretch an inch longer across the floor.*
+
+**MANALI (Tone shifting slightly, quieter now):** "I'm not saying I hate talking to you. I don't. Sometimes I actually look forward to it. That's the problem. One day I think maybe it could work, and the next day I just want to disappear. It's... 50-50 chances, Aadarsh. I'm not sure about us."
+
+> **[PLAYER CHOICE — DURING THE CALL]**
+> **1.** *"50-50? You're talking about us like a coin toss, Manali."* *(Hurt / Direct)*
+> **2.** *"If it's 50-50, then give me a chance to prove the other half."* *(Devoted / Hopeful)*
+> **3.** *"Did someone say something to you? Why the sudden switch?"* *(Curious / Instinctive)*
+
+**[IF CHOICE 1]**
+**AADARSH:** "50-50? You're talking about everything we have like it's a weather forecast. One minute you're laughing at my stupid jokes and leaning on my shoulder, the next you're acting like I'm a stranger."
+**MANALI (Cold mask snapping back):** "I told you from day one I'm not good at this. You're the one who kept pushing."
+
+**[IF CHOICE 2]**
+**AADARSH:** "Look, if you're scared, I get it. I know why trust isn't easy for you. If it feels 50-50 right now, don't run from it—let me show you the good half. I'm not going anywhere."
+**MANALI (A tiny, shaky exhale on the line, quickly hidden):** "You say things like that so easily. You have no idea how messy this is."
+
+**[IF CHOICE 3]**
+**AADARSH:** "Wait. You're hiding something. You didn't sound like this four days ago. Did something happen? Did someone come back into the picture?"
+*Complete, suffocating silence for four seconds. The signal bar flickers red.*
+**MANALI (Too fast, icy):** "Nobody said anything. Stop interrogating me like I'm on trial."
+
+**[SCENE CONTINUES]**
+**MANALI:** "I have to go. My battery's low."
+
+**AADARSH:** "Manali, wait—just tell me if we're meeting tomorrow—"
+
+**[SFX]** *BEEP.* Call disconnected.
+
+*For one eerie second after the call drops, the dark corner near Aadarsh's bedroom door holds a faint rectangular outline—like an unlit doorway standing open in the shadows. When Aadarsh stands up to grab his jacket, the wall is solid plaster again.*
+
+**AADARSH (Muttering, restless):** "I can't sit in this room. I need air."
+
+---
+
+**SCENE 4.3 — RAIN ON THE GLASS**
+
+**[LOCATION]** A rain-slicked commercial street two blocks from Manali's neighborhood. Neon shop signs bleed blurry red and cyan reflections across the wet asphalt.
+
+**[PLAYABLE CHARACTER]** Aadarsh, hood pulled up against the drizzle.
+
+**[MECHANIC NOTE]** The street is nearly empty, yet Aadarsh's **Anxiety Meter** hovers permanently at **35%**—showing that the pressure is no longer coming from crowds, but from inside his own head.
+
+**[GAMEPLAY]** Player walks Aadarsh down the pavement past shuttered storefronts. Near the corner bakery's glowing awning, the camera automatically slows and pans slightly upward across the street.
+
+**[SCRIPTED EVENT — ACROSS THE ROAD]**
+*Under the warm yellow light of a small corner café awning across the wet road stands **MANALI**. She isn't alone.*
+
+*Standing close beside her is a tall, neatly dressed guy with an easy, practiced posture—**KRUTIK**. He leans in slightly to adjust the hood of her jacket, saying something that makes her look down with a conflicted, tense half-smile. He hands her a folded black umbrella. She takes it.*
+
+*Aadarsh stops dead in his tracks. Rain drips steadily off the rim of his hood.*
+
+> **[UI ALERT — ANXIETY METER: 35% ... 58% ... 71%]**
+
+**AADARSH (Internal, whispering):** "...Who is that?"
+
+*Before he can cross, a passing city bus splashes across the lower half of the 2D screen, blocking his view for two seconds with a roar of wet tires and exhaust. When the bus clears, the awning across the street is empty.*
+
+*Aadarsh pulls out his phone with damp, trembling fingers and types a single message:*
+
+> **AADARSH:** *Hey. Are you home? Just making sure you're safe in this rain.*
+
+*Three dots appear immediately. Then vanish. Appear again. Vanish. Finally, a reply lands:*
+
+> **MANALI:** *Yeah. Been in my room since 7. Going to sleep.*
+
+*Aadarsh stares at the glowing text on his screen.*
+
+**[SFX]** Beneath the patter of rain, a faint, dry *CLICK* sounds right behind his ear—like a key turning inside a lock. Aadarsh spins around. Only wet, empty pavement and a flickering streetlamp humming in the mist.
+
+**[FADE TO BLACK — END OF CHAPTER 4]**
+
+---
+
+---
+
+**CHAPTER 5: THE CLOSED DOOR**
+
+---
+
+**SCENE 5.1 — CLOSING THE DOOR**
+
+**[LOCATION]** Aadarsh's bedroom, two nights later. No desk lamp on—only the pale glare of his phone screen illuminating his face in the dark.
+
+**[MUSIC & SFX]** A low, hollow drone. Rain is gone; the night outside is dead silent.
+
+**[PLAYABLE CHARACTER]** Aadarsh (seated; limited UI interaction).
+
+*The call is already three minutes in. Manali's voice sounds rehearsed—like someone reading from a script so she won't break halfway through.*
+
+**MANALI:** "I've already made up my mind, Aadarsh. I'm closing the door on this. We don't have a future, and I don't want to be in a relationship. Not right now. Not like this."
+
+**AADARSH (Voice tight, cracking slightly):** "Just like that? You're just shutting it off? Manali, talk to me for real—not through that wall you put up. Last week you let me see who you actually are. You can't tell me none of that mattered."
+
+**MANALI (Voice hardening):** "Don't make this harder than it needs to be. You deserve someone normal who can give you everything out in the open. I'm not that person. I'm closing the door, Aadarsh. Please don't keep knocking on it."
+
+*Noticeably, she never once mentions Krutik.*
+
+> **[PLAYER CHOICE — FINAL WORDS ON THE CALL]**
+> **1.** *"I saw you in the rain two nights ago. Who was he?"* *(Confront)*
+> **2.** *"You don't actually believe what you're saying. I can hear it in your voice."* *(See through her)*
+> **3.** *"...Okay. If closing the door makes you feel safe, I won't force it open."* *(Quiet devastation)*
+
+**[IF CHOICE 1]**
+**AADARSH:** "You told me you were asleep in your room at seven. I saw you under the corner awning with another guy. Just be honest with me—is that why you're doing this?"
+*A sharp intake of breath on the other end. Silence stretches like wire pulled too tight.*
+**MANALI (Cold, brittle):** "You're following me now? That's exactly why this won't work. Goodbye, Aadarsh."
+
+**[IF CHOICE 2]**
+**AADARSH:** "You're lying to both of us. When you actually don't care, you joke around. You only sound this cold when you're trying to convince yourself."
+**MANALI (Voice trembling for half a second before locking down):** "Stop acting like you know me better than I do. Just leave it alone. Goodbye, Aadarsh."
+
+**[IF CHOICE 3]**
+**AADARSH:** "...Okay. I promised I wouldn't hurt you, and I meant it. If closing the door is what you need, I'll step back. Even if it breaks me."
+*On the other end, there is a faint muffled hitch—almost a suppressed sob—instantly cut off as her thumb hits mute, then disconnect.*
+
+**[SFX]** *BEEP.* Followed instantly by a loud, physical **SLAM** and **DEADBOLT CLICK** that echoes inside Aadarsh's own empty apartment.
+
+*The UI glitches for the first time in the game: the Anxiety Meter shoots straight to **88%** despite nobody being in the room. The health/status corner briefly flashes corrupted text—**"SIGNAL LOST"**—before resetting.*
+
+*Aadarsh drops the phone onto the mattress and buries his face in his hands. The room sits in suffocating stillness for five long seconds.*
+
+*Then—* **BZZT. BZZT.**
+
+*A text lights up the screen from **AKSHU**.*
+
+> **AKSHU:** *Aadarsh. Are you awake?*
+> **AKSHU:** *Please come to the bench near Station Road. Don't tell Manali I messaged you. You deserve to know the truth.*
+
+---
+
+**SCENE 5.2 — WHAT SHE NEVER SAID**
+
+**[LOCATION]** A quiet corner bench under a buzzing sodium streetlamp near Station Road. 10:45 PM. Stray fog clings low to the curb.
+
+**[SPRITE EVENT]** **AKSHU** stands beside the bench, arms crossed tightly, glancing nervously back down the street as Aadarsh walks up. Her expression is tired and deeply guilty.
+
+**[MUSIC & SFX]** Soft, somber cello underscores the scene, thin and fragile.
+
+**AADARSH (Hollow, trying to manage a weak smile):** "Hey, Akshu. Look, if she sent you to make sure I'm not—"
+
+**AKSHU (Shaking her head quickly):** "She doesn't know I'm here. She'd kill me if she found out I called you."
+
+*Akshu sits on the edge of the bench and gestures for Aadarsh to sit. He stays standing, hands jammed deep into his hoodie pockets.*
+
+**AKSHU:** "She told me she ended things tonight. Said she 'closed the door.'"
+
+**AADARSH (Bitter laugh, staring at the asphalt):** "Yeah. Very clean. Very final. No future, apparently."
+
+**AKSHU (Voice dropping, urgent):** "Aadarsh, listen to me. I can't watch her wreck both of you in silence anymore. Every night for the past week—around one or two in the morning—she calls me."
+
+*Aadarsh looks up sharply.*
+
+**AADARSH:** "What?"
+
+**AKSHU:** "She doesn't act tough with me, Aadarsh. She sits in the dark in her room and cries until she can't breathe. She *does* care about you. Way more than she'll ever admit to your face. That's what's freaking her out."
+
+**AADARSH (Confused, heart hammering):** "Then why—if she feels that way, why did she push me out? Why lie to me?"
+
+*Akshu hesitates, looking down at her clenched fingers.*
+
+**AKSHU:** "...Because Krutik came back."
+
+*The ambient cello note drops an octave. The sodium light above flickers once.*
+
+**AADARSH:** "Krutik. Her ex."
+
+**AKSHU:** "He messaged her out of nowhere ten days ago. Apologized for everything, started showing up near her lane, saying all the easy, familiar things she's used to hearing. With you, everything feels real—and real scares her to death because of how she grew up. With Krutik, she doesn't have to let her guard down. She already knows how he hurts her, so she thinks she can control it."
+
+*Aadarsh steps back half a pace, leaning against the iron lamppost as his chest tightens.*
+
+> **[UI ALERT — ANXIETY METER: 91% — GLITCHING]**
+> *Screen edges bleed static grey. Distant phantom crowd chatter briefly whispers through the empty street.*
+
+**AADARSH (Quiet, devastated):** "She couldn't even tell me. Not once. I asked her if someone came back, and she acted like I was crazy for asking. She cried to you every night... and gave me '50-50' and a locked door."
+
+**AKSHU (Stepping closer, genuinely worried):** "Aadarsh, hey—breathe. I didn't tell you this to hurt you. I told you because I didn't want you thinking you meant nothing to her. She's confused, she's scared, and she's making a huge mistake. Just... give her space for tonight, okay? Go home and sleep. Please."
+
+*Aadarsh doesn't answer right away. He stares down the foggy road leading toward the dark railway underpass.*
+
+**AADARSH (Quietly, voice eerily calm):** "Thanks for telling me, Akshu. Seriously. At least someone was honest with me."
+
+**AKSHU:** "Promise me you're going straight home?"
+
+**AADARSH (Giving a faint, distant nod):** "Yeah. Get home safe."
+
+---
+
+**SCENE 5.3 — THE WRONG TURN (BRIDGE TO CHAPTER 6)**
+
+**[GAMEPLAY]** Akshu walks left toward the lit main street and fades out of frame. Control returns to the player.
+
+*The road home lies to the **LEFT**—bright, familiar, safe. An invisible narrative hesitation slows Aadarsh's steps if the player walks left:*
+
+**AADARSH (Internal, if walking left):** "Go back to that quiet room? Stare at that ceiling until morning? No. I can't breathe in there."
+
+*To the **RIGHT** lies the foggy shortcut past the construction lane and the dark underpass—the exact place printed on the missing person flyer in Chapter 1.*
+
+*As the player walks right, Aadarsh pulls out his phone, opens the **Voice Recorder**, and presses the red record button. A small pulsing red dot appears in the top-left corner of the screen: **REC 00:01**.*
+
+**AADARSH (Speaking softly into the mic as he walks into the fog):** "Hey, Manali. I'm not going to send this. Don't worry—I won't knock on your door. I just... I talk too much when my head gets loud, you know? And tonight it's really loud..."
+
+*Ahead in the dense mist, the streetlamp over the underpass sputters violently. Somewhere deeper in the dark construction lane, something heavy and metallic **scrapes** slowly across concrete.*
+
+*Aadarsh stops. His brow furrows—curiosity cutting straight through his grief.*
+
+**AADARSH (Whispering):** "...Wait. What is that?"
+
+**[SCREEN CUTS TO BLACK — REC 00:47 FREEZES ON SCREEN — END OF CHAPTER 5]**

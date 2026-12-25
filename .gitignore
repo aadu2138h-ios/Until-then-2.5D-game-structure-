@@ -1,0 +1,16 @@
+# Godot 4 generated cache/imports
+.godot/
+**/.godot/
+.import/
+export_presets.cfg
+*.translation
+
+# OS / editor noise
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Local builds / Python cache
+build/
+__pycache__/
+*.pyc

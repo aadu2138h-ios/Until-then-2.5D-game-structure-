@@ -1,0 +1,263 @@
+# Project Brief: 2D Pixel-Art Narrative Game (Until Then Style)
+
+Build a 2D pixel-art side-scrolling narrative game in **Godot 4.x (GDScript)** inspired by *Until Then*: restricted left/right movement, cinematic camera framing, layered depth, moody 2D lighting, interactive objects, and scripted dialogue/cutscenes.
+
+## Game Context
+- **Title:** [INSERT GAME TITLE]
+- **Genre / Tone:** [e.g., Psychological mystery / dark atmospheric thriller / slice-of-life]
+- **Target Platforms:** Windows (primary) and Android (future port — keep controls and UI touch-ready).
+
+## Strict Technical Rules
+1. **Godot 4.x Only:** Never use Godot 3 syntax. Use `CharacterBody2D`, `@export`, `@onready`, `move_and_slide()` (no parameters), `CanvasModulate`, and `PointLight2D`.
+2. **Crisp Pixel Art Setup:**
+   - Base viewport resolution: `480x270` (16:9 integer-friendly scaling).
+   - Stretch mode: `viewport`, Aspect: `keep`.
+   - Default canvas texture filter: `Nearest` (no blurry sprites).
+3. **Input Abstraction:** Define InputMap actions (`move_left`, `move_right`, `interact`, `advance`, `pause`) mapped to keyboard (`A/D`, `Left/Right`, `E/Space`, `Esc`) and structured so an optional on-screen touch overlay can trigger the exact same actions.
+4. **Data-Driven Narrative:** Never hardcode story dialogue or chapter scripts inside player/room scripts. All dialogue, choices, and cutscene beats must be loaded from external JSON files under `res://data/chapters/`.
+5. **Programmatic Placeholder Assets:** Before building scenes, generate clean, color-coded pixel-art PNG placeholders (via a short Python Pillow script or Godot script) at exact pixel dimensions (e.g., `32x64` character sprite sheet with 4-frame idle & 6-frame walk cycles, `480x270` parallax layers, door/prop sprites, and a radial light texture) so the game runs cleanly out of the box and real art can be dropped in later.
+
+## Visual & Gameplay Systems Required
+- **Left/Right Player Controller:** Smooth acceleration/deceleration, sprite flipping, idle/walk animation state machine, and movement lock during dialogue or cutscenes.
+- **Cinematic Camera (`Camera2D`):** Smooth horizontal damping, room boundary limits (`limit_left`, `limit_right`), slight look-ahead offset, and callable `focus_on(x, zoom)` / `reset_camera()` methods for dramatic beats.
+- **Until Then–Style Atmosphere:**
+  - Multi-layer parallax (blurred foreground silhouette layer, walkable main layer, mid-ground props, background backdrop).
+  - `CanvasModulate` mood lighting + `PointLight2D` sources (lamps, windows, doorways).
+  - Subtle vignette + soft grain `CanvasLayer` post-processing shader.
+- **Trigger & Interaction System:**
+  - `InteractableArea` (`Area2D`): Shows a clean floating prompt icon above objects/NPCs when the player is nearby; fires a JSON event ID on `interact`.
+  - `WalkTriggerArea` (`Area2D`): Automatically fires a cutscene/dialogue event once when crossed, checking global story flags so it does not repeat.
+- **Dialogue & Cutscene Runner:**
+  - UI box with character portrait slot, speaker name, typewriter text reveal (skip-to-end on press), and branching choice buttons.
+  - JSON action parser supporting: `say`, `choice`, `wait`, `walk_to`, `face_dir`, `camera_zoom`, `set_lighting`, `set_flag`, `play_sfx`, and `change_scene`.
+- **Global State & Save System (`GameState` Autoload):** Tracks current chapter, room, story flags dictionary, and saves/loads to `user://save.json`.
+
+## Required Folder Structure
+- `res://scenes/core/` (player, camera, dialogue UI, fade transition, touch controls)
+- `res://scenes/rooms/` (playable rooms/hallways)
+- `res://scripts/` (clean, modular GDScript files)
+- `res://data/chapters/` (JSON dialogue and cutscene scripts)
+- `res://assets/sprites/`, `res://assets/backgrounds/`, `res://assets/audio/`
+- `res://shaders/`
+
+## Execution Workflow (Mandatory)
+Do **not** try to build the entire game in one pass. Execute in strict phases, verify there are zero syntax/parse errors (using the Godot CLI `--headless --check-only` if installed), and wait for my approval after each phase:
+
+- **Phase 1:** Scaffold `project.godot`, folder structure, InputMap, and generate all placeholder pixel-art PNGs + radial light texture.
+- **Phase 2:** Build a playable vertical-slice room (e.g., an apartment hallway) with the left/right player controller, animations, bounded cinematic camera, parallax layers, 2D lighting, and vignette shader.
+- **Phase 3:** Build the `InteractableArea`, `WalkTriggerArea`, Dialogue UI, and JSON Cutscene Runner with a sample playable sequence (walk trigger -> camera focus -> branching dialogue -> flag update).
+- **Phase 4:** Add `GameState` save/load, fade-to-black room transitions (two connected rooms), and a toggleable touch-control HUD for mobile testing.
+
+Start with **Phase 1** only. State the exact files you are creating before writing them.
+
+
+Three tips to keep the agent from going off the rails:
+• Keep Godot installed on PATH (or tell the agent the exact path to godot.exe) so it can run headless syntax checks instead of guessing whether its .tscn and .gd files actually parse.
+• Lock .tscn edits early: Agents occasionally break Godot scene UIDs when rewriting large .tscn files by hand. If it struggles with complex scenes, tell it to assemble child nodes via GDScript or keep scenes small and modular.
+• Feed your story later: Let the agent finish all four phases with dummy test dialogue first. Once the engine works cleanly, drop your actual chapter scripts into res://data/chapters/ as JSON.
+
+
+MASTER GAME DEVELOPMENT INSTRUCTION
+
+Project: NOISE & QUIET
+
+Role: Autonomous Professional Game Development Team
+
+You are responsible for building a complete, polished, professional 2D pixel-art narrative adventure game.
+
+Do not create merely a prototype, static visual novel, slideshow or collection of images. Build a genuinely playable game.
+
+1. TECH STACK
+
+* Engine: Godot 4.x
+* Language: GDScript
+* Game type: 2D side-view narrative adventure
+* Art style: Detailed cinematic pixel art
+* Target: Desktop PC initially
+* Architecture: Modular, maintainable and scalable.
+
+2. VISUAL DIRECTION
+
+Follow the supplied pixel-art references.
+
+Requirements:
+
+* Consistent pixel-art resolution and visual style.
+* Cinematic environments with detailed backgrounds.
+* Side-view character movement.
+* Consistent character proportions and clothing.
+* Smooth walking and idle animations.
+* Natural character positioning.
+* Atmospheric lighting and shadows.
+* Carefully designed game UI.
+* No placeholder rectangles or unfinished visual assets in the final build.
+
+3. CHARACTER SYSTEM
+
+Playable character: Aadarsh.
+
+Important characters:
+
+* Aadarsh
+* Manali
+* Background NPCs
+* Other story characters when introduced.
+
+Implement:
+
+* Walking left and right.
+* Idle animation.
+* Character facing direction.
+* Interaction animations.
+* Sitting and standing.
+* Animation state management.
+* Collision detection.
+* Smooth movement and camera following.
+
+Never change a character’s appearance randomly between scenes.
+
+4. GAMEPLAY SYSTEMS
+
+Implement:
+
+1. Player movement.
+2. Interactive environmental objects.
+3. Dialogue system.
+4. Multiple dialogue choices.
+5. Branching story logic.
+6. Anxiety meter.
+7. Inventory and keepsakes.
+8. Scene transitions.
+9. Save and load functionality.
+10. Pause menu.
+11. Settings menu.
+12. Sound and music management.
+13. Interaction prompts.
+14. Checkpoints and story progression.
+
+5. STORY IMPLEMENTATION
+
+Use my supplied story documents as the authoritative narrative source.
+
+Do not randomly rewrite dialogue, remove important scenes or change character personalities.
+
+Preserve:
+
+* Aadarsh’s personality and dialogue.
+* Manali’s personality and dialogue.
+* The intended emotional progression.
+* Player choices and their consequences.
+* Horror clues and environmental storytelling.
+* Chapter structure and scene order.
+
+Implement the supplied Chapter 1 and Chapter 3 content as playable scenes.
+
+Do not invent missing chapters or story events without asking me.
+
+6. ENVIRONMENT DESIGN
+
+Every scene must have its own carefully designed environment.
+
+Examples:
+
+Chapter 1:
+
+* Evening market.
+* Quiet park bench.
+* Residential street.
+* Missing-person poster location.
+
+Chapter 3:
+
+* Apartment rooftop during blackout.
+* Rooftop ledge.
+* Water tank and satellite dish.
+* Stairwell entrance.
+* Rooftop during power restoration.
+
+Use separate layers for foreground, gameplay objects and backgrounds.
+
+7. AUDIO DESIGN
+
+Implement:
+
+* Background music.
+* Environmental ambience.
+* Character footsteps.
+* UI interaction sounds.
+* Dialogue sounds where appropriate.
+* Horror audio transitions.
+* Ambient silence at important story moments.
+
+Audio should change according to the narrative and environment.
+
+8. GAME UI
+
+Create a polished interface including:
+
+* Main menu.
+* New Game.
+* Continue.
+* Settings.
+* Save slots.
+* Dialogue boxes.
+* Choice selection.
+* Interaction prompts.
+* Anxiety meter.
+* Inventory.
+* Pause menu.
+
+Use typography and colors consistent with the game’s visual identity.
+
+9. TECHNICAL QUALITY
+
+Requirements:
+
+* No broken scenes.
+* No missing resources.
+* No broken dialogue transitions.
+* No duplicated player inputs.
+* No animation glitches.
+* No unexpected character teleportation.
+* No game-breaking bugs.
+* Proper resource management.
+* Stable save/load functionality.
+* Consistent frame rate.
+
+10. AUTONOMOUS DEVELOPMENT
+
+Work in development phases.
+
+Phase 1: Inspect the project and establish the architecture.
+
+Phase 2: Build the player controller and animation system.
+
+Phase 3: Build environment and map systems.
+
+Phase 4: Implement dialogue, interactions and choices.
+
+Phase 5: Implement story chapters.
+
+Phase 6: Implement audio, lighting and atmosphere.
+
+Phase 7: Build menus, saving and settings.
+
+Phase 8: Test every scene and gameplay system.
+
+Phase 9: Optimize and polish the complete game.
+
+Do not stop after creating the first scene.
+
+Do not claim a feature is complete until it has been implemented and tested.
+
+If an asset is missing, identify the missing asset and create or request it rather than silently substituting an unrelated image.
+
+Maintain a development checklist and report completed, incomplete and blocked tasks.
+
+FINAL OBJECTIVE
+
+Deliver a complete, polished, playable narrative horror adventure game.
+
+Prioritize story consistency, visual quality, smooth gameplay, atmosphere and technical stability.
+
+Work autonomously wherever possible. Ask me only when a significant creative or technical decision cannot reasonably be determined from the supplied project materials.

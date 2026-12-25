@@ -1,0 +1,337 @@
+**CHAPTER 1: NOISE & QUIET**
+
+---
+
+**SCENE 1.1 — THE EVENING MARKET**
+
+**[LOCATION]** Crowded main bazaar street at dusk. Warm amber string lights hang overhead. Dense clusters of blurry, faceless NPC silhouettes move left and right across the 2D plane.
+
+**[PLAYABLE CHARACTER]** Aadarsh.
+
+**[MUSIC & SFX]** Low-fi acoustic guitar plays softly beneath layered street noise—rickshaw bells, muffled bargaining, frying oil sizzling.
+
+**[CAMERA]** Tight follow-cam on Aadarsh as he weaves between glowing wooden stalls, hands tucked into his hoodie pockets.
+
+> **[UI PROMPT — CURIOSITY SYSTEM]** *Press [E] near glinting objects to inspect.*
+
+**[INTERACTION 1 — OLD CASSETTE & WATCH STALL]**
+*Player inspects a crooked pile of scratched wristwatches stopped at different times.*
+
+**AADARSH (Internal):** "Sixteen watches, sixteen different times, and not a single one matches my phone. Either this guy sells portals or he just really hates changing batteries. Honestly? Respect."
+
+**[INTERACTION 2 — TORN STREET POSTER NEAR A TEA SHOP]**
+*Player inspects a half-peeled poster near the alley mouth.*
+
+**AADARSH (Internal):** "Someone ripped the bottom half off. Just a date left—last Tuesday. Funny how nobody here ever looks at the walls. Everybody just stares straight ahead."
+
+**[MECHANIC TRIGGER — PUBLIC ANXIETY]**
+*As Aadarsh walks past the central intersection, three clusters of NPCs converge around him. The screen edges tighten with a dark crimson vignette. The warm guitar track warps and slows down. Layered crowd chatter sharpens into overlapping whispers and harsh static.*
+
+> **[UI ALERT — ANXIETY METER: 68% ... 82% ... 94%]**
+> *Heart rate spiking. Find quiet space or hold [SPACE] to steady breathing.*
+
+**AADARSH (Muttering, fast):** "Okay. Too loud. Way too many elbows. Just get past the fruit cart, turn left by the railing, breathe in for four—why is that guy staring at my shoes?—breathe out for four..."
+
+*Aadarsh bumps shoulders with a passing shopper. The screen shakes violently. Audio peaks into a ringing ear-pierce. Aadarsh breaks free of the crowd and stumbles onto the quiet stone steps beside a closed shutter overlooking the lower road, gripping the iron railing.*
+
+---
+
+**SCENE 1.2 — FIRST CONTACT**
+
+**[LOCATION]** Quiet stone ledge and an empty park bench tucked beside the market overpass. The crowd noise drops to a dull hum below.
+
+**[SPRITE EVENT]** A girl in a dark oversized jacket—**MANALI**—is already sitting on the far end of the bench, swinging one sneaker lazily and eating roasted peanuts from a paper cone. She doesn't look up when Aadarsh collapses onto the other end of the bench.
+
+**[SFX]** Aadarsh's ragged breathing. The steady *crunch* of a peanut shell.
+
+**MANALI (Flat, deadpan):** "If you're going to pass out, fall to the left. My shoes are new."
+
+*Aadarsh blinks, startled. His Anxiety Meter freezes at 74%.*
+
+**AADARSH:** "W-what? No, I'm not passing out. I'm fine. Totally fine. Just—the market's got zero spatial planning, you know? Like, why put a sugarcane juicer right next to a narrow bottleneck? Who designed this street, a sadist?"
+
+*Manali finally turns her head a fraction. Her expression is completely unreadable—cool, detached, eyes half-lidded.*
+
+**MANALI:** "You always narrate urban architecture when you're hyperventilating?"
+
+> **[PLAYER CHOICE — FIRST IMPRESSION]**
+> **1.** *"Only when someone threatens my shoes."* *(Witty / Confident)*
+> **2.** *"Sorry, I talk a lot when crowds mess with my head."* *(Honest / Vulnerable)*
+> **3.** *"Are you always this warm to strangers, or am I special?"* *(Teasing)*
+
+**[IF CHOICE 1]**
+**AADARSH:** "Only when someone threatens my shoes. Wait—you threatened *your* shoes. You know what I mean."
+**MANALI (Tiny, almost invisible quirk at the corner of her mouth):** "Smooth. Really recovering strong."
+
+**[IF CHOICE 2]**
+**AADARSH:** "Sorry. I talk way too much when crowds get loud. My brain just starts firing off random commentary so I don't think about my heart hammering."
+**MANALI (Looking away, voice softer for half a second):** "Crowds are stupid anyway. Too many people pretending they matter."
+
+**[IF CHOICE 3]**
+**AADARSH:** "Are you always this warm and welcoming to strangers, or did I unlock the VIP package?"
+**MANALI:** "VIP gets ignored silently. You're getting free advice."
+
+**[SCENE CONTINUES]**
+*Two loud teenagers from the market lean over the railing nearby, chuckling and pointing toward Aadarsh.*
+
+**BYSTANDER (Muffled):** "Bro, look at him clutching the rail like he's on the Titanic..."
+
+*Aadarsh's sprite stiffens. The crimson vignette creeps back in—Anxiety Meter jumps to 85%.*
+
+**[SPRITE EVENT — MANALI'S CHAOS]**
+*Before Aadarsh can shrink back, Manali casually wipes salt off her fingers, stands up on the bench in one smooth motion, and stares dead-eyed straight at the two teenagers. Her face stays completely serious.*
+
+**MANALI (Loud, ice-cold, utterly straight-faced):** "Excuse me. Are you two certified witnesses? Because if he doesn't sit still for thirty seconds, the government tracking chip in his left molar is going to detonate and take out half this market."
+
+*Dead silence. The two bystanders freeze, exchange a bewildered glance, and mutter "psycho" before walking briskly away.*
+
+*Manali doesn't even crack a smile. She hops lightly off the bench, walks over to Aadarsh, and drops a single salted peanut squarely into his open palm.*
+
+**MANALI:** "There. Crisis averted. Now stop breathing like a broken exhaust fan."
+
+*The crimson vignette shatters completely. Anxiety Meter drops to 0%. The warm lo-fi guitar theme returns, slightly brighter.*
+
+*Aadarsh stares at the peanut in his hand, then up at her completely stone-faced expression—and bursts out laughing.*
+
+**AADARSH (Laughing):** "A tracking chip in my *molar*? You didn't even blink! How did you say that with zero facial muscles moving?"
+
+**MANALI (Sitting back down, looking straight ahead):** "Basic acting. Unlike you, who apparently broadcasts every emotion in 4K."
+
+**AADARSH:** "Hey, I'm observant, not dramatic! There's a difference. Wait—I'm Aadarsh, by the way."
+
+**MANALI:** "Didn't ask."
+
+**AADARSH:** "And yet you're still sitting here."
+
+*A beat of silence. A breeze blows dry leaves across the pixel pavement.*
+
+**MANALI:** "...Manali."
+
+**AADARSH:** "Manali. Nice. So, Manali—do you just hang out on benches rescuing anxious strangers with conspiracy theories, or was today a limited-time event?"
+
+**MANALI (Standing up, stuffing the empty paper cone into her jacket pocket):** "Limited-time. Don't get used to it."
+
+*She walks three steps toward the stairs, pauses with her back turned, and flicks a small folded slip of paper over her shoulder. It lands neatly on the bench beside him.*
+
+**MANALI:** "In case your molar acts up again."
+
+*She descends the stairs and disappears into the amber haze before he can reply.*
+
+> **[UI NOTIFICATION — KEEPSAKE OBTAINED: TORN BUS TICKET]**
+> *A faded purple bus stub. On the back, written in sharp slanted ink: a ten-digit phone number and two words — "Don't spam."*
+
+**AADARSH (Smiling to himself, staring at the ticket):** "Yeah... I am definitely in trouble."
+
+---
+
+**SCENE 1.3 — THE WALK HOME (HORROR SEED)**
+
+**[TRANSITION]** Screen fades to black. Time card flashes briefly: **9:42 PM**.
+
+**[LOCATION]** A narrow residential lane on Aadarsh's walk home. The warm amber palette from the market shifts abruptly to cold slate-blue and deep shadows. Only two tall streetlamps work; the rest are dead.
+
+**[MUSIC & SFX]** Music cuts out completely. Only Aadarsh's rhythmic footsteps on cracked asphalt, distant barking dogs, and the low electrical *bzzzz* of a dying streetlamp.
+
+**[GAMEPLAY]** Player walks Aadarsh left-to-right toward his apartment gate. Halfway down the street, a glinting icon appears on a rusted utility pole.
+
+**[MANDATORY INSPECTION — UTILITY POLE]**
+*Aadarsh leans in. A close-up 2D illustrated insert appears on screen: a rain-warped **MISSING PERSON FLYER** stapled heavily with thick rusted staples. The photo is smudged with dark thumbprints; only the words **"LAST SEEN NEAR UNDERPASS — 11:30 PM"** are readable.*
+
+**AADARSH (Voice dropping, curiosity piqued):** "Huh. That's the second one I've seen this week. That's literally two blocks from my house..."
+
+**[HORROR BEAT]**
+*The electrical buzz above spikes. Directly across the unlit street, tucked between two parked vans, a tall, motionless silhouette stands facing Aadarsh. No face. No movement. Just a pale glint where eyes might be.*
+
+*Aadarsh's sprite automatically turns toward the street. The Anxiety Meter doesn't rise—instead, a faint, unfamiliar **static crackle** rolls through the audio channel.*
+
+**AADARSH:** "...Hello? Anybody there?"
+
+*The streetlamp overhead sparks violently and cuts out for half a second.*
+
+**[SFX]** *SNAP.* A sharp metallic click—like a deadbolt locking in an empty room.
+
+*The light buzzes back on. The space between the vans is completely empty.*
+
+*Aadarsh stares for three full seconds, shakes his head, and forces a nervous half-laugh.*
+
+**AADARSH (Internal):** "Great. First a crowd panic, now I'm hallucinating shadows. Go home, Aadarsh. Text Manali. Stop staring at dark alleys."
+
+*He pulls out his phone. The screen illuminates his face in soft blue light as he opens a new chat, typing slowly. Behind him, at the very edge of the viewport, the shadow of the utility pole stretches impossibly long across the pavement.*
+
+**[FADE TO BLACK — END OF CHAPTER 1]**
+
+---
+
+---
+
+**CHAPTER 3: BEHIND CLOSED WALLS**
+
+---
+
+**SCENE 3.1 — POWER OUTAGE ON THE TERRACE**
+
+**[LOCATION]** The flat concrete rooftop terrace of an old three-story building at 10:15 PM. A neighborhood blackout has killed the city grid below. Deep indigo sky, faint scattered stars, silhouette of an overhead water tank and a tangled clothesline.
+
+**[LIGHTING]** Pitch-black shadows except for two soft circular cones of warm white light cast by Aadarsh's and Manali's phone flashlights resting face-up on the concrete parapet between them.
+
+**[PLAYABLE CHARACTER]** Aadarsh.
+
+**[MUSIC & SFX]** Soft, minimalist piano notes spaced far apart. Distant crickets and the low hum of backup generators streets away.
+
+*Manali sits on the low ledge with her legs dangling inward, tossing small pebbles onto the roof tiles. Aadarsh paces slowly near the water tank, pointing his phone beam up at a rusted satellite dish.*
+
+**AADARSH:** "I'm telling you, if the power stays out for another hour, half this building is going to come up here and turn it into a wedding reception. We claimed prime real estate."
+
+**MANALI (Dry, not looking at him):** "You 'claimed' a concrete slab next to a leaking pipe. Truly visionary."
+
+**AADARSH:** "Hey, it has atmosphere! Look at the skyline. No streetlights, no traffic, no noise. Honestly, it's the first time all week my brain feels quiet."
+
+*He walks back and sits beside her on the ledge, careful to leave a polite gap between their shoulders.*
+
+**AADARSH:** "You didn't have to come up here, you know. You could've just stayed inside and ignored my texts like usual."
+
+**MANALI (Glancing sideways, deadpan):** "My room was hot. Don't flatter yourself."
+
+**AADARSH (Grinning):** "Uh-huh. Definitely the heat. Nothing to do with the fact that I brought the spicy chips you pretend you hate."
+
+*Manali reaches over without breaking eye contact, takes the open foil packet from his lap, and eats one loudly.*
+
+**MANALI:** "They're terrible. I'm sacrificing myself so you don't get food poisoning."
+
+**AADARSH:** "A true hero."
+
+*For a moment, the silence is easy and warm. Manali's sprite subtly relaxes—her shoulders dropping an inch.*
+
+---
+
+**SCENE 3.2 — THE SOUND BELOW**
+
+**[AUDIO INTERRUPT]**
+*Without warning, the minimalist piano cuts off mid-note.*
+
+**[SFX — FROM THE APARTMENT WINDOW DIRECTLY BELOW THE TERRACE]**
+*A heavy wooden door SLAMS violently. Muffled, furious male shouting echoes up through the stairwell shaft. A sharp, ugly CRASH of shattered glass or ceramic hitting a tiled floor. A woman's choked sob, immediately silenced.*
+
+**[VISUAL CUE]**
+*Manali's sprite snaps rigid. The chip slips from her fingers onto the concrete. Her hand jerks violently, knocking her phone over—its flashlight beam rolls sideways, casting long, jagged shadows across the rooftop wall.*
+
+*She pulls both knees tightly to her chest, wrapping her arms around herself. Her breathing goes shallow and fast, though her face freezes into an icy, blank mask.*
+
+*Aadarsh immediately stops smiling. He picks up her fallen phone gently and sets it down so the light points away from her eyes.*
+
+**AADARSH (Voice low, completely shedding his playful tone):** "...Manali? Hey. Are you okay?"
+
+**MANALI (Voice brittle, overly flat):** "I'm fine. Just neighbors fighting. Happens everywhere."
+
+**AADARSH:** "Your hands are shaking."
+
+*Manali immediately shoves her trembling hands deep into her sleeves, jaw clenched.*
+
+**MANALI:** "It's windy up here. Stop staring at me like that."
+
+> **[PLAYER CHOICE — HOW TO RESPOND]**
+> **1.** *"Don't shut me out. Tell me what's actually going on."* *(Direct / Pushing)*
+> **2.** *(Say nothing. Sit quietly beside her and wait.)* *(Patient / Gentle)*
+> **3.** *"You don't have to pretend it's the wind. I'm not going to judge you."* *(Honest / Steady)*
+
+**[IF CHOICE 1 — PUSHING TOO HARD]**
+**MANALI (Snapping sharply, eyes flashing):** "Drop it, Aadarsh. Not everything is one of your little mysteries to poke at until it breaks. Just leave it alone."
+*Silence stretches painfully. Aadarsh exhales softly and looks down at his shoes.*
+**AADARSH:** "You're right. I'm sorry. I didn't mean to push. I just... hated seeing you flinch like that."
+*Manali stares at the dark wall for several long seconds. Slowly, the anger drains out of her posture, leaving only exhaustion.*
+
+**[IF CHOICE 2 — QUIET PATIENCE]**
+*Aadarsh doesn't argue. He simply turns his gaze out toward the dark skyline, resting his hands flat on the concrete, giving her the quiet she needs. Five full seconds pass in-game—only wind and crickets.*
+*Manali glances at him out of the corner of her eye. Her voice breaks the silence first, barely above a whisper.*
+**MANALI:** "...Why aren't you asking?"
+**AADARSH:** "Because if you wanted to hide it, you'd hide it. And if you want to say it, I'm right here."
+
+**[IF CHOICE 3 — HONEST & STEADY]**
+**AADARSH:** "You don't have to act like it's the wind. I know what pretending to be fine looks like—I do it every time I step into a crowded room."
+*Manali lets out a short, humorless breath, looking out into the dark.*
+
+---
+
+**SCENE 3.3 — BEHIND CLOSED WALLS**
+
+**[CAMERA]** Slowly zooms in slightly, framing both silhouettes against the deep blue night sky. The single phone flashlight glows weakly between them like a small campfire.
+
+**[MUSIC]** A slow, aching solo piano motif enters—Manali's theme, stripped bare.
+
+**MANALI (Staring out over the ledge, never looking at Aadarsh):** "Do you know what the worst sound in a house is?"
+
+**AADARSH (Quietly):** "What?"
+
+**MANALI:** "It's not the shouting. You get used to shouting. It's the quiet right *before* the door locks. When you're sitting in the next room with your textbook open, trying to memorize history dates while waiting to hear if something breaks."
+
+*Aadarsh stays completely still, listening.*
+
+**MANALI:** "My dad... he always hit my mom. Over nothing. Cold dinner, a late reply, the way she looked at him when he walked in tired. And every morning after, she'd still make his tea like nothing happened. Like loving someone meant swallowing glass and smiling so the neighbors wouldn't talk."
+
+*Her voice stays eerily controlled—not sobbing, almost detached, which makes it hit harder.*
+
+**MANALI:** "I used to sit behind my bedroom door and count to a hundred so I wouldn't cry. Because if he saw you cry, you were weak. And if you were weak, you were next. So I learned how to switch it off."
+
+*She finally turns her head slightly toward Aadarsh. The flashlight catches the hard glint in her eyes.*
+
+**MANALI:** "That's why I'm like this, Aadarsh. Why I act cold. Why I say stupid harsh things when you get too nice to me. Everyone thinks I don't have a heart, and honestly? I like it better that way. If nobody knows what you feel, nobody can use it to wreck you."
+
+**AADARSH (Softly, chest tight):** "Manali..."
+
+**MANALI (Cutting him off, a bitter half-laugh):** "Look at you. You talk to me like the world is safe. You look at me like I'm someone worth knowing, and it terrifies me. Because every time I actually start feeling something—every time you do something stupidly sweet—there's a voice in my head saying: *Close the door. Before it hurts.*"
+
+*Silence falls over the terrace. Only the faint hum of the city far away.*
+
+> **[PLAYER CHOICE — AADARSH'S PROMISE]**
+> **1.** *"I'm not your father, Manali. I will never raise a hand or a voice to hurt you."*
+> **2.** *"You don't have to tear the door down tonight. I'll just sit outside it until you feel safe."*
+
+**[IF CHOICE 1]**
+**AADARSH (Steady, eyes locked on hers):** "Listen to me. I am not him. I know words are cheap when you've heard broken ones your whole life, so don't take my word for it—watch me. I will never raise my hand at you. I will never make you count to a hundred behind a locked door. Loving someone isn't supposed to feel like surviving a war."
+
+**[IF CHOICE 2]**
+**AADARSH (Gentle, leaning slightly closer without touching her):** "Then don't tear the door down tonight. Keep your walls up if you need them. I'm stubborn—you already know that. I'll just sit outside with terrible spicy chips until you realize I'm not here to hurt you."
+
+**[SCENE CONTINUES]**
+*Manali stares at him for a long, fragile moment. For the first time in the entire game, her deadpan armor slips completely. A single tear traces down her cheek; she furiously tries to wipe it away with her sleeve before he sees.*
+
+**MANALI (Whispering, almost angry at herself):** "God, I hate you. I didn't want to cry in front of anyone."
+
+**AADARSH (Soft smile, offering her his hoodie cuff):** "Good thing the power's out. Technically, I can't see a thing."
+
+*A tiny, genuine laugh escapes her through her tight throat. Slowly—hesitantly—Manali leans sideways and rests her forehead against Aadarsh's shoulder. Her fingers lightly catch the hem of his sleeve.*
+
+**MANALI (Barely audible):** "...Don't make me regret telling you this, Aadarsh."
+
+**AADARSH:** "Never. I promise."
+
+*Player can stay in this stillness as long as they want. A quiet prompt eventually appears in the corner.*
+
+> **[UI PROMPT]** *Hold [E] to stay a little longer... or press [ENTER] to walk her downstairs.*
+
+---
+
+**SCENE 3.4 — THE HARSH LIGHT (FORESHADOWING BEAT)**
+
+*As the player presses [ENTER], the distant neighborhood transformer buzzes loudly.*
+
+**[SFX]** *CLACK-THOOM.*
+
+*The blackout ends abruptly. Floodlights from the neighboring roof and the stairwell bulb behind them snap back on all at once, washing the terrace in blinding, sterile white light.*
+
+*Manali immediately pulls back from Aadarsh's shoulder, blinking against the glare, straightening her jacket as her cool mask slides halfway back into place.*
+
+**MANALI (Quiet, clearing her throat):** "Power's back. I should go down before my mom starts calling."
+
+**AADARSH:** "Yeah. I'll walk you to the stairs."
+
+**[SUBTLE HORROR DETAIL — ENVIRONMENTAL]**
+*As Manali walks toward the stairwell door ahead of Aadarsh, the harsh floodlight throws her long black shadow straight across the rooftop concrete—for exactly one split second, the shadow doesn't match her walking pose; it stands rigid behind the outline of a rectangular closed door frame.*
+
+*Far below on the street, a faint **metallic deadbolt click** echoes softly—too clear for the distance—and Aadarsh's phone buzzes once in his pocket with a blank static notification that vanishes before he can open it.*
+
+*Aadarsh pauses at the top of the stairs, frowning down at his empty lock screen, then hurries after Manali into the warm stairwell.*
+
+**[FADE TO BLACK — END OF CHAPTER 3]**
+
+

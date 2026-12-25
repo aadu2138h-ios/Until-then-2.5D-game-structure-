@@ -1,0 +1,482 @@
+{
+	"chapter": "Chapter 3: Behind Closed Walls (Preview)",
+	"events": {
+		"ch3_rooftop_intro": [
+			{
+				"type": "set_objective",
+				"location": "TERRACE ROOFTOP  ·  10:15 PM",
+				"text": "Explore the blackout terrace or join Manali by the parapet"
+			},
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "thoughtful",
+				"style": "internal",
+				"text": "A neighborhood blackout killed the entire city grid below. Only phone flashlights, cool moonlight, and a quiet breeze up here on the concrete."
+			}
+		],
+
+		"ch3_inspect_stairwell": [
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "thoughtful",
+				"style": "internal",
+				"text": "Heavy metal stairwell door propped half-ajar. Muffled generator hum drifting up from three floors below."
+			}
+		],
+
+		"ch3_inspect_dish": [
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "happy",
+				"style": "internal",
+				"text": "Rusted satellite dish bolted next to the stairwell roof. Even pointing my flashlight up at it feels quieter than any street downstairs."
+			}
+		],
+
+		"ch3_inspect_pipe": [
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "happy",
+				"style": "internal",
+				"text": "A dripping iron pipe right along the parapet slab. Manali's already calling it 'prime real estate next to a leak'."
+			}
+		],
+
+		"ch3_inspect_watertank": [
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "thoughtful",
+				"style": "internal",
+				"text": "Overhead steel water tank casting tall moon shadows across the wet terrace tiles."
+			}
+		],
+
+		"ch3_inspect_shed": [
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "thoughtful",
+				"style": "internal",
+				"text": "Padlocked rooftop storage shed. Coils of cable and wooden crates stacked neatly against the plaster."
+			}
+		],
+
+		"ch3_rooftop_talk": [
+			{
+				"type": "walk_to",
+				"node_name": "player",
+				"target_x": 11.4,
+				"target_z": -0.35,
+				"speed": 3.0,
+				"wait": true
+			},
+			{
+				"type": "face_dir",
+				"node_name": "player",
+				"dir": 1
+			},
+			{
+				"type": "face_dir",
+				"node_name": "Manali",
+				"dir": -1
+			},
+			{
+				"type": "camera_zoom",
+				"target_x": 12.1,
+				"target_y": 0.45,
+				"target_z": -0.2,
+				"fov": 19.5,
+				"duration": 0.7,
+				"wait": false
+			},
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "happy",
+				"text": "I'm telling you, if the power stays out for another hour, half this building is going to come up here and turn it into a wedding reception. We claimed prime real estate."
+			},
+			{
+				"type": "say",
+				"speaker": "Manali",
+				"portrait": "manali_hd",
+				"mood": "deadpan",
+				"text": "You 'claimed' a concrete slab next to a leaking pipe. Truly visionary."
+			},
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "thoughtful",
+				"text": "Hey, it has atmosphere! Look at the skyline. No streetlights, no traffic, no noise. Honestly, it's the first time all week my brain feels quiet."
+			},
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "happy",
+				"text": "You didn't have to come up here, you know. You could've just stayed inside and ignored my texts like usual."
+			},
+			{
+				"type": "say",
+				"speaker": "Manali",
+				"portrait": "manali_hd",
+				"mood": "deadpan",
+				"text": "My room was hot. Don't flatter yourself."
+			},
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "happy",
+				"text": "Uh-huh. Definitely the heat. Nothing to do with the fact that I brought the spicy chips you pretend you hate."
+			},
+			{
+				"type": "say",
+				"speaker": "Manali",
+				"portrait": "manali_hd",
+				"mood": "soft",
+				"text": "They're terrible. I'm sacrificing myself so you don't get food poisoning."
+			},
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "happy",
+				"text": "A true hero."
+			},
+			{
+				"type": "stop_music",
+				"fade": 0.1
+			},
+			{
+				"type": "play_sfx",
+				"sfx": "crowd_bump",
+				"volume_db": -1.0
+			},
+			{
+				"type": "screen_shake",
+				"strength": 0.14,
+				"duration": 0.3
+			},
+			{
+				"type": "wait",
+				"duration": 0.35,
+				"hide_box": true
+			},
+			{
+				"type": "play_sfx",
+				"sfx": "static_crackle",
+				"volume_db": -6.0
+			},
+			{
+				"type": "say",
+				"speaker": "",
+				"portrait": "",
+				"style": "internal",
+				"text": "A wooden door SLAMS violently in the apartment below. Muffled furious shouting and shattered ceramic echo up the stairwell shaft."
+			},
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "thoughtful",
+				"text": "...Manali? Hey. Are you okay?"
+			},
+			{
+				"type": "say",
+				"speaker": "Manali",
+				"portrait": "manali_hd",
+				"mood": "guarded",
+				"text": "I'm fine. Just neighbors fighting. Happens everywhere."
+			},
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "thoughtful",
+				"text": "Your hands are shaking."
+			},
+			{
+				"type": "say",
+				"speaker": "Manali",
+				"portrait": "manali_hd",
+				"mood": "guarded",
+				"text": "It's windy up here. Stop staring at me like that."
+			},
+			{
+				"type": "choice",
+				"options": [
+					{
+						"text": "Don't shut me out. Tell me what's actually going on.",
+						"flag": "ch3_pushed",
+						"actions": [
+							{
+								"type": "say",
+								"speaker": "Manali",
+								"portrait": "manali_hd",
+								"mood": "chaos",
+								"text": "Drop it, Aadarsh. Not everything is one of your little mysteries to poke at until it breaks. Just leave it alone."
+							},
+							{
+								"type": "say",
+								"speaker": "Aadarsh",
+								"portrait": "aadarsh_hd",
+								"mood": "thoughtful",
+								"text": "You're right. I'm sorry. I didn't mean to push. I just... hated seeing you flinch like that."
+							}
+						]
+					},
+					{
+						"text": "(Say nothing. Sit quietly beside her and wait.)",
+						"flag": "ch3_patient",
+						"add_relationship": 2,
+						"actions": [
+							{
+								"type": "wait",
+								"duration": 1.6,
+								"hide_box": true
+							},
+							{
+								"type": "say",
+								"speaker": "Manali",
+								"portrait": "manali_hd",
+								"mood": "soft",
+								"text": "...Why aren't you asking?"
+							},
+							{
+								"type": "say",
+								"speaker": "Aadarsh",
+								"portrait": "aadarsh_hd",
+								"mood": "thoughtful",
+								"text": "Because if you wanted to hide it, you'd hide it. And if you want to say it, I'm right here."
+							}
+						]
+					},
+					{
+						"text": "You don't have to pretend it's the wind. I'm not going to judge you.",
+						"flag": "ch3_steady",
+						"add_relationship": 1,
+						"actions": [
+							{
+								"type": "say",
+								"speaker": "Aadarsh",
+								"portrait": "aadarsh_hd",
+								"mood": "thoughtful",
+								"text": "You don't have to act like it's the wind. I know what pretending to be fine looks like—I do it every time I step into a crowded room."
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "play_music",
+				"track": "quiet_piano",
+				"fade": 1.2,
+				"volume_db": -5.0
+			},
+			{
+				"type": "camera_zoom",
+				"target_x": 12.1,
+				"target_y": 0.45,
+				"target_z": -0.35,
+				"fov": 17.5,
+				"duration": 1.1,
+				"wait": false
+			},
+			{
+				"type": "say",
+				"speaker": "Manali",
+				"portrait": "manali_hd",
+				"mood": "guarded",
+				"text": "Do you know what the worst sound in a house is? It's not the shouting. It's the quiet right *before* the door locks."
+			},
+			{
+				"type": "say",
+				"speaker": "Manali",
+				"portrait": "manali_hd",
+				"mood": "guarded",
+				"text": "My dad... he always hit my mom. Over nothing. I used to sit behind my bedroom door and count to a hundred so I wouldn't cry. Because if he saw you cry, you were weak. So I learned how to switch it off."
+			},
+			{
+				"type": "say",
+				"speaker": "Manali",
+				"portrait": "manali_hd",
+				"mood": "guarded",
+				"text": "Look at you. You look at me like I'm someone worth knowing, and it terrifies me. Every time you do something stupidly sweet—there's a voice in my head saying: *Close the door. Before it hurts.*"
+			},
+			{
+				"type": "choice",
+				"options": [
+					{
+						"text": "I'm not your father, Manali. I will never raise a hand or a voice to hurt you.",
+						"flag": "ch3_promise_strong",
+						"add_relationship": 2,
+						"actions": [
+							{
+								"type": "say",
+								"speaker": "Aadarsh",
+								"portrait": "aadarsh_hd",
+								"mood": "thoughtful",
+								"text": "Listen to me. I am not him. I will never raise my hand at you. I will never make you count to a hundred behind a locked door. Loving someone isn't supposed to feel like surviving a war."
+							}
+						]
+					},
+					{
+						"text": "You don't have to tear the door down tonight. I'll just sit outside it until you feel safe.",
+						"flag": "ch3_promise_gentle",
+						"add_relationship": 2,
+						"actions": [
+							{
+								"type": "say",
+								"speaker": "Aadarsh",
+								"portrait": "aadarsh_hd",
+								"mood": "happy",
+								"text": "Then don't tear the door down tonight. Keep your walls up if you need them. I'll just sit outside with terrible spicy chips until you realize I'm not here to hurt you."
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "say",
+				"speaker": "Manali",
+				"portrait": "manali_hd",
+				"mood": "soft",
+				"text": "God, I hate you. I didn't want to cry in front of anyone."
+			},
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "happy",
+				"text": "Good thing the power's out. Technically, I can't see a thing."
+			},
+			{
+				"type": "say",
+				"speaker": "Manali",
+				"portrait": "manali_hd",
+				"mood": "soft",
+				"text": "...Don't make me regret telling you this, Aadarsh."
+			},
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "happy",
+				"text": "Never. I promise."
+			},
+			{
+				"type": "play_sfx",
+				"sfx": "crowd_bump",
+				"volume_db": -3.0
+			},
+			{
+				"type": "set_lighting",
+				"mode": "normal",
+				"color": [0.95, 0.97, 1.0, 1.0],
+				"energy": 1.6,
+				"ambient_energy": 0.72,
+				"duration": 0.15
+			},
+			{
+				"type": "call_node",
+				"node_name": "RooftopRoom",
+				"method": "set_power_restored",
+				"args": [true]
+			},
+			{
+				"type": "say",
+				"speaker": "Manali",
+				"portrait": "manali_hd",
+				"mood": "deadpan",
+				"text": "Power's back. I should go down before my mom starts calling."
+			},
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "neutral",
+				"text": "Yeah. I'll walk you to the stairs."
+			},
+			{
+				"type": "walk_to",
+				"node_name": "Manali",
+				"target_x": 3.4,
+				"speed": 3.1,
+				"wait": false
+			},
+			{
+				"type": "wait",
+				"duration": 0.8,
+				"hide_box": true
+			},
+			{
+				"type": "play_sfx",
+				"sfx": "deadbolt_snap",
+				"volume_db": -2.0
+			},
+			{
+				"type": "set_static",
+				"value": 0.25,
+				"duration": 0.15
+			},
+			{
+				"type": "play_sfx",
+				"sfx": "phone_chime",
+				"volume_db": -5.0
+			},
+			{
+				"type": "wait",
+				"duration": 0.5,
+				"hide_box": true
+			},
+			{
+				"type": "set_static",
+				"value": 0.0,
+				"duration": 0.35
+			},
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "anxious",
+				"style": "internal",
+				"text": "A blank static alert just buzzed and vanished off my screen... Hold on, Manali—wait up!"
+			},
+			{
+				"type": "camera_reset",
+				"duration": 0.5
+			},
+			{
+				"type": "stop_music",
+				"fade": 0.7
+			},
+			{
+				"type": "stop_ambient",
+				"bed": "",
+				"fade": 0.6
+			},
+			{
+				"type": "change_scene",
+				"scene_path": "res://scenes/ui/main_menu.tscn",
+				"spawn_id": "default",
+				"title_card": {
+					"title": "END OF CHAPTER 3 PREVIEW",
+					"subtitle": "BEHIND CLOSED WALLS"
+				}
+			}
+		]
+	}
+}

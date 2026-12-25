@@ -1,0 +1,325 @@
+**CHAPTER 14: THE KILLER’S FACE**
+
+---
+
+**SCENE 14.1 — THE TROPHY FLOOR**
+
+**[LOCATION]** The cavernous ground floor of the **Eastern Rail Maintenance & Transit Depot — Sector 4**. 10:15 PM. Rain pounds violently against the high corrugated roof far overhead. Long concrete inspection pits, rusted tool benches, and towering steel catwalk stairs stretch across the 2D plane.
+
+**[PLAYABLE CHARACTER]** Manali (holding the heavy iron wrench; flashlight dead—navigating by harsh pools of hanging yellow work lamps and emergency red exit signs).
+
+**[UI STATE]** Bottom-left HUD shows **CRACKED PHONE (2% BATTERY — NO SIGNAL)** and **PHONE SIGNAL BAR** hovering at a low, watchful **AMBER**.
+
+**[MUSIC & SFX]** Dripping roof leaks echoing across vast empty concrete. The low electrical hum of a massive industrial transformer box humming near the stairs.
+
+*Manali slips quietly across the oil-stained floor toward the parked **dark grey utility van (`...04-819`)**, its rear doors hanging wide open beneath a single dangling bulb.*
+
+**[MANDATORY INSPECTION 1 — THE CORKBOARD BESIDE THE VAN]**
+*Pinned neatly beside maintenance shift rosters are four clipped local newspaper briefs—all dated over the past three months, all headlines reading variations of **"LATE-NIGHT SLIP NEAR SECTOR 4"**. Beside each clipping sits a small torn piece of personal property pinned in clear plastic bags.*
+
+**MANALI (Voice cold, steady):** "Four people. Every single one ruled an accident because nobody checks the dark lanes after eleven..."
+
+**[OPTIONAL INTERACTION — KEEPSAKE 5/5 (INSIDE THE VAN CARGO BAY)]**
+*Sitting inside a rusted metal toolbox on the van’s floor is an unsealed evidence bag containing a **scratched, stopped wristwatch** from the Chapter 1 evening market stall—its cracked glass face frozen permanently at **6:42**, with a tiny folded strip of yellow notebook paper tucked inside the strap:*
+
+> *"Found one at the bazaar stall stopped at the exact minute you threatened my shoes. Figured I’d keep it. — A"*
+
+> **[UI NOTIFICATION — MEMORY KEEPSAKE 5/5 OBTAINED: THE STOPPED MARKET WATCH]**
+> *(All 5 Memory Keepsakes collected — **TRUE ENDING** path unlocked.)*
+
+*Manali closes her fist tightly around the cheap watch and slides it carefully into her inner pocket beside the torn bus ticket and photo booth strip.*
+
+**[MANDATORY INSPECTION 2 — THE DEPOT SCHEMATIC ON THE WORKBENCH]**
+*Manali pulls out Aadarsh’s **blood-smudged notebook page** and lays it beside the wall-mounted Sector 4 electrical diagram. Aadarsh’s rushed margin note from the cafe flyer matches the depot layout:*
+
+* **Catwalk Access:** Far right stairs.
+* **Upper Level:** Glass-walled **Radio Control Booth** (houses the **Emergency Cellular Repeater** and **Charging Console**).
+* **Warning:** *"High-voltage auxiliary floodlights short out when Breaker B is tripped; Steam Valve 2 vents straight across the center catwalk."*
+
+> **[UI OBJECTIVE]** *Reach the upper-level **Radio Control Booth**, plug in Aadarsh’s phone, and broadcast `REC_1122PM.m4a` to Akshu and Police Dispatch.*
+
+---
+
+**SCENE 14.2 — UNMASKED**
+
+**[AUDIO TRIGGER]**
+*As Manali crosses the open floor toward the steel catwalk stairs, the massive automated steel bay door behind the van **ROARS** downward on heavy chains, slamming shut against the concrete floor with a deafening **BOOM**.*
+
+*The **AMBER PULSE** on Manali’s HUD locks solid bright orange.*
+
+*From behind the dark shadow of the utility van steps the tall figure in the dripping black maintenance coat. He doesn't sprint. He walks calmly into the harsh circle of the dangling work lamp, sets his iron pry-bar down lightly against his shoulder, and—for the first time in the entire game—slowly pulls back his soaked hood and unzips his high collar.*
+
+**[CAMERA]** Cuts smoothly into a stark, chilling 2D character portrait reveal.
+
+*There is no monster underneath. No scarred horror villain. Standing in the cold yellow light is an unremarkably ordinary, gaunt middle-aged man with neat grey-streaked hair, tired eyes, and a laminated **SECTOR 4 NIGHT INSPECTOR — RAMESH VERMA (UNIT 4)** badge clipped cleanly to his breast pocket.*
+
+**UNIT 4 (RAMESH) (Voice completely calm, dry, almost polite):** "You shouldn't have come down here, kid. The boy made the exact same mistake. Too curious for his own quiet neighborhood."
+
+*Manali stops three feet from the base of the steel stairs, gripping the iron wrench behind her thigh. Her posture doesn't shrink. Her hands don't shake.*
+
+**MANALI (Voice ice-cold):** "You're a rail inspector. You killed four people and staged them like falls—why?"
+
+**UNIT 4 (Tilting his head slightly, utterly detached):** "You work night shift on dead tracks for twenty years, you realize something funny about this city. Everybody rushes past with their headphones on. Nobody looks into dark lanes. Nobody asks questions when a lonely, anxious kid slips off a wet ledge at midnight. It’s quiet. Clean. Nobody misses the noise."
+
+*He taps the iron pry-bar softly against his palm, stepping closer.*
+
+**UNIT 4:** "Hand over the phone, girl. You already look half-dead from lack of sleep—your friends already think you're losing your mind. One slip off the upper catwalk, and tomorrow morning everyone just nods and says grief got the better of you."
+
+> **[PLAYER CHOICE — FACING HIM]**
+> **1.** *"You heard what he recorded on this phone. You're terrified of what's on it."* *(Defiant)*
+> **2.** *"My ex thought I was crazy. You think I'm weak. You're both wrong."* *(Fierce)*
+
+**[IF CHOICE 1]**
+**MANALI:** "If you weren't terrified of what's on this phone, you wouldn't have spent three hours digging through a storm drain looking for it. You missed it. I didn't."
+
+**[IF CHOICE 2]**
+**MANALI:** "Everybody keeps waiting for me to break or lock myself in a room and cry. Keep walking, Inspector. See what happens."
+
+*For the first time, the calm mask cracks—a cold, ugly flash of fury tightening Ramesh’s jaw as he raises the heavy pry-bar and lunges forward.*
+
+**UNIT 4:** "Give me the phone!"
+
+---
+
+**SCENE 14.3 — THE DEPOT GAUNTLET (3-STAGE 2D BOSS ENCOUNTER)**
+
+**[MUSIC & SFX]** Driving, relentless synth-bass and industrial percussion kick in—layered over sharp, defiant solo piano chords.
+
+> **[STAGE 1: BREAKER BLACKOUT — LOWER CATWALK]**
+> *Manali sprints up the iron stairs onto the mid-level catwalk. Ramesh climbs fast right behind her, blocking the direct ladder up to the Control Booth.*
+> * **Mechanic:** Player sprints left along the narrow steel grating to **BREAKER BOX B** (noted on the schematic). Press `[E]` to throw the heavy switch just as Ramesh enters the mid-span!
+> * **Result:** A blinding shower of blue electrical sparks detonates from the auxiliary overhead floodlights directly above Ramesh’s head, blowing out the central grid and blinding him for four crucial seconds!
+> **UNIT 4 (Shielding his eyes, snarling):** "Damn it—!"
+> * Manali vaults back across the shadowed grating and scrambles up the steel ladder to the **UPPER CATWALK**.
+> 
+> 
+
+> **[STAGE 2: STEAM & STEEL — UPPER CATWALK]**
+> *Ramesh recovers fast, smashing the padlock off the secondary service lift to intercept Manali halfway across the high catwalk leading to the **Radio Control Booth**.*
+> * **Mechanic:** Manali sprints past a rusted red **HIGH-PRESSURE STEAM VALVE** on the background pipe. Player hits `[E]` in a quick timing bar to spin the wheel!
+> * **Result:** A deafening wall of scalding white steam blasts sideways across the iron catwalk, obscuring vision and forcing Ramesh backward.
+> * While he coughs and swings blindly through the steam, Manali sprints right, slides beneath the descending **MANUAL FIRE PARTITION**, and pulls the release lever (`[E]`)—slamming the heavy iron gate down onto the grating right in front of his boots!
+> 
+> 
+
+**[STAGE 3: THE BROADCAST — INSIDE THE RADIO CONTROL BOOTH]**
+
+**[LOCATION]** Small, elevated glass-walled control room overlooking the entire dark warehouse. Rows of glowing green rail-status consoles, a desktop **Emergency Cell Repeater**, and a heavy steel door with a single slide-bolt.
+
+*Manali slams the booth door shut and throws the deadbolt.*
+
+*Instantly, she jams Aadarsh’s cracked smartphone into the console’s **USB Emergency Power Port** and hits the red **CELL REPEATER / BROADCAST** switch.*
+
+> **[UI SCREEN OVERLAY — BROADCAST CONSOLE]**
+> **POWER RESTORED: 4% ... CHARGING**
+> **SIGNAL LOCKED — ROUTING TO: AKSHU + EMERGENCY DISPATCH (112)**
+> **UPLOADING `REC_1122PM.m4a` + GPS TAG: [14%...]**
+
+*Outside in the steam-filled walkway, heavy boots slam against the iron fire partition—then a terrible metallic **SCREECH** rings out as Ramesh levers the pry-bar under the gate edge, forcing it up just enough to roll underneath.*
+
+*He strides straight up to the reinforced glass wall of the Control Booth, eyes wild, breathing ragged for the first time.*
+
+**UNIT 4 (Slamming the steel bar violently into the booth glass):** "Shut that off! Turn it off right now!"
+
+**[CRACK!]** *Spiderweb fractures explode across the thick safety glass.*
+
+> **UPLOAD PROGRESS: [42%...]**
+
+*Manali stands her ground inside the booth, watching the green progress bar crawl while Ramesh swings again—**CRASH!** Shards of laminated glass rain down across the control console as his gloved arm reaches through to unlatch the door from the inside.*
+
+> **UPLOAD PROGRESS: [71%...]**
+
+**[FINAL QTE / ENVIRONMENTAL TRAP]**
+*The steel booth door flies open. Ramesh lunges straight across the small room toward the charging phone!*
+
+> **[UI PROMPT]** *Press `[SPACE]` to dodge left and press `[E]` on the **OVERHEAD CRANE RELEASE**!*
+
+*Manali ducks sharply beneath the wild swing of the iron pry-bar—bringing her heavy iron wrench slamming straight across Ramesh’s wrist. The pry-bar clatters loudly onto the steel floor!*
+
+*As he lunges bare-handed to grab her jacket, Manali lunges sideways and slams her palm squarely onto the bright yellow **HOIST DROP / EMERGENCY RELEASE** button on the console.*
+
+**[SFX]** *CLACK-WHIRRR—BOOM!*
+
+*Directly outside the shattered booth frame, a suspended steel maintenance counterweight drops three feet down its chain, swinging cleanly across the narrow doorway and slamming squarely into Ramesh’s shoulder—throwing him backward off balance into the stacked steel tool crates with a bone-jarring crash!*
+
+*Above the console, a crisp, bright green chime rings cleanly across the chaotic room.*
+
+> **[CONSOLE DISPLAY — GREEN]**
+> **UPLOAD COMPLETE: 100%**
+> **AUDIO FILE `REC_1122PM.m4a` RECEIVED BY: AKSHU (READ) & POLICE DISPATCH (CONFIRMED)**
+
+*From the depot’s own open external PA speakers, Aadarsh’s recorded voice—followed unmistakably by Ramesh’s own calm radio confession—echoes thunderously across the empty warehouse:*
+
+**PA SPEAKER (RECORDING):** *"Unit Four, copy. Nothing down by the drain—just another slip in the fog..."*
+
+---
+
+**SCENE 14.4 — SIRENS IN THE RAIN**
+
+**[AUDIO SHIFT]**
+*Ramesh tries to push himself up off the concrete, staring up in stunned, hollowed-out silence at the echoing loudspeakers—just as the distant wail of **police sirens** cuts through the rain outside, growing louder by the second.*
+
+*Flashing **red and blue strobes** wash dramatically across the high frosted warehouse windows.*
+
+*The heavy outer bay door grinds open from the emergency override outside. Blinding patrol headlights flood the concrete floor. Voices shout through megaphones:*
+
+**POLICE OFFICER (O.S., MEGAPHONE):** "SECTOR 4 DEPOT! DROP YOUR WEAPON AND STAY ON THE GROUND!"
+
+*Manali leans weakly against the edge of the glass control console, letting the heavy iron wrench slip from her bruised fingers onto the floor. She unclips Aadarsh’s cracked phone—now sitting safely at **18% battery**—and presses it gently against her chest.*
+
+*Down on the depot floor, Ramesh Verma drops to his knees beneath the red-and-blue strobe lights, finally small, ordinary, and caught.*
+
+*Minutes later, outside beneath the breaking storm clouds beside an ambulance bumper, **AKSHU** sprints past the yellow perimeter tape, sobbing with relief as she throws a dry wool blanket around Manali’s shivering shoulders and pulls her into a tight, shaking hug.*
+
+*For the first time, Manali wraps both arms tightly around her friend and doesn't pull back.*
+
+**[FADE SLOWLY TO WARM GREY — END OF CHAPTER 14]**
+
+---
+
+---
+
+**CHAPTER 15: OPEN DOOR**
+
+---
+
+**SCENE 15.1 — MORNING LIGHT**
+
+**[TRANSITION]** Two days later. **5:42 AM.**
+
+**[LOCATION]** The quiet stairwell leading up to the third-floor rooftop terrace from Chapter 3. No rain. No blue gloom. Pale, soft amber and rose light filters gently through the dusty stairwell windows as the city begins to wake.
+
+**[PLAYABLE CHARACTER]** Manali (wearing her dark oversized jacket—now dry, zipped loosely, hands out of her pockets).
+
+**[UI STATE]** Completely clean screen. No flashlight icon. No anxiety meter. No phone static bar. Just the quiet world.
+
+**[MUSIC & SFX]** Soft, distant morning birdsong. The gentle breeze stirring dry leaves. A warm, slow acoustic guitar note—Aadarsh’s Chapter 1 motif—blends delicately for the very first time with Manali’s solo piano.
+
+**[GAMEPLAY]** Player walks Manali slowly up the final flight of concrete steps to the heavy iron rooftop door.
+
+*It is padlocked shut for the early morning. Manali reaches into her jacket pocket and pulls out **AADARSH’S SPARE BRASS KEY** (from Chapter 9).*
+
+> **[UI PROMPT]** *Press `[E]` to unlock the rooftop door.*
+
+**[SFX]** *Click.* Soft, clean, unhurried—not the harsh deadbolt slam of a nightmare, just an ordinary brass lock opening easily in the morning air.
+
+*Manali pushes the heavy door wide open and steps out onto the terrace.*
+
+---
+
+**SCENE 15.2 — THE ROOFTOP AT DAWN**
+
+**[LOCATION]** The concrete rooftop terrace from Chapter 3, bathed in breathtaking soft golden sunrise. Long, gentle morning shadows stretch across the flat concrete beside the old overhead water tank and the low parapet wall overlooking the waking skyline.
+
+*Manali walks slowly across the roof and sits down on the exact concrete ledge where they shared spicy chips in the dark.*
+
+*Her own smartphone chimes softly once in her pocket—just a single gentle text from Akshu.*
+
+> **[TEXT MESSAGE — AKSHU]**
+> **AKSHU:** *Just saw the morning news bulletin. Police formally updated the case—cleared Aadarsh’s name completely. Inspector Verma confessed to all four cases after they matched the radio logs and van tires. Aadarsh’s family asked me to tell you thank you.*
+> **AKSHU:** *Take your time up there. Call me when you want chai, okay?*
+
+*Manali lets out a long, quiet exhale—a weight she has carried since childhood loosening just a fraction in her chest.*
+
+---
+
+**SCENE 15.3 — THE LAST TEN SECONDS**
+
+**[SCENE EVENT]**
+*Manali sets **Aadarsh’s cracked smartphone** gently face-up on the concrete ledge beside her—the exact spot where his flashlight rested during the Chapter 3 blackout.*
+
+*When the booth’s emergency console uploaded `REC_1122PM.m4a` to the cloud server, the automated audio recovery tool rebuilt the single damaged data block that had skipped in Chapter 12.*
+
+*A soft chime glows on the cracked glass.*
+
+> **[PHONE SCREEN INSERT]**
+> **FILE RESTORED: `REC_1122PM.m4a**`
+> **RECOVERED SEGMENT READY: `[01:18 – 01:28]**`
+
+> **[UI PROMPT]** *Press `[E]` to play the final ten seconds.*
+
+*Manali presses play and rests her elbows on her knees, staring out at the golden horizon.*
+
+**[AUDIO PLAYBACK — WARM, CLEAR, FREE OF STATIC]**
+*Soft underpass wind. Aadarsh’s voice—gentle, unguarded, smiling softly through his own heartbreak:*
+
+**AADARSH (RECORDING):** *"Look, if you ever hear this... stop counting to a hundred behind that door, okay? You're crazy, you're terrifyingly bad at showing it, and you still managed to make a crowded street feel quiet for me. You deserve a love that doesn't hurt, Manali. Even if it's not with me... please don't lock yourself away forever."*
+
+*The audio clicks gently to silence. The sunrise climbs an inch higher over the rooftops, turning the concrete ledge pure gold.*
+
+*Manali closes her eyes. Hot tears spill freely down her face—no anger, no sleeve furiously wiping them away, no stone-cold mask.*
+
+**MANALI (Whispering softly into the warm air):** "You always did talk too much..."
+
+---
+
+**SCENE 15.4 — THE OPEN DOOR (FINAL INTERACTIVE SCENE)**
+
+**[VISUAL TRANSFORMATION — SYMBOLIC]**
+*When Manali lifts her eyes and turns back toward the center of the quiet sunlit terrace, the rusted stairwell door is gone for a single quiet, dreamlike moment.*
+
+*Standing freestanding in the middle of the golden dawn light—casting no dark shadow, framed in clean morning sunbeams—stands a single **WHITE WOODEN DOOR**. Its brass lock sits unlocked and gleaming softly.*
+
+**[GAMEPLAY]** Player stands Manali up from the ledge and walks her slowly across the sunlit terrace toward the white door.
+
+*(As she walks, faint, gentle golden impressions of the 5 collected keepsakes—the torn bus ticket, the photo booth strip, the pocket notebook, the taped earbuds, and the stopped market watch—briefly shimmer beside the concrete parapet before fading like morning dew.)*
+
+*Manali stops directly in front of the white door, resting her palm gently against the warm painted wood.*
+
+> **[FINAL INTERACTIVE CHOICE]**
+> **1.** *Unlock the latch, open the door wide, and say what you never told him.* **(Triggers TRUE ENDING if all 5 Keepsakes were found)**
+> **2.** *Rest your forehead against the closed wood in silence.* **(Triggers BITTERSWEET ENDING)**
+
+---
+
+### ENDING A: TRUE ENDING — *OPEN DOOR*
+
+*(Unlocked by choosing Option 1 with all 5 Memory Keepsakes collected)*
+
+*Manali turns the brass handle smoothly and pulls the white wooden door wide open—letting the warm golden morning breeze sweep straight across the terrace.*
+
+*For the first time in her entire life, she drops every ounce of cold armor. Her voice trembles, tears falling openly in the bright sun—clear, honest, and unafraid.*
+
+**MANALI (Aloud, to the open dawn):** "It wasn't 50-50, Aadarsh. Not once. I was just terrified that if I let you in, love would turn into shouting and broken plates. I pushed you away because I didn't know how to keep something good without breaking it."
+
+*She lets out a wet, tiny laugh—the real, unguarded smile from Frame 4 of the photo booth strip.*
+
+**MANALI:** "I love you, you idiot. I loved you from the day you rambled about street planning on a park bench. And I'm not closing the door anymore."
+
+**[FINAL VISUAL BEAT]**
+*Just beyond the open frame of the white door, bathed cleanly in soft golden sunrise, stands **AADARSH**. No shadows. No rain. No glitching static. Hands tucked loosely into his hoodie pockets, his mild anxiety completely gone—just peaceful, bright, and utterly himself.*
+
+*He looks at her with that familiar, warm, slightly crooked grin—the exact look of someone who always knew she cared behind the sarcasm.*
+
+*He lifts two fingers in a quiet, playful little salute—as if to say, "Took you long enough."*
+
+*A warm morning gust ripples across the rooftop. Golden dust catches the sunlight, and Aadarsh fades softly, peacefully into the bright dawn sky—leaving only the open rooftop, the waking city below, and birds cutting across the blue horizon.*
+
+*Manali takes one deep, steady breath—not counting to a hundred, just breathing. She pockets Aadarsh’s cracked phone, picks up her own, and taps **CALL — AKSHU** as she walks peacefully back toward the real stairwell into the living world.*
+
+**[SCREEN FADES SLOWLY TO WARM WHITE]**
+
+> **FIFTY-FIFTY: THE CLOSED DOOR**
+> *TRUE ENDING — "OPEN DOOR"*
+> *Thank you for playing.*
+
+---
+
+### ENDING B: BITTERSWEET ENDING — *50-50*
+
+*(Triggered if Manali missed one or more Keepsakes, or chooses Option 2)*
+
+*Manali rests her forehead quietly against the cool white door. She whispers a choked "I'm sorry," unable to bring herself to turn the brass handle or say the words aloud.*
+
+*The sunrise climbs overhead, bleaching the terrace into stark pale daylight. When she opens her eyes, the white door is gone—just the empty concrete stairwell and the waking city below. Aadarsh’s name is cleared, the killer is behind bars, and she is safe.*
+
+*Yet as Manali walks slowly back toward the stairs, her old cold posture subtly returns, hands sliding deep into her jacket pockets. Down in her pocket, Aadarsh’s dead phone gives one faint, impossible **single buzz**—and for half a second before the screen fades to black, a familiar **50%** flicker blinks softly on the dark glass.*
+
+**[SCREEN FADES TO BLACK]**
+
+> **FIFTY-FIFTY: THE CLOSED DOOR**
+> *BITTERSWEET ENDING — "50-50"*
+> *(Collect all 5 Memory Keepsakes across Chapters 1–14 to unlock the True Ending.)*
+
+---
+

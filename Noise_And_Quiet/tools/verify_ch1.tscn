@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://tools/verify_ch1.gd" id="1_verify"]
+
+[node name="VerifyCh1Root" type="Node"]
+
+[node name="TestRunner" type="Node" parent="."]
+script = ExtResource("1_verify")

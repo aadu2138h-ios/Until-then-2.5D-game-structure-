@@ -1,0 +1,166 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/rooms/ch1_end_card.gd" id="1_end"]
+[ext_resource type="Texture2D" path="res://assets/environments/map_walk_home.png" id="2_bg"]
+
+[node name="Chapter1EndCard" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_end")
+
+[node name="Backdrop" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="SkyRect" type="TextureRect" parent="Backdrop"]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_bg")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Scrim" type="ColorRect" parent="Backdrop"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.03, 0.04, 0.08, 0.65)
+
+[node name="AtmosphereRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(1, 1, 1, 0)
+
+[node name="TopBar" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 36.0
+grow_horizontal = 2
+color = Color(0, 0, 0, 1)
+
+[node name="BottomBar" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -36.0
+grow_horizontal = 2
+grow_vertical = 0
+color = Color(0, 0, 0, 1)
+
+[node name="CenterMargin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 180
+theme_override_constants/margin_top = 56
+theme_override_constants/margin_right = 180
+theme_override_constants/margin_bottom = 56
+
+[node name="SummaryCard" type="PanelContainer" parent="CenterMargin"]
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="VBox" type="VBoxContainer" parent="CenterMargin/SummaryCard"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="EyebrowLbl" type="Label" parent="CenterMargin/SummaryCard/VBox"]
+layout_mode = 2
+horizontal_alignment = 1
+text = "END OF CHAPTER 1"
+
+[node name="TitleLbl" type="Label" parent="CenterMargin/SummaryCard/VBox"]
+layout_mode = 2
+horizontal_alignment = 1
+text = "NOISE & QUIET"
+
+[node name="SubtitleLbl" type="Label" parent="CenterMargin/SummaryCard/VBox"]
+layout_mode = 2
+horizontal_alignment = 1
+text = "9:44 PM  ·  A streetlamp flickered, and a shadow lingered too long."
+autowrap_mode = 3
+
+[node name="StatsBox" type="VBoxContainer" parent="CenterMargin/SummaryCard/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="ChoicesLbl" type="Label" parent="CenterMargin/SummaryCard/VBox/StatsBox"]
+layout_mode = 2
+text = "First Impression: Overpass Encounter"
+autowrap_mode = 3
+
+[node name="CluesLbl" type="Label" parent="CenterMargin/SummaryCard/VBox/StatsBox"]
+layout_mode = 2
+text = "Curiosity Inspections: 0 / 8"
+autowrap_mode = 3
+
+[node name="KeepsakesHdr" type="Label" parent="CenterMargin/SummaryCard/VBox"]
+layout_mode = 2
+text = "KEEPSAKES COLLECTED"
+
+[node name="KeepsakesRow" type="HBoxContainer" parent="CenterMargin/SummaryCard/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="StatusLbl" type="Label" parent="CenterMargin/SummaryCard/VBox"]
+layout_mode = 2
+horizontal_alignment = 1
+text = "Chapter 2: Unscripted Chaos — Coming Next"
+
+[node name="BtnRow" type="HBoxContainer" parent="CenterMargin/SummaryCard/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 14
+alignment = 1
+
+[node name="ContinueCh2Btn" type="Button" parent="CenterMargin/SummaryCard/VBox/BtnRow"]
+custom_minimum_size = Vector2(220, 44)
+layout_mode = 2
+text = "Save Chapter 1 Progress"
+
+[node name="Ch3PreviewBtn" type="Button" parent="CenterMargin/SummaryCard/VBox/BtnRow"]
+custom_minimum_size = Vector2(220, 44)
+layout_mode = 2
+text = "Preview Ch.3 Rooftop"
+
+[node name="MainMenuBtn" type="Button" parent="CenterMargin/SummaryCard/VBox/BtnRow"]
+custom_minimum_size = Vector2(180, 44)
+layout_mode = 2
+text = "Main Menu"
+
+[node name="FadeOverlay" type="ColorRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 1)

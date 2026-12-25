@@ -1,0 +1,58 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/flyer_inspect_overlay.gd" id="1_flyer"]
+
+[node name="FlyerInspectOverlay" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_flyer")
+
+[node name="DimRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.015, 0.02, 0.04, 0.88)
+
+[node name="CenterBox" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -280.0
+offset_top = -305.0
+offset_right = 280.0
+offset_bottom = 305.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="FramePanel" type="PanelContainer" parent="CenterBox"]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="FlyerRect" type="TextureRect" parent="CenterBox/FramePanel"]
+texture_filter = 2
+custom_minimum_size = Vector2(375, 500)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CaptionLbl" type="Label" parent="CenterBox"]
+layout_mode = 2
+horizontal_alignment = 1
+text = "LAST SEEN NEAR UNDERPASS — 11:30 PM"
+
+[node name="CloseBtn" type="Button" parent="CenterBox"]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Step Back [E]"

@@ -1,0 +1,243 @@
+[gd_scene load_steps=18 format=3]
+
+[ext_resource type="Script" path="res://scripts/rooms3d/ch3_rooftop_3d.gd" id="1_room"]
+[ext_resource type="Script" path="res://scripts/core3d/camera_3d_side.gd" id="2_cam"]
+[ext_resource type="PackedScene" path="res://scenes/core3d/player_3d.tscn" id="3_player"]
+[ext_resource type="Script" path="res://scripts/core3d/npc_3d.gd" id="4_npc"]
+[ext_resource type="Script" path="res://scripts/core3d/interactable_3d.gd" id="5_inter"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud_overlay.tscn" id="6_hud"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_roof"]
+sky_top_color = Color(0.03, 0.04, 0.12, 1)
+sky_horizon_color = Color(0.14, 0.16, 0.3, 1)
+ground_bottom_color = Color(0.03, 0.04, 0.09, 1)
+ground_horizon_color = Color(0.09, 0.11, 0.2, 1)
+sun_angle_max = 10.0
+
+[sub_resource type="Sky" id="Sky_roof"]
+sky_material = SubResource("ProceduralSkyMaterial_roof")
+
+[sub_resource type="Environment" id="Environment_roof"]
+background_mode = 2
+sky = SubResource("Sky_roof")
+ambient_light_source = 2
+ambient_light_color = Color(0.28, 0.34, 0.56, 1)
+ambient_light_energy = 0.45
+tonemap_mode = 2
+glow_enabled = true
+glow_intensity = 0.7
+glow_bloom = 0.2
+fog_enabled = true
+fog_light_color = Color(0.12, 0.15, 0.28, 1)
+fog_density = 0.01
+
+[sub_resource type="StandardMaterial3D" id="Mat_concrete"]
+albedo_color = Color(0.21, 0.22, 0.27, 1)
+roughness = 0.85
+
+[sub_resource type="StandardMaterial3D" id="Mat_parapet"]
+albedo_color = Color(0.18, 0.18, 0.23, 1)
+roughness = 0.88
+
+[sub_resource type="StandardMaterial3D" id="Mat_rust"]
+albedo_color = Color(0.24, 0.17, 0.15, 1)
+roughness = 0.86
+
+[sub_resource type="StandardMaterial3D" id="Mat_door_shadow"]
+transparency = 1
+albedo_color = Color(0.01, 0.01, 0.03, 0.88)
+roughness = 1.0
+
+[sub_resource type="BoxMesh" id="BoxMesh_door_shadow"]
+material = SubResource("Mat_door_shadow")
+size = Vector3(1.1, 0.02, 2.2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_inter"]
+size = Vector3(1.6, 2.2, 1.8)
+
+[node name="RooftopRoom" type="Node3D"]
+script = ExtResource("1_room")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_roof")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.866025, -0.286788, 0.409576, 0, 0.819152, 0.573576, -0.5, -0.496732, 0.709406, 6, 9, 6)
+light_color = Color(0.45, 0.54, 0.82, 1)
+light_energy = 0.42
+shadow_enabled = true
+shadow_bias = 0.03
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.994522, 0.104528, 0, -0.104528, 0.994522, 5.2, 1.95, 8.8)
+fov = 26.0
+script = ExtResource("2_cam")
+target_path = NodePath("../Player")
+base_fov = 26.0
+min_x = 5.2
+max_x = 22.8
+base_offset = Vector3(0, 1.95, 8.8)
+base_pitch_deg = -6.0
+
+[node name="Backdrop" type="Node3D" parent="."]
+
+[node name="RooftopBackdrop" type="Sprite3D" parent="Backdrop"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 2.86, -1.65)
+pixel_size = 0.0273438
+shaded = true
+texture_filter = 0
+
+[node name="Architecture" type="Node3D" parent="."]
+
+[node name="RooftopDeck" type="CSGBox3D" parent="Architecture"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, -0.2, -0.1)
+use_collision = true
+size = Vector3(28, 0.4, 3)
+material = SubResource("Mat_concrete")
+
+[node name="ParapetWall" type="CSGBox3D" parent="Architecture"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.5, 0.46, -1.25)
+size = Vector3(24, 0.92, 0.25)
+material = SubResource("Mat_parapet")
+
+[node name="StairwellBlock" type="CSGBox3D" parent="Architecture"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.2, 1.4, -1.2)
+size = Vector3(3.2, 2.8, 0.65)
+material = SubResource("Mat_concrete")
+
+[node name="WaterTankBlock" type="CSGBox3D" parent="Architecture"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.8, 2.1, -1.25)
+size = Vector3(2.2, 4.2, 0.6)
+material = SubResource("Mat_rust")
+
+[node name="UtilityShedBlock" type="CSGBox3D" parent="Architecture"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25, 1.3, -1.2)
+size = Vector3(2.8, 2.6, 0.65)
+material = SubResource("Mat_parapet")
+
+[node name="DoorShadowSilhouette" type="MeshInstance3D" parent="Architecture"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.6, 0.015, 0)
+visible = false
+mesh = SubResource("BoxMesh_door_shadow")
+
+[node name="Lights" type="Node3D" parent="."]
+
+[node name="StairwellLight" type="OmniLight3D" parent="Lights"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.4, 2.3, -0.4)
+light_color = Color(1, 0.8, 0.5, 1)
+light_energy = 1.2
+shadow_enabled = true
+omni_range = 5.5
+
+[node name="ShedLight" type="OmniLight3D" parent="Lights"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.4, 2.1, -0.4)
+light_color = Color(1, 0.78, 0.45, 1)
+light_energy = 1.1
+omni_range = 5.0
+
+[node name="PhoneLightAadarsh" type="OmniLight3D" parent="Lights"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.6, 1.2, 0.35)
+light_color = Color(0.95, 0.92, 0.84, 1)
+light_energy = 2.6
+shadow_enabled = true
+omni_range = 5.2
+
+[node name="PhoneLightManali" type="OmniLight3D" parent="Lights"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.4, 1.2, 0.35)
+light_color = Color(0.92, 0.9, 0.85, 1)
+light_energy = 2.5
+shadow_enabled = true
+omni_range = 5.0
+
+[node name="FloodLight" type="OmniLight3D" parent="Lights"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 4.5, 1.2)
+visible = false
+light_color = Color(0.95, 0.97, 1, 1)
+light_energy = 7.5
+shadow_enabled = true
+omni_range = 16.0
+
+[node name="Player" parent="." instance=ExtResource("3_player")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.2, 0.02, 0)
+flashlight_enabled = true
+
+[node name="Manali" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.8, 0, -0.35)
+script = ExtResource("4_npc")
+
+[node name="Interactables" type="Node3D" parent="."]
+
+[node name="StairwellInteract" type="Area3D" parent="Interactables"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.2, 0, -0.35)
+script = ExtResource("5_inter")
+prompt_label = "Stairwell"
+dialogue_file = "res://data/chapters/chapter_03_preview.json"
+event_id = "ch3_inspect_stairwell"
+once_flag = "ch3_inspected_stairwell"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Interactables/StairwellInteract"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("BoxShape3D_inter")
+
+[node name="DishInteract" type="Area3D" parent="Interactables"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.9, 0, -0.35)
+script = ExtResource("5_inter")
+prompt_label = "Satellite Dish"
+dialogue_file = "res://data/chapters/chapter_03_preview.json"
+event_id = "ch3_inspect_dish"
+once_flag = "ch3_inspected_dish"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Interactables/DishInteract"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("BoxShape3D_inter")
+
+[node name="PipeInteract" type="Area3D" parent="Interactables"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.8, 0, -0.35)
+script = ExtResource("5_inter")
+prompt_label = "Leaking Pipe"
+dialogue_file = "res://data/chapters/chapter_03_preview.json"
+event_id = "ch3_inspect_pipe"
+once_flag = "ch3_inspected_pipe"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Interactables/PipeInteract"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("BoxShape3D_inter")
+
+[node name="RooftopTalkInteract" type="Area3D" parent="Interactables"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.2, 0, -0.35)
+script = ExtResource("5_inter")
+prompt_label = "Sit with Manali"
+dialogue_file = "res://data/chapters/chapter_03_preview.json"
+event_id = "ch3_rooftop_talk"
+once_flag = "ch3_preview_done"
+one_shot_disable = true
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Interactables/RooftopTalkInteract"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("BoxShape3D_inter")
+
+[node name="WaterTankInteract" type="Area3D" parent="Interactables"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.8, 0, -0.35)
+script = ExtResource("5_inter")
+prompt_label = "Water Tank"
+dialogue_file = "res://data/chapters/chapter_03_preview.json"
+event_id = "ch3_inspect_watertank"
+once_flag = "ch3_inspected_watertank"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Interactables/WaterTankInteract"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("BoxShape3D_inter")
+
+[node name="ShedInteract" type="Area3D" parent="Interactables"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.8, 0, -0.35)
+script = ExtResource("5_inter")
+prompt_label = "Padlocked Shed"
+dialogue_file = "res://data/chapters/chapter_03_preview.json"
+event_id = "ch3_inspect_shed"
+once_flag = "ch3_inspected_shed"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Interactables/ShedInteract"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("BoxShape3D_inter")
+
+[node name="HudOverlay" parent="." instance=ExtResource("6_hud")]

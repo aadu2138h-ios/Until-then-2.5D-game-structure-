@@ -1,0 +1,233 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/main_menu.gd" id="1_menu"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_settings_overlay.tscn" id="2_settings"]
+
+[sub_resource type="Gradient" id="Gradient_scrim"]
+offsets = PackedFloat32Array(0, 0.58, 1)
+colors = PackedColorArray(0.03, 0.035, 0.06, 0.74, 0.03, 0.035, 0.06, 0.40, 0.03, 0.035, 0.06, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_scrim"]
+gradient = SubResource("Gradient_scrim")
+width = 256
+height = 1
+fill_from = Vector2(0, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[node name="MainMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_menu")
+
+[node name="Backdrop" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="BgPlate" type="TextureRect" parent="Backdrop"]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+stretch_mode = 6
+
+[node name="WetPuddlesRect" type="ColorRect" parent="Backdrop"]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -126.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+color = Color(1, 1, 1, 0)
+
+[node name="HeroShadow" type="Sprite2D" parent="Backdrop"]
+position = Vector2(970, 620)
+scale = Vector2(1.3, 1.1)
+
+[node name="HeroPreview" type="AnimatedSprite2D" parent="Backdrop"]
+texture_filter = 1
+position = Vector2(970, 618)
+scale = Vector2(1.65, 1.65)
+
+[node name="GodRaysRect" type="ColorRect" parent="Backdrop"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(1, 1, 1, 0)
+
+[node name="FgCablesRect" type="TextureRect" parent="Backdrop"]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 6
+
+[node name="LeftScrim" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_right = 640.0
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("GradientTexture2D_scrim")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="AtmosphereRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(1, 1, 1, 0)
+
+[node name="TopLetterbox" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 36.0
+grow_horizontal = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[node name="BottomLetterbox" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -36.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[node name="MenuMargin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 72
+theme_override_constants/margin_top = 108
+theme_override_constants/margin_right = 64
+theme_override_constants/margin_bottom = 64
+
+[node name="TitleCol" type="VBoxContainer" parent="MenuMargin"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="EyebrowLbl" type="Label" parent="MenuMargin/TitleCol"]
+layout_mode = 2
+text = "CHAPTER 1  ·  DEMO"
+
+[node name="TitleWrap" type="Control" parent="MenuMargin/TitleCol"]
+custom_minimum_size = Vector2(540, 68)
+layout_mode = 2
+
+[node name="TitleShadow" type="Label" parent="MenuMargin/TitleCol/TitleWrap"]
+layout_mode = 0
+offset_left = 3.0
+offset_top = 3.0
+offset_right = 540.0
+offset_bottom = 70.0
+text = "NOISE & QUIET"
+
+[node name="TitleLbl" type="Label" parent="MenuMargin/TitleCol/TitleWrap"]
+layout_mode = 0
+offset_right = 540.0
+offset_bottom = 68.0
+text = "NOISE & QUIET"
+
+[node name="SubtitleLbl" type="Label" parent="MenuMargin/TitleCol"]
+custom_minimum_size = Vector2(460, 0)
+layout_mode = 2
+text = "When the street gets too loud, find someone who speaks your quiet."
+autowrap_mode = 3
+
+[node name="Spacer" type="Control" parent="MenuMargin/TitleCol"]
+custom_minimum_size = Vector2(0, 18)
+layout_mode = 2
+
+[node name="BtnCol" type="VBoxContainer" parent="MenuMargin/TitleCol"]
+custom_minimum_size = Vector2(270, 0)
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_constants/separation = 10
+
+[node name="PlayBtn" type="Button" parent="MenuMargin/TitleCol/BtnCol"]
+custom_minimum_size = Vector2(270, 42)
+layout_mode = 2
+text = "PLAY"
+
+[node name="ContinueBtn" type="Button" parent="MenuMargin/TitleCol/BtnCol"]
+custom_minimum_size = Vector2(270, 38)
+layout_mode = 2
+text = "CONTINUE"
+
+[node name="Ch3Btn" type="Button" parent="MenuMargin/TitleCol/BtnCol"]
+custom_minimum_size = Vector2(270, 38)
+layout_mode = 2
+text = "CH.3 ROOFTOP"
+
+[node name="SettingsBtn" type="Button" parent="MenuMargin/TitleCol/BtnCol"]
+custom_minimum_size = Vector2(270, 38)
+layout_mode = 2
+text = "SETTINGS"
+
+[node name="QuitBtn" type="Button" parent="MenuMargin/TitleCol/BtnCol"]
+custom_minimum_size = Vector2(270, 38)
+layout_mode = 2
+text = "QUIT"
+
+[node name="FooterLbl" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 72.0
+offset_top = -27.0
+offset_right = 880.0
+offset_bottom = -9.0
+grow_vertical = 0
+text = "[WASD / Arrows] Move    [Shift] Sprint    [E] Interact    [SPACE] Breathe    [TAB] Phone    [I] Keepsakes"
+
+[node name="PauseSettingsOverlay" parent="." instance=ExtResource("2_settings")]
+
+[node name="FadeOverlay" type="ColorRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 1)

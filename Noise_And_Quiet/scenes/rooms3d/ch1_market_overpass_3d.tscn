@@ -1,0 +1,491 @@
+[gd_scene load_steps=26 format=3]
+
+[ext_resource type="Script" path="res://scripts/rooms3d/ch1_market_overpass_3d.gd" id="1_room"]
+[ext_resource type="Texture2D" path="res://assets/environments/map_market_overpass.png" id="2_map"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui/bus_ticket_icon.png" id="3_ticket"]
+[ext_resource type="PackedScene" path="res://scenes/core3d/player_3d.tscn" id="4_player"]
+[ext_resource type="Script" path="res://scripts/core3d/camera_3d_side.gd" id="5_cam"]
+[ext_resource type="Script" path="res://scripts/core3d/npc_3d.gd" id="6_npc"]
+[ext_resource type="Script" path="res://scripts/core3d/crowd_walker_3d.gd" id="7_crowd"]
+[ext_resource type="Script" path="res://scripts/core3d/interactable_3d.gd" id="8_int"]
+[ext_resource type="Script" path="res://scripts/core3d/walk_trigger_3d.gd" id="9_trig"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud_overlay.tscn" id="10_hud"]
+
+[sub_resource type="Environment" id="Environment_dusk"]
+background_mode = 1
+background_color = Color(0.07, 0.05, 0.12, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.78, 0.64, 0.74, 1)
+ambient_light_energy = 0.65
+glow_enabled = true
+glow_intensity = 0.55
+glow_bloom = 0.25
+
+[sub_resource type="QuadMesh" id="QuadMesh_backdrop"]
+size = Vector2(28, 7)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_backdrop"]
+albedo_texture = ExtResource("2_map")
+roughness = 0.85
+texture_filter = 0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sidewalk"]
+albedo_color = Color(0.36, 0.29, 0.3, 1)
+roughness = 0.78
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_curb"]
+albedo_color = Color(0.45, 0.37, 0.36, 1)
+roughness = 0.72
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wetroad"]
+albedo_color = Color(0.11, 0.1, 0.14, 1)
+metallic = 0.22
+roughness = 0.16
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wood"]
+albedo_color = Color(0.39, 0.23, 0.16, 1)
+roughness = 0.7
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_iron"]
+albedo_color = Color(0.14, 0.14, 0.18, 1)
+metallic = 0.45
+roughness = 0.48
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_shadow_caster"]
+albedo_color = Color(0.05, 0.04, 0.06, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fg_sil"]
+albedo_color = Color(0.05, 0.04, 0.08, 1)
+roughness = 0.9
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_int"]
+size = Vector3(1.6, 2.2, 2.8)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_trig"]
+size = Vector3(0.9, 2.6, 3.2)
+
+[node name="MarketOverpassRoom" type="Node3D"]
+script = ExtResource("1_room")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." groups=["room_env"]]
+environment = SubResource("Environment_dusk")
+
+[node name="SunLight" type="DirectionalLight3D" parent="." groups=["room_sun"]]
+transform = Transform3D(0.898794, 0.244978, -0.365148, 0, 0.830349, 0.557243, 0.438371, -0.502418, 0.746313, 0, 8, 6)
+light_color = Color(0.98, 0.78, 0.56, 1)
+light_energy = 1.15
+shadow_enabled = true
+
+[node name="BackdropPlane" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 2.08, -1.6)
+cast_shadow = 0
+mesh = SubResource("QuadMesh_backdrop")
+surface_material_override/0 = SubResource("StandardMaterial3D_backdrop")
+
+[node name="Geometry" type="Node3D" parent="."]
+
+[node name="LowerSidewalk" type="CSGBox3D" parent="Geometry"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.5, -0.25, -0.15)
+use_collision = true
+size = Vector3(19, 0.5, 2.7)
+material = SubResource("StandardMaterial3D_sidewalk")
+
+[node name="SidewalkCurb" type="CSGBox3D" parent="Geometry"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.2, -0.06, 1.26)
+use_collision = true
+size = Vector3(28.4, 0.16, 0.18)
+material = SubResource("StandardMaterial3D_curb")
+
+[node name="WetRoad" type="CSGBox3D" parent="Geometry"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.2, -0.22, 3.45)
+use_collision = true
+size = Vector3(28.4, 0.2, 4.4)
+material = SubResource("StandardMaterial3D_wetroad")
+
+[node name="StairStep1" type="CSGBox3D" parent="Geometry"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.95, 0.105, -0.15)
+use_collision = true
+size = Vector3(0.5, 0.21, 2.7)
+material = SubResource("StandardMaterial3D_curb")
+
+[node name="StairStep2" type="CSGBox3D" parent="Geometry"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.38, 0.21, -0.15)
+use_collision = true
+size = Vector3(0.5, 0.42, 2.7)
+material = SubResource("StandardMaterial3D_curb")
+
+[node name="StairStep3" type="CSGBox3D" parent="Geometry"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.81, 0.315, -0.15)
+use_collision = true
+size = Vector3(0.5, 0.63, 2.7)
+material = SubResource("StandardMaterial3D_curb")
+
+[node name="StairStep4" type="CSGBox3D" parent="Geometry"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.24, 0.42, -0.15)
+use_collision = true
+size = Vector3(0.5, 0.84, 2.7)
+material = SubResource("StandardMaterial3D_curb")
+
+[node name="OverpassTerrace" type="CSGBox3D" parent="Geometry"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.6, 0.275, -0.15)
+use_collision = true
+size = Vector3(8.2, 1.55, 2.7)
+material = SubResource("StandardMaterial3D_sidewalk")
+
+[node name="OverpassBench" type="Node3D" parent="Geometry"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.4, 1.05, -0.62)
+
+[node name="Seat" type="CSGBox3D" parent="Geometry/OverpassBench"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.44, 0)
+size = Vector3(2.15, 0.08, 0.56)
+material = SubResource("StandardMaterial3D_wood")
+
+[node name="Backrest" type="CSGBox3D" parent="Geometry/OverpassBench"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.78, -0.24)
+size = Vector3(2.15, 0.34, 0.07)
+material = SubResource("StandardMaterial3D_wood")
+
+[node name="LegLeft" type="CSGBox3D" parent="Geometry/OverpassBench"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.95, 0.26, 0)
+size = Vector3(0.1, 0.52, 0.52)
+material = SubResource("StandardMaterial3D_iron")
+
+[node name="LegRight" type="CSGBox3D" parent="Geometry/OverpassBench"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.95, 0.26, 0)
+size = Vector3(0.1, 0.52, 0.52)
+material = SubResource("StandardMaterial3D_iron")
+
+[node name="OverpassRailingBar" type="CSGBox3D" parent="Geometry"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.6, 2.02, -1.35)
+size = Vector3(7.6, 0.06, 0.08)
+material = SubResource("StandardMaterial3D_iron")
+
+[node name="ShadowCasters" type="Node3D" parent="Geometry"]
+
+[node name="WatchStallShadow" type="CSGBox3D" parent="Geometry/ShadowCasters"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.7, 1.3, -1.2)
+cast_shadow = 3
+size = Vector3(3.2, 2.6, 0.6)
+material = SubResource("StandardMaterial3D_shadow_caster")
+
+[node name="TeaShopShadow" type="CSGBox3D" parent="Geometry/ShadowCasters"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.1, 1.3, -1.2)
+cast_shadow = 3
+size = Vector3(2.1, 2.6, 0.6)
+material = SubResource("StandardMaterial3D_shadow_caster")
+
+[node name="BookStallShadow" type="CSGBox3D" parent="Geometry/ShadowCasters"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.3, 1.4, -1.2)
+cast_shadow = 3
+size = Vector3(3.0, 2.8, 0.6)
+material = SubResource("StandardMaterial3D_shadow_caster")
+
+[node name="ForegroundParallax" type="Node3D" parent="."]
+
+[node name="FgPillarLeft" type="CSGBox3D" parent="ForegroundParallax"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.1, 2.2, 1.9)
+cast_shadow = 0
+size = Vector3(0.28, 4.8, 0.22)
+material = SubResource("StandardMaterial3D_fg_sil")
+
+[node name="FgPillarMid" type="CSGBox3D" parent="ForegroundParallax"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.5, 2.4, 1.92)
+cast_shadow = 0
+size = Vector3(0.18, 5.0, 0.18)
+material = SubResource("StandardMaterial3D_fg_sil")
+
+[node name="FgWireTop" type="CSGBox3D" parent="ForegroundParallax"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.0, 3.85, 1.9)
+cast_shadow = 0
+size = Vector3(28.0, 0.04, 0.04)
+material = SubResource("StandardMaterial3D_fg_sil")
+
+[node name="Lights" type="Node3D" parent="."]
+
+[node name="WatchLampLight" type="OmniLight3D" parent="Lights"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.2, 3.3, -0.35)
+light_color = Color(1, 0.72, 0.38, 1)
+light_energy = 2.6
+shadow_enabled = true
+omni_range = 6.5
+
+[node name="TeaLampLight" type="OmniLight3D" parent="Lights"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.1, 2.2, -0.3)
+light_color = Color(1, 0.78, 0.45, 1)
+light_energy = 1.9
+omni_range = 5.0
+
+[node name="FruitLampLight" type="OmniLight3D" parent="Lights"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.5, 2.1, -0.25)
+light_color = Color(1, 0.76, 0.42, 1)
+light_energy = 1.8
+omni_range = 4.8
+
+[node name="BookLampLight" type="OmniLight3D" parent="Lights"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.5, 2.4, -0.3)
+light_color = Color(1, 0.74, 0.38, 1)
+light_energy = 2.4
+shadow_enabled = true
+omni_range = 6.0
+
+[node name="OverpassLampLight" type="OmniLight3D" parent="Lights"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.1, 3.8, -0.45)
+light_color = Color(1, 0.76, 0.42, 1)
+light_energy = 3.0
+shadow_enabled = true
+omni_range = 7.5
+
+[node name="BenchFillLight" type="OmniLight3D" parent="Lights"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.4, 2.6, 0.25)
+light_color = Color(1, 0.8, 0.52, 1)
+light_energy = 1.4
+omni_range = 5.5
+
+[node name="BenchTicketVisual" type="Sprite3D" parent="."]
+visible = false
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.4, 1.56, -0.58)
+pixel_size = 0.012
+texture_filter = 0
+texture = ExtResource("3_ticket")
+
+[node name="OverpassLeaves" type="Node3D" parent="."]
+
+[node name="CrowdLayer" type="Node3D" parent="."]
+
+[node name="CrowdEarlyA" type="Node3D" parent="CrowdLayer"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.5, 0, 0.35)
+script = ExtResource("7_crowd")
+variant = 0
+walk_speed = 1.5
+direction = 1
+min_x = 3.8
+max_x = 12.2
+anxiety_radius = 2.0
+anxiety_rate = 3.0
+
+[node name="CrowdEarlyB" type="Node3D" parent="CrowdLayer"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.2, 0, -0.35)
+script = ExtResource("7_crowd")
+variant = 1
+walk_speed = 1.8
+direction = -1
+min_x = 4.5
+max_x = 13.5
+anxiety_radius = 2.0
+anxiety_rate = 3.5
+
+[node name="CrowdCluster1A" type="Node3D" parent="CrowdLayer"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.8, 0, 0.4)
+script = ExtResource("7_crowd")
+variant = 0
+walk_speed = 2.1
+direction = 1
+min_x = 9.5
+max_x = 17.6
+anxiety_radius = 2.4
+anxiety_rate = 6.5
+
+[node name="CrowdCluster1B" type="Node3D" parent="CrowdLayer"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.4, 0, -0.3)
+script = ExtResource("7_crowd")
+variant = 1
+walk_speed = 2.3
+direction = -1
+min_x = 10.0
+max_x = 18.0
+anxiety_radius = 2.4
+anxiety_rate = 6.5
+
+[node name="CrowdCluster2A" type="Node3D" parent="CrowdLayer"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.0, 0, 0.5)
+script = ExtResource("7_crowd")
+variant = 1
+walk_speed = 1.9
+direction = 1
+min_x = 11.0
+max_x = 18.2
+anxiety_radius = 2.5
+anxiety_rate = 7.0
+
+[node name="CrowdCluster2B" type="Node3D" parent="CrowdLayer"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.5, 0, -0.25)
+script = ExtResource("7_crowd")
+variant = 0
+walk_speed = 2.4
+direction = -1
+min_x = 11.8
+max_x = 18.2
+anxiety_radius = 2.4
+anxiety_rate = 6.5
+
+[node name="WatchKeeper" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.4, 0, -0.65)
+script = ExtResource("6_npc")
+character_id = "keeper"
+initial_anim = "idle"
+initial_facing = -1
+
+[node name="BumpShopper" type="Node3D" parent="."]
+visible = false
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.6, 0, 0.25)
+script = ExtResource("6_npc")
+character_id = "crowd"
+initial_anim = "walk"
+initial_facing = -1
+
+[node name="Manali" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25.1, 1.05, -0.45)
+script = ExtResource("6_npc")
+character_id = "manali"
+initial_anim = "idle"
+initial_facing = 1
+
+[node name="BystanderPlaid" type="Node3D" parent="."]
+visible = false
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.7, 1.05, -0.25)
+script = ExtResource("6_npc")
+character_id = "bystander_plaid"
+initial_anim = "idle"
+initial_facing = 1
+
+[node name="BystanderHoodie" type="Node3D" parent="."]
+visible = false
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.9, 1.05, 0.3)
+script = ExtResource("6_npc")
+character_id = "bystander_hoodie"
+initial_anim = "idle"
+initial_facing = 1
+
+[node name="Interactables" type="Node3D" parent="."]
+
+[node name="WatchStallInteract" type="Area3D" parent="Interactables"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.7, 0, -0.75)
+script = ExtResource("8_int")
+prompt_label = "Watch Stall"
+event_id = "ch1_watch_stall"
+repeat_event_id = "ch1_watch_stall_repeat"
+once_flag = "ch1_inspected_watch_stall"
+glint_offset = Vector3(0, 1.35, 0.2)
+prompt_offset = Vector3(0, 2.2, 0.2)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Interactables/WatchStallInteract"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0, 0.6)
+shape = SubResource("BoxShape3D_int")
+
+[node name="TeaShopInteract" type="Area3D" parent="Interactables"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.1, 0, -0.75)
+script = ExtResource("8_int")
+prompt_label = "Tea Shop"
+event_id = "ch1_tea_shop"
+once_flag = "ch1_inspected_tea_shop"
+glint_offset = Vector3(0, 1.35, 0.2)
+prompt_offset = Vector3(0, 2.2, 0.2)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Interactables/TeaShopInteract"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0, 0.6)
+shape = SubResource("BoxShape3D_int")
+
+[node name="FruitCartInteract" type="Area3D" parent="Interactables"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.5, 0, -0.7)
+script = ExtResource("8_int")
+prompt_label = "Fruit Cart"
+event_id = "ch1_fruit_cart"
+once_flag = "ch1_inspected_fruit_cart"
+glint_offset = Vector3(0, 1.25, 0.2)
+prompt_offset = Vector3(0, 2.1, 0.2)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Interactables/FruitCartInteract"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0, 0.6)
+shape = SubResource("BoxShape3D_int")
+
+[node name="BookStallInteract" type="Area3D" parent="Interactables"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.3, 0, -0.7)
+script = ExtResource("8_int")
+prompt_label = "Book Stall"
+event_id = "ch1_book_stall"
+once_flag = "ch1_inspected_book_stall"
+glint_offset = Vector3(0, 1.35, 0.2)
+prompt_offset = Vector3(0, 2.2, 0.2)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Interactables/BookStallInteract"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0, 0.6)
+shape = SubResource("BoxShape3D_int")
+
+[node name="TornPosterInteract" type="Area3D" parent="Interactables"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.1, 0, -0.8)
+script = ExtResource("8_int")
+prompt_label = "Torn Poster"
+event_id = "ch1_torn_poster"
+repeat_event_id = "ch1_torn_poster_repeat"
+once_flag = "ch1_inspected_torn_poster"
+glint_offset = Vector3(0, 1.45, 0.2)
+prompt_offset = Vector3(0, 2.25, 0.2)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Interactables/TornPosterInteract"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0, 0.6)
+shape = SubResource("BoxShape3D_int")
+
+[node name="Triggers" type="Node3D" parent="."]
+
+[node name="BottleneckTrigger" type="Area3D" parent="Triggers"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.6, 0.5, 0)
+script = ExtResource("9_trig")
+event_id = "ch1_bottleneck_rise"
+once_flag = "ch1_market_bottleneck_done"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Triggers/BottleneckTrigger"]
+shape = SubResource("BoxShape3D_trig")
+
+[node name="BottleneckPeakTrigger" type="Area3D" parent="Triggers"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.2, 0.5, 0)
+script = ExtResource("9_trig")
+event_id = "ch1_bottleneck_peak"
+once_flag = "ch1_market_peak_done"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Triggers/BottleneckPeakTrigger"]
+shape = SubResource("BoxShape3D_trig")
+
+[node name="BumpShopperTrigger" type="Area3D" parent="Triggers"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.8, 0.5, 0)
+script = ExtResource("9_trig")
+event_id = "ch1_market_bump_stairs"
+once_flag = "ch1_market_bumped"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Triggers/BumpShopperTrigger"]
+shape = SubResource("BoxShape3D_trig")
+
+[node name="FirstContactTrigger" type="Area3D" parent="Triggers"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.5, 1.8, 0)
+script = ExtResource("9_trig")
+event_id = "ch1_overpass_first_contact"
+once_flag = "ch1_met_manali"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Triggers/FirstContactTrigger"]
+shape = SubResource("BoxShape3D_trig")
+
+[node name="OverpassExitTrigger" type="Area3D" parent="Triggers"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.4, 1.8, 0)
+script = ExtResource("9_trig")
+event_id = "ch1_overpass_stairs_exit"
+once_flag = "ch1_overpass_exited"
+required_flag = "ch1_met_manali"
+blocked_event_id = "ch1_overpass_stairs_blocked"
+push_back_dx = -0.8
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Triggers/OverpassExitTrigger"]
+shape = SubResource("BoxShape3D_trig")
+
+[node name="Player" parent="." instance=ExtResource("4_player")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.8, 0, 0.25)
+min_x = 1.6
+max_x = 27.6
+min_z = -0.95
+max_z = 0.95
+
+[node name="Camera3D" type="Camera3D" parent="."]
+script = ExtResource("5_cam")
+base_fov = 26.0
+min_x = 4.5
+max_x = 23.5
+
+[node name="HudOverlay" parent="." instance=ExtResource("10_hud")]

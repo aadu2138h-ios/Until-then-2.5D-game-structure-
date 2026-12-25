@@ -1,0 +1,308 @@
+**CHAPTER 10: CRACKS IN REALITY**
+
+---
+
+**SCENE 10.1 — THE EMPTY SHELTER**
+
+**[LOCATION]** The roadside bus stop from Chapter 2, directly across from the small corner cafe. 7:40 PM. Heavy storm rain hammers the corrugated tin roof. A single flickering fluorescent tube casts a sickly greenish-white wash over the wet concrete bench.
+
+**[PLAYABLE CHARACTER]** Manali.
+
+**[UI STATE]** Bottom-left HUD displays **FLASHLIGHT [F]** (72% battery) and the **PHONE SIGNAL BAR** pulsing with a faint, uneasy white static.
+
+**[MUSIC & SFX]** Steady drum of rain on sheet metal. Distant thunder. Every few seconds, the overhead tube light *bzzzz-clicks* into pitch black for a split second before snapping back on.
+
+**[GAMEPLAY]** Player walks Manali left-to-right under the shelter, sweeping her flashlight across familiar spots from Act I.
+
+**[INTERACTION 1 — THE BENCH]**
+*Carved faintly into the damp green paint at the far end of the bench is a messy, crooked little stick-figure doodle of a grumpy cat holding an umbrella.*
+
+**MANALI (Voice barely audible over the rain):** "You scratched that in with a bus coin while we waited forty minutes for the 4B... I told you it was vandalism. You said it was public art."
+
+**[MANDATORY INSPECTION — THE RUSTED TRANSIT TIMETABLE]**
+*Mounted behind cracked plexiglass on the side panel of the shelter sits a water-warped municipal transit map. Manali shines her beam directly onto the bottom-right corner.*
+
+> **[UI PROMPT]** *Press [E] to inspect the transit map.*
+
+*Close-up 2D insert: Stamped neatly beside the decommissioned night-service routes is the exact **diamond-and-rail emblem** from Aadarsh’s blood-stained notebook page—printed right above bold faded lettering:*
+**EASTERN RAIL MAINTENANCE & TRANSIT DEPOT — SECTOR 4.**
+
+**MANALI (Breath sharpening):** "Transit depot... that’s why he wrote *same as flyer*. Whoever drove that grey van works out of Sector 4."
+
+*Manali reaches through the cracked plexiglass and tears off the damp corner of the route map, tucking it beside the notebook page.*
+
+> **[UI NOTIFICATION — MURDER BOARD UPDATED]**
+> *Connection Found: **Diamond-and-Rail Symbol** → **Sector 4 Rail Maintenance Depot**.*
+
+---
+
+**SCENE 10.2 — HIS FEAR (NIGHTMARE SHIFT 1)**
+
+**[AUDIO & VISUAL TRIGGER]**
+*The instant the paper tears, the roaring rain cuts off completely.*
+
+*The falling raindrops freeze suspended in mid-air like pale needles of glass. The fluorescent light snaps out—then blooms back on in harsh, suffocating amber.*
+
+*When Manali turns around, the empty bus shelter is packed shoulder-to-shoulder with **fifteen tall, faceless shadow commuters** standing rigidly inches from her face—all silently turned toward her.*
+
+> **[UI ALERT — REALITY CRACK]**
+> *A jagged crimson vignette closes tightly around the edges of the screen. For the first time in Act II, **AADARSH’S ANXIETY METER** violently overrides Manali’s HUD: **76% ... 84% ... 91%**.*
+
+**[AUDIO]** Deafening, layered crowd chatter explodes out of nowhere—sharp whispers, coughing, clicking tongues, overlapping laughs—paired with a hammering, erratic heartbeat.
+
+**MANALI (Staggering back against the wet plexiglass, clutching her chest):** "Wait—I can't—why is it so tight in here?! Get off me!"
+
+*The faceless silhouettes don’t strike her; they simply lean slightly inward, blocking the exit onto the street, murmuring distorted echoes:*
+
+* *"Look at him clutching the rail..."*
+* *"Why is he sweating like that?"*
+* *"Too loud. Too many elbows. Breathe in for four..."*
+
+> **[GAMEPLAY — ANXIETY BREATHING MINIGAME]**
+> *Hold [SPACE] in rhythm with the shrinking white circle to steady Manali’s breathing. Moving without steadying causes the crowd noise to peak and stun her.*
+
+*Manali forces her shoulders down, closes her eyes, and exhales sharply through her nose—counting in rhythm.*
+
+**MANALI (Whispering shakily):** "In for four... hold... out for four. God, Aadarsh... is this what it felt like for you every time you walked into a crowded street just to meet me?"
+
+*On the third steady exhale, the crimson vignette cracks and shatters. The faceless commuters dissolve into blowing mist. Rain slams back down onto the tin roof.*
+
+*Across the flooded asphalt, the neon sign of the **small corner cafe** from Chapter 2 flickers weakly through the storm.*
+
+**MANALI (Catching her breath, staring across the street):** "He came here two nights before he died. Every time his head got loud, he sat in the back booth. If he left anything else behind, it’s in there."
+
+---
+
+**SCENE 10.3 — TABLE FOUR (THE CAFE)**
+
+**[LOCATION]** Interior of the quiet neighborhood cafe. 7:55 PM. Most chairs are already flipped upside down onto the tables for the night. A faded hand-written card propped on the empty counter reads: **"CLOSING EARLY — RAIN. BACK IN 5 MINS."** The front door stands unlocked, chiming softly as Manali slips inside.
+
+**[PLAYABLE CHARACTER]** Manali.
+
+**[MUSIC & SFX]** Low hum of a glass pastry cooler. Rain drums heavily against the big front plate-glass window. Far in the back, muffled water runs behind a closed kitchen door.
+
+**[GAMEPLAY]** Player guides Manali slowly down the narrow aisle between stacked tables toward **Booth 4** in the shadowed back corner.
+
+**[INTERACTION 1 — THE COMMUNITY CORKBOARD]**
+*Pinned near the entrance beside old tutoring ads sits the same **MISSING PERSON FLYER** Aadarsh saw in Chapter 1—except this one has frantic ballpoint pen marks scribbled along the white margin in Aadarsh’s handwriting:*
+**"4th person in 3 months. All 'accidental falls' near Sector 4 rail lanes. Nobody's connecting them."**
+
+**MANALI (Internal, jaw tightening):** "He wasn't just wandering around depressed. He'd been tracking this for weeks... and he never even told me because I stopped listening."
+
+**[INTERACTION 2 — BOOTH 4 (THE KEEPSAKE)]**
+*Manali slides her flashlight across the worn red vinyl seat of their old corner booth. Wedged deep between the seat cushion and the paneled wall is a glossy corner of paper.*
+
+> **[UI PROMPT]** *Press [E] to pull it out.*
+
+*Close-up 2D insert: **THE PHOTO BOOTH STRIP** from Chapter 2. Four tiny black-and-white frames:*
+
+1. Aadarsh mid-sentence, gesturing wildly; Manali glaring deadpan at the lens.
+2. Manali suddenly shoving two plastic straws up beside her ears like alien antennae while Aadarsh breaks down laughing.
+3. Manali smirking faintly while pretending to choke him out with her jacket sleeve.
+4. Both caught off guard—Aadarsh looking straight at *her* instead of the camera, and Manali looking down with a tiny, unguarded smile she never let him see.
+
+> **[UI NOTIFICATION — MEMORY KEEPSAKE 2/5 OBTAINED: PHOTO BOOTH STRIP]**
+
+**[ECHO — MEMORY FLASH]**
+*For two seconds, the gloomy blue cafe warms softly to amber. Manali hears her own absurd deadpan voice from weeks ago—right before Aadarsh’s bright, helpless laugh:*
+**ECHO (MANALI):** *"If you tell anyone I smiled in frame four, I’ll tell the barista you stole the sugar packets."*
+**ECHO (AADARSH):** *"Too late, I'm framing it."*
+
+*The amber fades instantly. Manali’s fingers tremble slightly against the glossy strip before she tucks it safely into her coat.*
+
+---
+
+**SCENE 10.4 — NOT A GHOST (STEALTH SEQUENCE)**
+
+**[AUDIO TRIGGER]**
+*Before Manali can stand up from Booth 4—*
+
+**[SFX]** *JINGLE-CLACK.*
+
+*The front cafe door swings open.*
+
+*Manali’s **PHONE SIGNAL BAR** doesn’t spike red with ghostly static. Instead, it drops to a cold, heavy, steady **AMBER PULSE**.*
+
+*From the doorway comes an unmistakable, sickeningly real sound:*
+**[SFX]** *SQUELCH... THUD. SQUELCH... THUD.*
+
+*Water pours off a heavy black raincoat onto the cafe’s tiled floor. A bright, real **halogen work-flashlight** cuts across the upside-down chairs, sweeping methodically left to right.*
+
+**MANALI (Whispering, blood turning to ice):** "He followed me from the alley..."
+
+> **[UI TUTORIAL — STEALTH & HIDING]**
+> *Press [F] IMMEDIATELY to switch off your flashlight! Move quietly to Booth 4’s underside or behind the service counter and press [E] to hide. Stay completely still while the beam passes.*
+
+**[GAMEPLAY — 2D STEALTH CAT-AND-MOUSE]**
+*Camera zooms slightly wider so the player can track both Manali’s dark hiding spot and the slow-moving silhouette of the **Faceless Stalker** pacing down the central aisle.*
+
+* **Pass 1:** The tall figure in the dripping maintenance coat walks slowly past the corkboard, pausing directly in front of the **missing person flyer** with Aadarsh’s handwriting. A gloved hand reaches up, calmly rips the flyer off the pin, and crumples it into his coat pocket.
+* *Visual Detail:* As he turns sideways under the humming pastry-cooler light, Manali catches sight of a heavy **iron pry-bar** hooked into his utility belt and a laminated **Sector 4 Depot ID lanyard** swinging softly against his dark jacket—the photo flipped backward.
+
+
+* **Pass 2:** He walks straight down the aisle toward Booth 4. His heavy boots stop **two feet** from the wooden booth partition shielding Manali.
+* > **[UI PROMPT — HOLD BREATH]** *Hold [SPACE] until the tension bar clears!*
+
+
+* *The yellow flashlight beam grazes the red vinyl cushion directly above Manali’s head. She hears his slow, completely calm breathing—not monstrous, not supernatural. Just cold, patient, and human.*
+* *A drop of rainwater falls from his coat hem onto the tile right beside her sneaker.*
+
+
+
+**[ESCAPE BEAT]**
+*Suddenly, the kitchen door in the back rattles as the cafe owner calls out loudly:*
+**OWNER (O.S., muffled):** "Hey! Sorry, we're closed! Kitchen's shut!"
+
+*Outside on the street, the blinding headlights of a passing delivery truck sweep across the front glass.*
+
+*The Stalker pauses for half a second—then turns calmly, walks back out the front door without a single word, and vanishes into the rain.*
+
+*Manali waits five agonizing seconds, lungs burning, before crawling out from under the booth and slipping quietly out the unlocked side alley exit into the pouring dark.*
+
+**MANALI (Gasping in the rain, clutching her coat tight):** "He knows I have the notes. I can't go back to my house. I can't do this by myself... Krutik. His flat is three blocks up."
+
+**[FADE TO BLACK — END OF CHAPTER 10]**
+
+---
+
+---
+
+**CHAPTER 11: "YOU’RE LOSING YOUR MIND"**
+
+---
+
+**SCENE 11.1 — WARM LIGHT, COLD ROOM**
+
+**[LOCATION]** The clean, brightly lit third-floor apartment of **KRUTIK**. 8:35 PM. Soft warm ceiling spotlights, neat minimalist couch, a glowing PlayStation idle screen on the TV, faint lo-fi pop playing from a Bluetooth speaker.
+
+**[VISUAL CONTRAST]** After four straight chapters of oppressive dark blues, sickly greens, and flashlight cones, the bright, cozy warmth of Krutik’s living room feels almost alien—and immediately suffocating.
+
+**[PLAYABLE CHARACTER]** Manali.
+
+*Krutik opens the front door in a dry grey sweatshirt, phone still tucked loosely in one hand. When he sees Manali standing soaked on his doormat—hair plastered to her cheeks, eyes wide and hollow, chest heaving—his easy smile falters into mild awkwardness.*
+
+**KRUTIK:** "Whoa—Manali? What happened to you? Did your scooty break down or something? Come in, you're dripping all over the landing."
+
+*Manali steps inside. The warmth hits her skin, making her shiver violently. Krutik shuts the door, grabs a clean white towel from the hallway rack, and tosses it casually toward her before walking over to pause his speaker.*
+
+**KRUTIK (Light, practiced charm):** "You didn't reply to my text yesterday, and now you show up looking like you swam here. Sit down, I'll get water. Wait—is this about your dad again?"
+
+**MANALI (Not sitting, standing rigid in the middle of the rug):** "No. Krutik, lock the deadbolt. Please. Check the peephole first."
+
+*Krutik stops halfway to the kitchen, blinking at her with a faint, amused frown.*
+
+**KRUTIK:** "Okay, relax, it’s a gated building, there’s a guard downstairs. What’s going on with you?"
+
+---
+
+**SCENE 11.2 — BREAKING THE WALL**
+
+**[CAMERA]** Shifts into a tense side-by-side conversation frame. Manali clutches the towel tightly against her chest; Krutik leans casually against the dining table, arms folded.
+
+**[MUSIC & SFX]** No horror static. Just the sterile hum of an air conditioner and rain muffled cleanly behind double-glazed windows.
+
+**MANALI (Speaking too fast, months of cold restraint fracturing all at once):** "Aadarsh didn't slip, Krutik. He didn't kill himself or fall in the fog. Somebody murdered him."
+
+*Krutik stares at her for two full seconds. His relaxed posture stiffens slightly.*
+
+**KRUTIK:** "Wait—the guy from your colony? The one you stopped talking to last week? Manali, the police literally put out the accident report already."
+
+**MANALI (Stepping forward urgently):** "The police didn't look! Listen to me—the night before last, I was alone in my house and every single door locked itself from the inside. At 2:14 AM, his *disconnected* phone number called me. It played my own voice back to me—me telling him '50-50'—and I saw him standing in my hallway pointing at the door!"
+
+*Krutik’s eyes widen—not with fear for her, but with sudden, sharp discomfort.*
+
+**KRUTIK (Voice dropping an octave, uneasy):** "Hold on. Back up. You're telling me a dead guy called you on a dead SIM card and locked your doors?"
+
+**MANALI (Voice trembling, desperate for someone to just believe her):** "I know how it sounds! I thought I was losing it too, okay?! Until I went to Akshu's today! She found a torn page from his notebook near the alley where he died—there's *blood* on it, Krutik! He drew a rail-depot symbol and wrote down a van's license plate—the exact same symbol I saw fogged on my back door! And twenty minutes ago, a man in a black raincoat with that exact depot badge followed me into the corner cafe with an iron bar!"
+
+> **[PLAYER CHOICE — TRYING TO REACH HIM]**
+> **1.** *(Pull out the blood-smudged notebook page and press it into his hand.)* *(Show proof)*
+> **2.** *"Please don't look at me like that. I'm terrified, Krutik. Just come with me to the police."* *(Plead for support)*
+> **3.** *"I pushed him away because you came back, and now someone is hunting me—I need you to actually be here right now!"* *(Raw honesty)*
+
+**[IF CHOICE 1]**
+*Manali pulls out the crumpled, rain-damp notebook page and holds it out with shaking fingers. Because of the downpour, the ink has bled slightly into the rust-brown smudge.*
+*Krutik barely touches the corner of the paper, squinting at it distastefully before handing it right back.*
+**KRUTIK:** "Manali, this is a wet piece of scrap paper with a mud stain and some numbers scribbled on it. You can barely even read it."
+
+**[IF CHOICE 2]**
+**MANALI (Eyes glistening, her armor completely gone):** "Please. Don't give me that look. I never ask anyone for help, you know that. I'm actually scared out of my mind right now. Just come with me to the station—or let me stay here tonight until morning."
+*Krutik exhales slowly, rubbing the back of his neck, looking anywhere except her eyes.*
+
+**[IF CHOICE 3]**
+**MANALI (Voice cracking sharply):** "You kept texting me saying you'd changed—saying you wanted to be there for me! I threw away the only person who actually understood me because I was scared and ran back to you! Just look at me and tell me you believe me!"
+*Krutik’s jaw tightens instantly, his smooth mask peeling away into cold annoyance.*
+
+---
+
+**SCENE 11.3 — "YOU’RE LOSING YOUR MIND"**
+
+**[MUSIC]** A hollow, freezing piano note hangs low in the background. The warm ceiling lights seem slightly harsher, exposing every inch of distance between them.
+
+**KRUTIK (Voice flat, patronizing, stepping back):** "Okay, stop. Just stop talking for a second and hear yourself."
+
+**MANALI:** "Krutik—"
+
+**KRUTIK:** "You dumped a guy, he got depressed, he died in a freak accident, and now your guilt is completely frying your head. Ghosts calling at 2 AM? Secret serial killers tracking you into cafes? Manali, you haven't slept in days—you're hallucinating."
+
+**MANALI (Backing up a step, stunned):** "Hallucinating? I saw his face—well, his coat, his boots, the iron bar! He tore Aadarsh's flyer right off the wall two feet away from me!"
+
+**KRUTIK (Scoffing, shaking his head):** "Yeah, because some maintenance worker walking out of the rain into a cafe is totally a master assassin. Listen to me—you need a doctor, or a therapist, or ten hours of sleep. Not a murder investigation."
+
+**MANALI (Quietly, a cold realization dawning through her panic):** "...You don't believe a single word I'm saying."
+
+**KRUTIK (Letting out an impatient breath, turning cold):** "Look, Manali... I came back because I missed the way we used to be. Easy. Chill. No heavy drama. You used to be the coldest, most grounded girl I knew—nothing rattled you. Now you show up at my door shaking, crying over your rebound, talking about ghosts and secret killers like you've completely lost your mind."
+
+*Every word lands like glass. Manali stares at him—really looks at him for the first time since he came back—and sees completely empty eyes.*
+
+**MANALI (Whispering, bitter):** "His name was Aadarsh. He wasn't a rebound."
+
+**KRUTIK (Walking past her toward the front door and opening it wide):** "Whatever. I can't deal with crazy right now, Manali. Go home, take a shower, sleep it off. Call me when you're acting normal again."
+
+*Manali stands frozen in the warm room for two full seconds. Slowly, she drops his dry white towel onto the back of the chair, pulls her soaked oversized jacket tighter around herself, and walks steadily past him out into the dim hallway.*
+
+*She doesn't beg. She doesn't look back.*
+
+*Just as she reaches the top of the stairwell, she hears Krutik’s final quiet mutter behind her:*
+
+**KRUTIK:** "Seriously, get some help..."
+
+**[SFX]** *SLAM. CLACK-THUNK.*
+
+*Krutik shuts the heavy apartment door firmly in her face—and throws the deadbolt.*
+
+---
+
+**SCENE 11.4 — STANDING ALONE (BRIDGE TO CHAPTER 12)**
+
+**[LOCATION]** The rain-lashed street outside Krutik’s apartment building. 8:55 PM. The warm hallway is gone; cold slate-blue night and relentless rain return in full force.
+
+**[PLAYABLE CHARACTER]** Manali.
+
+**[GAMEPLAY]** Player walks Manali slowly down the empty, glistening sidewalk away from Krutik’s glowing building windows. Her walk cycle is no longer panicked—just heavy, quiet, and stripped completely bare.
+
+**MANALI (Internal, steady):** "He closed the door. Just like I did to you. Funny how quiet it gets when you're finally the one standing outside."
+
+*She stops under a flickering streetlamp. Her phone vibrates softly once in her pocket—a normal, clean message notification, completely free of horror static.*
+
+> **[TEXT MESSAGE — AKSHU]**
+> **AKSHU:** *Manali, please answer when you're safe. I just spoke to Aadarsh’s cousin about the police report. They gave his family back his wallet, watch, and hoodie...*
+> **AKSHU:** *His phone wasn't with his things. Police said it probably got stolen or washed away in the storm. Where could it have gone?*
+
+*Manali freezes beneath the lamppost. Slowly, her hand rises to her ear—remembering the horrifying 2:14 AM phone call from Chapter 7.*
+
+**[AUDIO FLASHBACK — BRIEF ECHO]**
+*Wet, shallow breathing... the steady, hollow **drip... drip... drip** of water falling onto cracked glass inside a dark iron pipe... the echo of concrete overhead...*
+
+**MANALI (Eyes widening sharply):** "The water dripping... that wasn't rain on a window. It was echoing inside a drain."
+
+*She pulls out the damp torn transit map and the blood-smudged notebook page. Her fingers don't shake anymore.*
+
+**MANALI (Voice low, clear, unbreakable):** "Nobody's coming to save me. Not the police. Definitely not Krutik. If his phone is still down by that underpass... whatever he recorded before he died is still on it."
+
+*Manali switches on her **Flashlight [F]**. Its sharp white beam cuts cleanly through the dark mist ahead—illuminating the distant yellow road sign pointing straight toward **RAILWAY UNDERPASS — SECTOR 4**.*
+
+*Without hesitating, she pulls her hood up and walks into the fog.*
+
+**[FADE TO BLACK — END OF CHAPTER 11]**
+

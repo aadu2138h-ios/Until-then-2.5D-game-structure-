@@ -1,0 +1,306 @@
+**CHAPTER 12: THE UNSENT RECORDING**
+
+---
+
+**SCENE 12.1 — BACK INTO THE FOG**
+
+**[LOCATION]** The rain-soaked concrete stairs descending into the railway underpass. 9:40 PM. Torn yellow police tape whips violently in the wind across the iron handrail. Thick white mist pools knee-deep along the walkway below.
+
+**[PLAYABLE CHARACTER]** Manali.
+
+**[UI STATE]** Bottom-left HUD shows **FLASHLIGHT [F]** (64% battery) and the **PHONE SIGNAL BAR** sitting dead quiet—no ghostly static, only cold, empty rain.
+
+**[MUSIC & SFX]** Hollow wind funneling through the concrete tunnel. Distant rumble of a freight train rattling the overhead steel tracks. Steady splash of Manali’s sneakers descending the flooded steps.
+
+*Manali ducks calmly beneath the torn police tape and stops at the mouth of the tunnel, sweeping her narrow white beam across the damp concrete walls.*
+
+**[INTERACTION 1 — THE THREE MAINTENANCE DOORS]**
+*As Manali walks past the recessed steel doors on the left wall, her flashlight catches fresh, frantic fingernail-and-rubber scuff marks along the bottom kickplates.*
+
+**MANALI (Voice low, jaw clenched):** "Door one. Door two. Door three... He tried every single one of them while running. Just like I did in my house."
+
+*At the far end of the underpass, where the walkway opens into the **abandoned construction lane**, Manali’s **PHONE SIGNAL BAR** abruptly flickers—settling into a slow, heavy, unmistakable **AMBER PULSE**.*
+
+*Through the dense mist ahead, a pale circle of real yellow halogen light sweeps sluggishly across a stack of rusted scaffolding.*
+
+**MANALI (Clicking off her flashlight instantly, pressing flat against the wet brick pillar):** "He’s here. He’s looking for the phone too."
+
+---
+
+**SCENE 12.2 — THE PERIMETER (STEALTH SEQUENCE)**
+
+**[LOCATION]** The abandoned construction lane from Chapter 6. Corrugated tin barriers, stacked cement pallets, dark puddles, and—parked halfway behind the scaffolding—the unmarked **dark grey utility van (`...04-819`)**, its engine off and dark.
+
+**[GAMEPLAY — 2D SURVIVAL STEALTH]**
+*Camera pulls back slightly so the player can read the sweeping yellow light cone of the **Faceless Stalker** patrolling methodically between the construction lane and the drainage drop-off.*
+
+> **[UI OBJECTIVE]** *Reach the rusted storm drainage grate beside the padlocked fence without being spotted. Keep your flashlight OFF [F] when the Stalker faces your direction. Press [E] behind cement pallets or tin walls to duck into cover.*
+
+**[STEALTH BEAT 1 — BEHIND THE SCAFFOLDING]**
+*The Stalker’s heavy work boots slosh past three feet from Manali’s hiding spot behind a pallet of wet cement. He drags the tip of his iron pry-bar slowly across the gravel—not frantically, just calmly sweeping trash aside to check underneath.*
+
+*As his patrol loops back toward the grey van, Manali spots a sodden, familiar object wedged beneath a loose wooden plank beside the fallen barricade where Aadarsh vaulted in Chapter 6.*
+
+**[OPTIONAL INTERACTION — KEEPSAKE 3/5]**
+
+> **[UI PROMPT]** *Press [E] to pick up the **Water-Damaged Pocket Notebook**.*
+
+*Close-up 2D insert: The spiral-bound notebook missing one ripped corner page. Most ink has bled in the rain, except two dry middle pages tucked inside a clear plastic receipt sleeve—covered in messy, affectionate bullet points in Aadarsh’s handwriting:*
+
+* *"Rule #1 with Manali: If she says she hates the chips, buy two packets."*
+* *"Rule #2: Never point out when she’s smiling or she’ll immediately pretend she’s planning a felony."*
+* *"Rule #3: Don't rush the door. Wait outside."*
+
+> **[UI NOTIFICATION — MEMORY KEEPSAKE 3/5 OBTAINED: AADARSH’S POCKET NOTEBOOK]**
+
+**MANALI (Whispering shakily in the dark, pressing the notebook inside her coat):** "Idiot... you wrote rules for me..."
+
+**[STEALTH BEAT 2 — THE UPTURNED SLAB]**
+*Timing her sprint between two sweeps of the Stalker’s flashlight, Manali darts across the flooded walkway and drops to one knee beside the cracked, upturned concrete slab near the padlocked chain-link fence—the exact spot where Aadarsh fell.*
+
+*She flicks her flashlight on for a single brief second straight downward into the black iron **storm drainage grate**.*
+
+*Three feet down, wedged sideways above the rushing storm runoff against a tangled wire hook, sits a **spider-webbed black smartphone** inside a scuffed dark blue rubber case.*
+
+---
+
+**SCENE 12.3 — THE DRAINAGE GRATE**
+
+**[GAMEPLAY — TENSION MINIGAME]**
+*The rusted iron grate is heavy and jammed with grit. Down the lane, the Stalker’s heavy bootsteps turn back toward the underpass walkway.*
+
+> **[UI PROMPT — QUIET PRY]** *Tap [E] ONLY when the white noise ring overlaps the thunder/rain surge so the rusted metal doesn't screech aloud!*
+
+* *Tap 1 (Distant train rumble):* The iron bar lifts two inches with a dull grind.
+* *Tap 2 (Heavy rain gust):* The grate shifts sideways just wide enough for an arm.
+* *Manali reaches elbow-deep into the freezing, filthy water, her fingers grazing shattered glass before locking tightly around the phone’s rubber casing.*
+
+*She yanks it free just as the Stalker’s halogen beam slashes across the chain-link fence twenty feet behind her.*
+
+*Manali rolls silently sideways into the dark recessed alcove of **Maintenance Door 2**—which inexplicably stands unlocked by half an inch, a faint wet handprint smeared near the latch. She slips inside and pulls the heavy steel door almost shut, leaving only a razor-thin vertical gap.*
+
+---
+
+**SCENE 12.4 — REC_1122PM.M4A (THE REVELATION)**
+
+**[LOCATION]** Inside a tiny, pitch-black concrete utility closet smelling of damp rust and oil. Thin silver rainlight leaks under the door.
+
+**[PLAYABLE CHARACTER]** Manali (crouched behind an electrical breaker box).
+
+*With trembling, freezing fingers, Manali wipes mud off the shattered screen with her sleeve and holds down the power button.*
+
+*For three agonizing seconds, nothing happens. Then—the cracked glass flickers weakly to life in pale blue glow.*
+
+> **[PHONE SCREEN INSERT]**
+> **BATTERY: 3% — LOW POWER**
+> **NO SIM / NO SIGNAL**
+> **1 UNSAVED VOICE RECORDING: `REC_1122PM.m4a` (03:41)**
+
+*Manali clicks the volume down to its lowest notch, presses the cracked speaker tightly against her ear, and hits **PLAY**.*
+
+**[AUDIO PLAYBACK — AADARSH’S VOICE]**
+*Soft rain and echoing footsteps inside the underpass. Aadarsh’s real voice—warm, hoarse, exhausted, unmistakably alive—fills the tiny dark closet.*
+
+**AADARSH (RECORDING):** *"...And the worst part is, I'm not even angry at you, Manali. I wish I was. Anger would be way easier to sleep with. Akshu told me you cry at night. And I just keep thinking about that rooftop—about you counting to a hundred behind your door."*
+
+*Manali presses her free hand tightly over her own mouth so she won't make a sound as hot tears spill down her cheeks in the dark.*
+
+**AADARSH (RECORDING):** *"I get it, okay? I get why you ran back to something familiar instead of taking a chance on me. When everything you knew growing up hurt, something safe feels like a trap. Still... remember the market? The government tracking chip in my left molar? Nobody else on earth could pull that off with a straight face. Look, if you ever hear this—"*
+
+**[GLITCH INTERRUPT]**
+*The audio bar jumps sharply across a red corrupted block.*
+
+> **[SYSTEM DISPLAY]** *`[01:18 – 01:28: CORRUPTED SECTOR — SKIPPING...]`*
+
+*When the audio catches again, the warm tone is gone. Only breathless crunching gravel, rapid panicked footsteps, and a horrified gasp.*
+
+**AADARSH (RECORDING, DISTANT):** *"Wait—wait, listen to me! I don't know who you are! I didn't even see your face, I swear! Just let me walk away, nobody's going to believe me anyway, I—"*
+
+*A sharp metallic clatter echoes as the phone tumbles into the iron drain. Muffled through the bars comes the cold, completely calm male voice:*
+
+**THE STALKER (RECORDING):** *"You shouldn't have looked."*
+
+*A sickening, sharp metallic impact. Silence. Then, three seconds later, the crisp double-beep of a **Sector 4 transit handheld radio** chirps clearly above the grate, followed by the same calm, ordinary voice answering it:*
+
+**THE STALKER (RECORDING):** *"Unit Four, copy. Nothing down by the drain—just another slip in the fog. Locking up Sector 4 Depot for the night."*
+
+**[RECORDING ENDS — 03:41]**
+
+*Manali stares at the glowing cracked screen, shaking from head to toe—not from confusion anymore, but from pure, ice-cold fury and grief.*
+
+**MANALI (Whispering into the dark):** "Unit Four... I have your voice. I have everything."
+
+---
+
+**SCENE 12.5 — SPOTTED**
+
+**[AUDIO DISASTER]**
+*Before Manali can hit the power button to dim the screen, the dying phone flashes **2% BATTERY** and emits a sharp, piercing **SYSTEM ALERT BEEP** straight into the dead silence of the closet.*
+
+*Manali freezes.*
+
+*Directly outside Maintenance Door 2, the slow slosh of heavy boots stops completely.*
+
+*One second of breathless silence.*
+
+*Then—**CRACK!** The flat steel tip of an iron pry-bar jams violently into the narrow seam of the utility door two feet from her face, sparks flying off the rusted frame as the latch screams under massive leverage.*
+
+**MANALI (Scrambling backward toward the rear brick wall):** "No—no, come on!"
+
+*At the back of the utility closet stands a rusted iron maintenance hatch bolted over an underground service corridor—its top hinge broken and hanging loose. Manali kicks it open with both boots and dives headlong into the dark tunnel just as Maintenance Door 2 bursts wide open behind her.*
+
+**[SMASH CUT TO BLACK — END OF CHAPTER 12]**
+
+---
+
+---
+
+**CHAPTER 13: THE HOUSE OF ECHOES**
+
+---
+
+**SCENE 13.1 — WHERE THE WALLS BLEED**
+
+**[LOCATION]** A narrow, dripping underground maintenance tunnel beneath the railway tracks. Harsh caged emergency bulbs flicker dull red along the curved concrete ceiling.
+
+**[PLAYABLE CHARACTER]** Manali.
+
+**[UI STATE]** **FLASHLIGHT [F]** (48% battery). **PHONE SIGNAL BAR** is thrashing violently—oscillating wildly between **AMBER** (the real killer closing behind her) and **CRIMSON STATIC** (the nightmare bleeding into reality).
+
+**[MUSIC & SFX]** Pounding industrial percussion mixed with erratic, warped solo piano notes. Heavy bootsteps thunder through the curved tunnel behind her, amplified tenfold by the concrete echo.
+
+> **[UI PROMPT]** *RUN! Hold [SHIFT] to sprint right!*
+
+*Manali sprints down the flooded tunnel, slamming her shoulder into a heavy steel fire door labeled **SECTOR 4 ACCESS** and wrenching it open.*
+
+**[SURREAL TRANSITION — SEAMLESS 2D MORPH]**
+*She stumbles through the steel doorway—and does not land on warehouse concrete.*
+
+*Her wet sneakers skid across **pale cream ceramic tiles**. Overhead, rusted industrial water pipes run straight across the ceiling of **her childhood home’s narrow upstairs hallway**. Yellow-and-black transit hazard stripes are painted violently over peeling floral wallpaper. Framed family photographs hang crookedly beside rusted steel breaker boxes.*
+
+**MANALI (Skidding to a halt, gasping):** "What—no, I’m in the tunnel! Why am I back in my house?!"
+
+---
+
+**SCENE 13.2 — THE GAUNTLET OF CLOSED DOORS**
+
+**[AUDIO EXPLOSION]**
+*Behind her, the steel fire door—now morphed into her parents’ heavy teak bedroom door—buckles violently under a shattering **METALLIC SLAM**.*
+
+*Out of the dark gap bursts a horrifying overlap of sounds: the screech of the **Stalker’s iron pry-bar** dragging along drywall, layered directly over the muffled, furious **roar of her father shouting** and the sickening **CRASH of shattering dishes**.*
+
+**FATHER’S ECHO (DISTORTED, THUNDERING THROUGH THE WALLS):** *"Don't you dare walk away—stop crying! Look at me when I'm talking to you!"*
+
+*Through the splintering doorway steps the **Stalker**, except in this fractured space his towering rain-slicked silhouette stretches impossibly tall—flickering like an old film strip between a maintenance coat and a monstrous domestic shadow.*
+
+**[GAMEPLAY — HIGH-SPEED 2D HORROR CHASE]**
+*Player must sprint Manali right through a warping, collapsing corridor where her trauma and the killer’s hideout collide:*
+
+* **Obstacle 1:** Overturned wooden dining chairs tangled with rusted transit scaffolding—press `[SPACE]` to vault!
+* **Obstacle 2:** Three bedroom doors line the corridor ahead. Every time Manali runs past one, it **SLAMS** violently shut and deadbolts itself, throwing shockwaves of harsh white glare across the floor while mocking echoes whisper from the keyholes:
+* **KRUTIK’S ECHO:** *"You're losing your mind, Manali... nobody wants crazy..."*
+* **MANALI’S OWN ECHO:** *"Count to a hundred. Don't let them see you weak. Close the door."*
+
+
+* **Obstacle 3:** A flooded hallway section where broken dinner plates float beside railway gravel. Manali slips slightly—her knee scraping raw against concrete—forcing a frantic button tap `[SPACE]` to scramble back up as the Stalker’s iron bar sparks two inches behind her heel!
+
+**MANALI (Panting, sobbing in terror as she runs):** "Stop! Get out of my head! One—two—three—NO, stop counting! Just find a door!"
+
+---
+
+**SCENE 13.3 — NOWHERE LEFT TO RUN**
+
+**[LOCATION]** The corridor slams abruptly into a **dead end**: a high, windowless brick wall fused into the end of her childhood hall, sealed by a single rusted steel door wrapped in thick iron chains.
+
+**[LIGHTING]** Overhead emergency bulbs buzz violently and blow out one by one. Manali’s flashlight flickers twice—and dies completely to **0%**.
+
+*Only two sources of light remain in the suffocating dark:*
+
+1. **Behind her (LEFT):** The harsh yellow halogen cone of the **Stalker** rounding the final bend thirty feet back, heavy boots closing relentlessly—*THUD. THUD. THUD.*
+2. **Directly ahead (RIGHT — blocking the narrow side alcove):** A blinding wash of **crimson VHS static**.
+
+*Standing dead center in the alcove—blocking the only space she hasn't checked—is the **terrifying, distorted apparition of Aadarsh**. His figure violently glitches taller and sharper, black rainwater streaming down a hollow shadow face, cellular static shrieking loud enough to rattle the screen.*
+
+*He extends one pale, trembling hand straight toward Manali.*
+
+**[GAMEPLAY — THE PSYCHOLOGICAL TURNING POINT]**
+*Control returns to Manali, trapped squarely between the real killer on the left and the terrifying apparition on the right.*
+
+> **[CORRUPTED UI PROMPTS FLASHING ON SCREEN]**
+> * Press `[SHIFT] + LEFT` to RUN BACK → *(Blocked—Stalker’s yellow beam blinds the lane.)*
+> * Press `[E]` to HIDE → *(The prompt cracks and turns red: **NO MORE DOORS LEFT TO CLOSE.**)*
+> 
+> 
+
+*If the player stays frozen or backs away from the ghost, the Stalker draws dangerously close and the crimson static roars louder.*
+
+*Slowly, a single tiny, steady white prompt fades in beneath the chaotic red noise:*
+
+> **[WHITE PROMPT]** *Let go of [SHIFT]. Walk forward.*
+
+---
+
+**SCENE 13.4 — WALKING INTO THE STATIC**
+
+**[GAMEPLAY]** Player pushes right—guiding Manali slowly, step by agonizing step, **straight toward** the shrieking, distorted apparition of Aadarsh instead of running away.
+
+*Every step shakes the entire 2D camera. The static howls like tearing metal. Her father’s shouting and her own cold voice scream simultaneously to turn back.*
+
+* **Step 1:** Manali forces her trembling hands down from her ears.
+**MANALI (Shouting weakly against the roar):** "I always ran! Every time something scared me, I locked it out!"
+* **Step 2:** The crimson static wraps right around her jacket sleeves. Behind her, the Stalker’s boots are ten feet away.
+**MANALI (Voice ringing clear, breaking through years of fear):** "I'm not running from you anymore, Aadarsh! I'm not closing the door!"
+* **Step 3:** She steps directly into the center of the blinding distortion—eyes wide open.
+
+**[AUDIO & VISUAL TRANSFORMATION]**
+*INSTANT SILENCE.*
+
+*The shrieking static shatters like glass into drifting golden dust. The terrifying red glare, the shouting, and the nightmare wallpaper vanish in a single breath.*
+
+*Soft, warm **amber light**—the exact warm glow from Chapter 1’s evening market and Chapter 3’s rooftop—blooms gently in the dark alcove.*
+
+*Standing two feet in front of Manali is **AADARSH**. No black rainwater. No glitching horror. Just Aadarsh in his familiar dark hoodie, his real face clear and calm—the dark circles under his eyes gone, his anxious posture completely at peace. He looks at her with the same warm, slightly crooked half-smile she fell for in Chapter 2.*
+
+*Manali stops dead, a choked sob escaping her throat as she reaches a trembling hand forward—her fingers passing softly through warm, weightless light.*
+
+**MANALI (Whispering, tears spilling freely):** "You... you weren't angry at me. Even after everything I did... you weren't haunting me to punish me."
+
+*Aadarsh doesn't speak with scary echoes. He simply smiles softly, shakes his head once—*never*—and tilts his chin gently downward toward the shadowed corner directly behind his feet.*
+
+*Manali follows his gaze.*
+
+*Hidden completely in the dark blind spot of the industrial wall sits a **low, unlocked steel ventilation hatch**—completely invisible to anyone running past in panic—with a fresh smear of warm yellow warehouse light leaking from beneath its grate.*
+
+*Resting neatly on the rusted steel rim beside the hatch sits a tangled pair of **white wired earbuds**.*
+
+> **[UI NOTIFICATION — MEMORY KEEPSAKE 4/5 OBTAINED: AADARSH’S WIRED EARBUDS]**
+> *He wore these whenever crowded streets got too loud. One bud still has a tiny piece of white tape holding the wire together.*
+
+**MANALI (Picking up the earbuds gently, looking back up at him with fierce, quiet resolve):** "You were trying to lead me away from him the whole time. And you led me straight to where he hides."
+
+*Aadarsh gives one small, proud nod—exactly the look he gave her when she made him laugh in the market. Slowly, his warm amber figure dissolves into soft light, leaving only the cold blue reality of the underground maintenance corridor.*
+
+---
+
+**SCENE 13.5 — INTO THE DEPOT (BRIDGE TO CHAPTER 14)**
+
+**[LOCATION]** Reality snaps back cleanly. Manali kneels inside the narrow concrete blind-alcove of the Sector 4 underground service tunnel.
+
+*Just beyond the concrete corner, the **real Stalker’s** yellow halogen beam sweeps past the dead-end brick wall. Heavy boots pause for three tense seconds—then crunch angrily back down the main corridor, having completely missed the dark alcove.*
+
+*Manali exhales slowly, lifts the unlocked steel ventilation grate without a sound, and drops lightly into the vast shadowed interior below.*
+
+**[CAMERA]** Sweeps dramatically outward for the first time in the game, revealing the cavernous 2D expanse of the **EASTERN RAIL MAINTENANCE & TRANSIT DEPOT — SECTOR 4**.
+
+*Towering rusted steel catwalks stretch overhead toward a glass-paned **Radio Control Booth** perched high on the upper level. Far down on the oil-stained concrete floor, parked directly beneath a harsh hanging work lamp, sits the **dark grey utility van (`...04-819`)**—its rear cargo doors hanging wide open beside a corkboard plastered with newspaper clippings of "accidental night falls."*
+
+*Manali pulls Aadarsh’s cracked smartphone from her pocket. **BATTERY: 2%.***
+
+*She looks down at the van, then raises her gaze straight up toward the glowing red antenna tower blinking outside the high **Radio Control Booth** window.*
+
+**MANALI (Voice steady, ice-clear, zero fear left):** "No signal down here. If I reach that control booth and send this recording to Akshu and the police... you're finished."
+
+*She pockets the cracked phone, grips a loose iron wrench off a nearby workbench, and steps quietly into the shadows of the depot floor.*
+
+**[FADE TO BLACK — END OF CHAPTER 13]**
+

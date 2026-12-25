@@ -1,0 +1,1185 @@
+{
+	"chapter": "Chapter 1: Noise & Quiet",
+	"events": {
+		"ch1_market_intro": [
+			{
+				"type": "set_objective",
+				"location": "THE EVENING MARKET",
+				"text": "Walk through the evening market toward the overpass stairs"
+			},
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "thoughtful",
+				"style": "internal",
+				"text": "Seven-fifteen on a Friday and the entire city decided to buy fruit, tea, and old wristwatches on the exact same lane. Keep your head down, weave past the stalls, and get to the overpass."
+			},
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "neutral",
+				"style": "internal",
+				"text": "Move with [WASD / Arrows], hold [SHIFT] to hurry, and press [E] near glinting objects to inspect."
+			}
+		],
+
+		"ch1_watch_stall": [
+			{
+				"type": "camera_zoom",
+				"target_x": 6.0,
+				"target_y": 0.4,
+				"target_z": 0.0,
+				"fov": 20.5,
+				"duration": 0.55
+			},
+			{
+				"type": "face_dir",
+				"node_name": "WatchKeeper",
+				"dir": -1
+			},
+			{
+				"type": "play_anim",
+				"node_name": "WatchKeeper",
+				"anim_name": "walk"
+			},
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "thoughtful",
+				"style": "internal",
+				"text": "Sixteen watches, sixteen different times, and not a single one matches my phone. Either this guy sells portals or he just really hates changing batteries. Honestly? Respect."
+			},
+			{
+				"type": "say",
+				"speaker": "Watch Keeper",
+				"portrait": "keeper",
+				"mood": 0,
+				"text": "Looking for something specific, kid? Half of these stopped before I even opened this stall. Pick one that stopped on a good hour."
+			},
+			{
+				"type": "play_anim",
+				"node_name": "WatchKeeper",
+				"anim_name": "idle"
+			},
+			{
+				"type": "camera_reset",
+				"duration": 0.5
+			}
+		],
+
+		"ch1_watch_stall_repeat": [
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "neutral",
+				"style": "internal",
+				"text": "Still sixteen frozen watches under the glass counter. None of them ticking."
+			}
+		],
+
+		"ch1_tea_shop": [
+			{
+				"type": "camera_zoom",
+				"target_x": 9.1,
+				"target_y": 0.4,
+				"target_z": 0.0,
+				"fov": 21.0,
+				"duration": 0.45
+			},
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "happy",
+				"style": "internal",
+				"text": "Cardamom steam curling out of a brass kettle, glass cups clinking on the wooden ledge. Everybody around the stall is arguing cricket scores like their rent depends on it."
+			},
+			{
+				"type": "camera_reset",
+				"duration": 0.45
+			}
+		],
+
+		"ch1_fruit_cart": [
+			{
+				"type": "camera_zoom",
+				"target_x": 11.5,
+				"target_y": 0.3,
+				"target_z": 0.0,
+				"fov": 21.0,
+				"duration": 0.45
+			},
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "thoughtful",
+				"style": "internal",
+				"text": "Pyramids of mangoes, pomegranates, and oranges stacked right beside the narrowest choke point of the market. One stray elbow and the whole street turns into juice."
+			},
+			{
+				"type": "camera_reset",
+				"duration": 0.45
+			}
+		],
+
+		"ch1_book_stall": [
+			{
+				"type": "camera_zoom",
+				"target_x": 14.3,
+				"target_y": 0.4,
+				"target_z": 0.0,
+				"fov": 21.0,
+				"duration": 0.45
+			},
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "happy",
+				"style": "internal",
+				"text": "Dog-eared paperbacks and yellowed exam guides stacked to the awning. Half of them smell like damp monsoon paper and warm tungsten bulbs."
+			},
+			{
+				"type": "camera_reset",
+				"duration": 0.45
+			}
+		],
+
+		"ch1_torn_poster": [
+			{
+				"type": "camera_zoom",
+				"target_x": 16.1,
+				"target_y": 0.5,
+				"target_z": 0.0,
+				"fov": 19.5,
+				"duration": 0.5
+			},
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "thoughtful",
+				"style": "internal",
+				"text": "Someone ripped the bottom half off. Just a date left—last Tuesday. Funny how nobody here ever looks at the walls. Everybody just stares straight ahead."
+			},
+			{
+				"type": "camera_reset",
+				"duration": 0.45
+			}
+		],
+
+		"ch1_torn_poster_repeat": [
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "thoughtful",
+				"style": "internal",
+				"text": "Only the torn upper edge remains pinned to the wooden post beside the alley mouth."
+			}
+		],
+
+		"ch1_bottleneck_rise": [
+			{
+				"type": "set_anxiety",
+				"value": 68,
+				"freeze": false
+			},
+			{
+				"type": "set_objective",
+				"location": "CENTRAL INTERSECTION",
+				"text": "Hold [SPACE] to steady breathing or push toward the overpass stairs"
+			},
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "anxious",
+				"style": "internal",
+				"text": "Too many shoppers converging between the fruit cart and book stall... My chest feels tight already. Keep moving—or hold [SPACE] to steady your breathing."
+			}
+		],
+
+		"ch1_bottleneck_peak": [
+			{
+				"type": "set_anxiety",
+				"value": 82,
+				"freeze": false
+			},
+			{
+				"type": "camera_zoom",
+				"node_name": "player",
+				"fov": 21.5,
+				"duration": 0.45
+			},
+			{
+				"type": "screen_shake",
+				"strength": 0.08,
+				"duration": 0.35
+			},
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "anxious",
+				"text": "Okay. Too loud. Way too many elbows. Just get past the fruit cart, turn left by the railing, breathe in for four—why is that guy staring at my shoes?—breathe out for four..."
+			},
+			{
+				"type": "set_anxiety",
+				"value": 94,
+				"freeze": false
+			},
+			{
+				"type": "say",
+				"speaker": "",
+				"portrait": "",
+				"style": "internal",
+				"text": "Heart rate spiking (94%). Hold [SPACE] to breathe, or break through past the iron railing and climb the stone stairs!"
+			},
+			{
+				"type": "camera_reset",
+				"duration": 0.4
+			}
+		],
+
+		"ch1_market_bump_stairs": [
+			{
+				"type": "set_visible",
+				"node_name": "BumpShopper",
+				"visible": true
+			},
+			{
+				"type": "walk_to",
+				"node_name": "BumpShopper",
+				"target_x": 18.0,
+				"speed": 4.2,
+				"wait": true
+			},
+			{
+				"type": "play_sfx",
+				"sfx": "crowd_bump",
+				"volume_db": -1.0
+			},
+			{
+				"type": "screen_shake",
+				"strength": 0.24,
+				"duration": 0.55
+			},
+			{
+				"type": "set_anxiety",
+				"value": 94,
+				"freeze": false
+			},
+			{
+				"type": "set_static",
+				"value": 0.32,
+				"duration": 0.12
+			},
+			{
+				"type": "play_sfx",
+				"sfx": "ear_ring",
+				"volume_db": -4.0
+			},
+			{
+				"type": "stop_music",
+				"fade": 0.35
+			},
+			{
+				"type": "stop_ambient",
+				"bed": "bazaar_crowd",
+				"fade": 0.5
+			},
+			{
+				"type": "camera_zoom",
+				"node_name": "player",
+				"fov": 20.5,
+				"duration": 0.4
+			},
+			{
+				"type": "wait",
+				"duration": 0.55,
+				"hide_box": true
+			},
+			{
+				"type": "walk_to",
+				"node_name": "BumpShopper",
+				"target_x": 15.2,
+				"speed": 3.4,
+				"wait": false
+			},
+			{
+				"type": "set_static",
+				"value": 0.0,
+				"duration": 0.45
+			},
+			{
+				"type": "set_anxiety",
+				"value": 74,
+				"freeze": false
+			},
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "anxious",
+				"style": "internal",
+				"text": "My shoulder slammed straight into a passerby. Ears ringing... Just climb those stone steps up onto the quiet overpass terrace."
+			},
+			{
+				"type": "camera_reset",
+				"duration": 0.5
+			},
+			{
+				"type": "play_ambient",
+				"bed": "crickets",
+				"volume_db": -19.0,
+				"fade": 0.8
+			},
+			{
+				"type": "play_ambient",
+				"bed": "bazaar_crowd",
+				"volume_db": -23.0,
+				"fade": 0.8
+			},
+			{
+				"type": "set_objective",
+				"location": "MARKET OVERPASS",
+				"text": "Climb the stone stairs to the overpass bench"
+			}
+		],
+
+		"ch1_overpass_first_contact": [
+			{
+				"type": "set_objective",
+				"location": "MARKET OVERPASS",
+				"text": "Catch your breath beside the bench"
+			},
+			{
+				"type": "walk_to",
+				"node_name": "player",
+				"target_x": 23.5,
+				"target_z": -0.35,
+				"speed": 3.0,
+				"wait": true
+			},
+			{
+				"type": "face_dir",
+				"node_name": "player",
+				"dir": 1
+			},
+			{
+				"type": "camera_zoom",
+				"target_x": 24.4,
+				"target_y": 1.35,
+				"target_z": -0.2,
+				"fov": 19.5,
+				"duration": 0.7,
+				"wait": false
+			},
+			{
+				"type": "play_sfx",
+				"sfx": "peanut_crunch",
+				"volume_db": -2.0
+			},
+			{
+				"type": "wait",
+				"duration": 0.55,
+				"hide_box": true
+			},
+			{
+				"type": "say",
+				"speaker": "Manali",
+				"portrait": "manali_hd",
+				"mood": "deadpan",
+				"text": "If you're going to pass out, fall to the left. My shoes are new."
+			},
+			{
+				"type": "set_anxiety",
+				"value": 74,
+				"freeze": true
+			},
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "anxious",
+				"text": "W-what? No, I'm not passing out. I'm fine. Totally fine. Just—the market's got zero spatial planning, you know? Like, why put a fruit cart right next to a narrow bottleneck? Who designed this street, a sadist?"
+			},
+			{
+				"type": "face_dir",
+				"node_name": "Manali",
+				"dir": -1
+			},
+			{
+				"type": "wait",
+				"duration": 0.35,
+				"hide_box": true
+			},
+			{
+				"type": "say",
+				"speaker": "Manali",
+				"portrait": "manali_hd",
+				"mood": "deadpan",
+				"text": "You always narrate urban architecture when you're hyperventilating?"
+			},
+			{
+				"type": "choice",
+				"options": [
+					{
+						"text": "Only when someone threatens my shoes.",
+						"flag": "ch1_impression_witty",
+						"set_flag": {
+							"ch1_first_impression": "witty"
+						},
+						"add_relationship": 1,
+						"actions": [
+							{
+								"type": "say",
+								"speaker": "Aadarsh",
+								"portrait": "aadarsh_hd",
+								"mood": "happy",
+								"text": "Only when someone threatens my shoes. Wait—you threatened *your* shoes. You know what I mean."
+							},
+							{
+								"type": "say",
+								"speaker": "Manali",
+								"portrait": "manali_hd",
+								"mood": "soft",
+								"text": "Smooth. Really recovering strong."
+							}
+						]
+					},
+					{
+						"text": "Sorry, I talk a lot when crowds mess with my head.",
+						"flag": "ch1_impression_honest",
+						"set_flag": {
+							"ch1_first_impression": "honest"
+						},
+						"add_relationship": 2,
+						"actions": [
+							{
+								"type": "say",
+								"speaker": "Aadarsh",
+								"portrait": "aadarsh_hd",
+								"mood": "thoughtful",
+								"text": "Sorry. I talk way too much when crowds get loud. My brain just starts firing off random commentary so I don't think about my heart hammering."
+							},
+							{
+								"type": "say",
+								"speaker": "Manali",
+								"portrait": "manali_hd",
+								"mood": "guarded",
+								"text": "Crowds are stupid anyway. Too many people pretending they matter."
+							}
+						]
+					},
+					{
+						"text": "Are you always this warm to strangers, or am I special?",
+						"flag": "ch1_impression_teasing",
+						"set_flag": {
+							"ch1_first_impression": "teasing"
+						},
+						"add_relationship": 1,
+						"actions": [
+							{
+								"type": "say",
+								"speaker": "Aadarsh",
+								"portrait": "aadarsh_hd",
+								"mood": "happy",
+								"text": "Are you always this warm and welcoming to strangers, or did I unlock the VIP package?"
+							},
+							{
+								"type": "say",
+								"speaker": "Manali",
+								"portrait": "manali_hd",
+								"mood": "deadpan",
+								"text": "VIP gets ignored silently. You're getting free advice."
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "set_visible",
+				"node_name": "BystanderPlaid",
+				"visible": true
+			},
+			{
+				"type": "set_visible",
+				"node_name": "BystanderHoodie",
+				"visible": true
+			},
+			{
+				"type": "walk_to",
+				"node_name": "BystanderPlaid",
+				"target_x": 21.8,
+				"speed": 3.0,
+				"wait": false
+			},
+			{
+				"type": "walk_to",
+				"node_name": "BystanderHoodie",
+				"target_x": 22.35,
+				"speed": 3.0,
+				"wait": true
+			},
+			{
+				"type": "face_dir",
+				"node_name": "BystanderPlaid",
+				"dir": 1
+			},
+			{
+				"type": "face_dir",
+				"node_name": "BystanderHoodie",
+				"dir": 1
+			},
+			{
+				"type": "camera_zoom",
+				"target_x": 23.4,
+				"target_y": 1.3,
+				"target_z": 0.0,
+				"fov": 22.5,
+				"duration": 0.5,
+				"wait": false
+			},
+			{
+				"type": "say",
+				"speaker": "Bystander",
+				"portrait": "bystander",
+				"mood": 0,
+				"text": "Bro, look at him clutching the rail like he's on the Titanic..."
+			},
+			{
+				"type": "set_anxiety",
+				"value": 85,
+				"freeze": false
+			},
+			{
+				"type": "face_dir",
+				"node_name": "player",
+				"dir": -1
+			},
+			{
+				"type": "wait",
+				"duration": 0.45,
+				"hide_box": true
+			},
+			{
+				"type": "camera_zoom",
+				"target_x": 23.7,
+				"target_y": 1.45,
+				"target_z": -0.2,
+				"fov": 20.5,
+				"duration": 0.45,
+				"wait": false
+			},
+			{
+				"type": "set_pos",
+				"node_name": "Manali",
+				"x": 25.1,
+				"y": 1.52,
+				"z": -0.55
+			},
+			{
+				"type": "face_dir",
+				"node_name": "Manali",
+				"dir": -1
+			},
+			{
+				"type": "play_anim",
+				"node_name": "Manali",
+				"anim_name": "stand_chaos"
+			},
+			{
+				"type": "wait",
+				"duration": 0.35,
+				"hide_box": true
+			},
+			{
+				"type": "say",
+				"speaker": "Manali",
+				"portrait": "manali_hd",
+				"mood": "chaos",
+				"text": "Excuse me. Are you two certified witnesses? Because if he doesn't sit still for thirty seconds, the government tracking chip in his left molar is going to detonate and take out half this market."
+			},
+			{
+				"type": "wait",
+				"duration": 0.65,
+				"hide_box": true
+			},
+			{
+				"type": "say",
+				"speaker": "Bystander",
+				"portrait": "bystander",
+				"mood": 0,
+				"text": "...Psycho."
+			},
+			{
+				"type": "walk_to",
+				"node_name": "BystanderPlaid",
+				"target_x": 20.6,
+				"speed": 3.8,
+				"wait": false
+			},
+			{
+				"type": "walk_to",
+				"node_name": "BystanderHoodie",
+				"target_x": 20.6,
+				"speed": 3.8,
+				"wait": true
+			},
+			{
+				"type": "set_visible",
+				"node_name": "BystanderPlaid",
+				"visible": false
+			},
+			{
+				"type": "set_visible",
+				"node_name": "BystanderHoodie",
+				"visible": false
+			},
+			{
+				"type": "set_pos",
+				"node_name": "Manali",
+				"x": 25.1,
+				"y": 1.05,
+				"z": -0.35
+			},
+			{
+				"type": "play_anim",
+				"node_name": "Manali",
+				"anim_name": "idle"
+			},
+			{
+				"type": "walk_to",
+				"node_name": "Manali",
+				"target_x": 24.0,
+				"speed": 2.6,
+				"wait": true
+			},
+			{
+				"type": "face_dir",
+				"node_name": "Manali",
+				"dir": -1
+			},
+			{
+				"type": "face_dir",
+				"node_name": "player",
+				"dir": 1
+			},
+			{
+				"type": "play_sfx",
+				"sfx": "peanut_crunch",
+				"volume_db": -2.0
+			},
+			{
+				"type": "add_keepsake",
+				"id": "peanut_gift",
+				"title": "Salted Peanut",
+				"desc": "One single roasted peanut dropped squarely into your palm after the most deadpan hostage threat in market history.",
+				"icon_path": "res://assets/sprites/ui/peanut_icon.png"
+			},
+			{
+				"type": "say",
+				"speaker": "Manali",
+				"portrait": "manali_hd",
+				"mood": "deadpan",
+				"text": "There. Crisis averted. Now stop breathing like a broken exhaust fan."
+			},
+			{
+				"type": "set_anxiety",
+				"value": 0,
+				"freeze": false,
+				"lock_zero": true
+			},
+			{
+				"type": "play_music",
+				"track": "market_guitar_bright",
+				"fade": 0.9,
+				"volume_db": -4.0
+			},
+			{
+				"type": "camera_zoom",
+				"target_x": 24.2,
+				"target_y": 1.35,
+				"target_z": -0.2,
+				"fov": 19.0,
+				"duration": 0.55,
+				"wait": false
+			},
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "happy",
+				"text": "A tracking chip in my *molar*? You didn't even blink! How did you say that with zero facial muscles moving?"
+			},
+			{
+				"type": "walk_to",
+				"node_name": "Manali",
+				"target_x": 25.0,
+				"speed": 2.4,
+				"wait": true
+			},
+			{
+				"type": "face_dir",
+				"node_name": "Manali",
+				"dir": -1
+			},
+			{
+				"type": "say",
+				"speaker": "Manali",
+				"portrait": "manali_hd",
+				"mood": "guarded",
+				"text": "Basic acting. Unlike you, who apparently broadcasts every emotion in 4K."
+			},
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "happy",
+				"text": "Hey, I'm observant, not dramatic! There's a difference. Wait—I'm Aadarsh, by the way."
+			},
+			{
+				"type": "say",
+				"speaker": "Manali",
+				"portrait": "manali_hd",
+				"mood": "deadpan",
+				"text": "Didn't ask."
+			},
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "happy",
+				"text": "And yet you're still sitting here."
+			},
+			{
+				"type": "wait",
+				"duration": 1.0,
+				"hide_box": true
+			},
+			{
+				"type": "say",
+				"speaker": "Manali",
+				"portrait": "manali_hd",
+				"mood": "soft",
+				"text": "...Manali."
+			},
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "happy",
+				"text": "Manali. Nice. So, Manali—do you just hang out on benches rescuing anxious strangers with conspiracy theories, or was today a limited-time event?"
+			},
+			{
+				"type": "say",
+				"speaker": "Manali",
+				"portrait": "manali_hd",
+				"mood": "deadpan",
+				"text": "Limited-time. Don't get used to it."
+			},
+			{
+				"type": "walk_to",
+				"node_name": "Manali",
+				"target_x": 26.2,
+				"speed": 2.8,
+				"wait": true
+			},
+			{
+				"type": "play_anim",
+				"node_name": "Manali",
+				"anim_name": "flick_ticket"
+			},
+			{
+				"type": "wait",
+				"duration": 0.35,
+				"hide_box": true
+			},
+			{
+				"type": "call_node",
+				"node_name": "MarketOverpassRoom",
+				"method": "show_bench_ticket",
+				"args": [true]
+			},
+			{
+				"type": "say",
+				"speaker": "Manali",
+				"portrait": "manali_hd",
+				"mood": "soft",
+				"text": "In case your molar acts up again."
+			},
+			{
+				"type": "walk_to",
+				"node_name": "Manali",
+				"target_x": 27.6,
+				"speed": 3.1,
+				"wait": true
+			},
+			{
+				"type": "set_visible",
+				"node_name": "Manali",
+				"visible": false
+			},
+			{
+				"type": "walk_to",
+				"node_name": "player",
+				"target_x": 24.4,
+				"speed": 2.6,
+				"wait": true
+			},
+			{
+				"type": "call_node",
+				"node_name": "MarketOverpassRoom",
+				"method": "show_bench_ticket",
+				"args": [false]
+			},
+			{
+				"type": "add_keepsake",
+				"id": "torn_bus_ticket",
+				"title": "Torn Bus Ticket",
+				"desc": "A faded purple bus stub. On the back, written in sharp slanted ink: a ten-digit phone number and two words — \"Don't spam.\"",
+				"icon_path": "res://assets/sprites/ui/bus_ticket_icon.png"
+			},
+			{
+				"type": "set_flag",
+				"flag": "ch1_met_manali",
+				"value": true
+			},
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "happy",
+				"style": "internal",
+				"text": "Yeah... I am definitely in trouble."
+			},
+			{
+				"type": "camera_reset",
+				"duration": 0.6
+			},
+			{
+				"type": "set_objective",
+				"location": "MARKET OVERPASS",
+				"text": "Walk right toward the overpass exit stairs"
+			}
+		],
+
+		"ch1_overpass_stairs_blocked": [
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "anxious",
+				"style": "internal",
+				"text": "My lungs are still burning. Catch your breath near the bench first."
+			}
+		],
+
+		"ch1_overpass_stairs_exit": [
+			{
+				"type": "stop_music",
+				"fade": 0.6
+			},
+			{
+				"type": "stop_ambient",
+				"bed": "",
+				"fade": 0.5
+			},
+			{
+				"type": "set_anxiety",
+				"value": 0,
+				"freeze": false,
+				"lock_zero": false
+			},
+			{
+				"type": "change_scene",
+				"scene_path": "res://scenes/rooms3d/ch1_walk_home_3d.tscn",
+				"spawn_id": "default",
+				"title_card": {
+					"title": "9:42 PM",
+					"subtitle": "THE WALK HOME"
+				}
+			}
+		],
+
+		"ch1_walk_home_intro": [
+			{
+				"type": "set_objective",
+				"location": "RESIDENTIAL LANE  ·  9:42 PM",
+				"text": "Walk home toward your apartment gate"
+			},
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "thoughtful",
+				"style": "internal",
+				"text": "Half the streetlamps along this lane have been dead for weeks. Just wet asphalt footsteps, distant dogs, and a dying bulb humming down the block."
+			}
+		],
+
+		"ch1_chemist_shutter": [
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "thoughtful",
+				"style": "internal",
+				"text": "Chemist shutter's already pulled down for the night. Only the blue streetlamp buzzes overhead."
+			}
+		],
+
+		"ch1_night_vans": [
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "thoughtful",
+				"style": "internal",
+				"text": "Two dark cargo vans backed into the unlit cut-through across the asphalt. Something about that narrow gap between them feels oddly still."
+			}
+		],
+
+		"ch1_dead_lamp": [
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "thoughtful",
+				"style": "internal",
+				"text": "Dead streetlamp. Nothing past it except dark compound walls all the way to the corner."
+			}
+		],
+
+		"ch1_gate_blocked": [
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "thoughtful",
+				"style": "internal",
+				"text": "Wait—something stapled onto that wooden utility pole back there caught my eye. Better check it before heading inside."
+			}
+		],
+
+		"ch1_utility_pole_flyer": [
+			{
+				"type": "camera_zoom",
+				"target_x": 18.8,
+				"target_y": 0.45,
+				"target_z": 0.0,
+				"fov": 20.5,
+				"duration": 0.5
+			},
+			{
+				"type": "show_flyer",
+				"image": "res://assets/sprites/ui/flyer_closeup_hd.png",
+				"caption": "MISSING PERSON  ·  LAST SEEN NEAR UNDERPASS — 11:30 PM"
+			},
+			{
+				"type": "set_flag",
+				"flag": "ch1_flyer_inspected",
+				"value": true
+			},
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "thoughtful",
+				"text": "Huh. That's the second one I've seen this week. That's literally two blocks from my house..."
+			},
+			{
+				"type": "call_node",
+				"node_name": "WalkHomeRoom",
+				"method": "trigger_horror_spike",
+				"args": []
+			},
+			{
+				"type": "set_visible",
+				"node_name": "Stalker",
+				"visible": true
+			},
+			{
+				"type": "play_anim",
+				"node_name": "Stalker",
+				"anim_name": "glint"
+			},
+			{
+				"type": "face_dir",
+				"node_name": "player",
+				"dir": -1
+			},
+			{
+				"type": "set_static",
+				"value": 0.28,
+				"duration": 0.35
+			},
+			{
+				"type": "play_sfx",
+				"sfx": "static_crackle",
+				"volume_db": -3.0
+			},
+			{
+				"type": "camera_zoom",
+				"target_x": 17.5,
+				"target_y": 0.4,
+				"target_z": -0.2,
+				"fov": 21.5,
+				"duration": 0.7,
+				"wait": true
+			},
+			{
+				"type": "wait",
+				"duration": 0.55,
+				"hide_box": true
+			},
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "anxious",
+				"text": "...Hello? Anybody there?"
+			},
+			{
+				"type": "audio_silence",
+				"fade": 0.0
+			},
+			{
+				"type": "call_node",
+				"node_name": "WalkHomeRoom",
+				"method": "trigger_lamp_cutout_blackout",
+				"args": []
+			},
+			{
+				"type": "vanish",
+				"node_name": "Stalker",
+				"wait": true
+			},
+			{
+				"type": "wait",
+				"duration": 0.4,
+				"hide_box": true
+			},
+			{
+				"type": "set_static",
+				"value": 0.08,
+				"duration": 0.4
+			},
+			{
+				"type": "wait",
+				"duration": 2.2,
+				"hide_box": true
+			},
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "anxious",
+				"style": "internal",
+				"text": "Great. First a crowd panic, now I'm hallucinating shadows. Go home, Aadarsh. Text Manali. Stop staring at dark alleys."
+			},
+			{
+				"type": "play_anim",
+				"node_name": "player",
+				"anim_name": "phone"
+			},
+			{
+				"type": "call_node",
+				"node_name": "WalkHomeRoom",
+				"method": "activate_phone_glow_and_shadow",
+				"args": [true]
+			},
+			{
+				"type": "wait",
+				"duration": 0.9,
+				"hide_box": true
+			},
+			{
+				"type": "phone_push",
+				"thread_id": "manali",
+				"contact_name": "Manali",
+				"sender": "Aadarsh",
+				"text": "hey. weird question — do you actually reply to texts or was the bus ticket just a prop?",
+				"time": "9:44 PM",
+				"unread": false
+			},
+			{
+				"type": "wait",
+				"duration": 0.7,
+				"hide_box": true
+			},
+			{
+				"type": "call_node",
+				"node_name": "WalkHomeRoom",
+				"method": "activate_phone_glow_and_shadow",
+				"args": [false]
+			},
+			{
+				"type": "play_anim",
+				"node_name": "player",
+				"anim_name": "reset"
+			},
+			{
+				"type": "camera_reset",
+				"duration": 0.65
+			},
+			{
+				"type": "set_static",
+				"value": 0.0,
+				"duration": 0.45
+			},
+			{
+				"type": "set_objective",
+				"location": "RESIDENTIAL LANE  ·  9:44 PM",
+				"text": "Go inside through your apartment gate"
+			}
+		],
+
+		"ch1_utility_pole_repeat": [
+			{
+				"type": "say",
+				"speaker": "Aadarsh",
+				"portrait": "aadarsh_hd",
+				"mood": "anxious",
+				"style": "internal",
+				"text": "Paper edges fluttering against rusted staples. Don't look back between the vans. Just go inside."
+			}
+		],
+
+		"ch1_apartment_gate_end": [
+			{
+				"type": "walk_to",
+				"node_name": "player",
+				"target_x": 24.6,
+				"speed": 3.2,
+				"wait": true
+			},
+			{
+				"type": "stop_ambient",
+				"bed": "",
+				"fade": 0.6
+			},
+			{
+				"type": "set_flag",
+				"flag": "ch1_completed",
+				"value": true
+			},
+			{
+				"type": "change_scene",
+				"scene_path": "res://scenes/rooms/ch1_end_card.tscn",
+				"spawn_id": "default",
+				"title_card": {
+					"title": "END OF CHAPTER 1",
+					"subtitle": "NOISE & QUIET"
+				}
+			}
+		]
+	}
+}
