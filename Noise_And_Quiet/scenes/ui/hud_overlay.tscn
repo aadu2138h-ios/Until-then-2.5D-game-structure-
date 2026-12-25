@@ -92,36 +92,6 @@ text = "Bag (0) [I]"
 layout_mode = 2
 text = "[Esc]"
 
-[node name="AnxietyPanel" type="PanelContainer" parent="HudRoot"]
-visible = false
-layout_mode = 0
-offset_left = 18.0
-offset_top = 46.0
-offset_right = 290.0
-offset_bottom = 104.0
-mouse_filter = 2
-
-[node name="VBox" type="VBoxContainer" parent="HudRoot/AnxietyPanel"]
-layout_mode = 2
-mouse_filter = 2
-theme_override_constants/separation = 5
-
-[node name="AnxietyHeader" type="Label" parent="HudRoot/AnxietyPanel/VBox"]
-layout_mode = 2
-text = "ANXIETY  18%"
-
-[node name="AnxietyBar" type="ProgressBar" parent="HudRoot/AnxietyPanel/VBox"]
-custom_minimum_size = Vector2(0, 8)
-layout_mode = 2
-max_value = 100.0
-value = 18.0
-show_percentage = false
-
-[node name="BreatheHintLbl" type="Label" parent="HudRoot/AnxietyPanel/VBox"]
-visible = false
-layout_mode = 2
-text = "Hold [SPACE] to steady breathing"
-
 [node name="KeepsakeToast" type="PanelContainer" parent="HudRoot"]
 visible = false
 layout_mode = 1

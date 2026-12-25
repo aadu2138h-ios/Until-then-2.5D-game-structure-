@@ -1,7 +1,7 @@
 extends CanvasLayer
 
 ## 1280x720 persistent room HUD: atmosphere vignette, 36px letterbox bars, minimal header & pills,
-## contextual anxiety meter, keepsake toast, modal overlays, and scene fader / title card.
+## keepsake toast, modal overlays, and scene fader / title card.
 
 const SpriteSheetHelper := preload("res://scripts/core/sprite_sheet_helper.gd")
 const UITheme := preload("res://scripts/ui/ui_theme_helper.gd")
@@ -14,11 +14,6 @@ const UITheme := preload("res://scripts/ui/ui_theme_helper.gd")
 @onready var hud_root: Control = $HudRoot
 @onready var location_lbl: Label = $HudRoot/TopLeftBar/LocationLbl
 @onready var objective_lbl: Label = $HudRoot/TopLeftBar/ObjectiveLbl
-
-@onready var anxiety_panel: PanelContainer = $HudRoot/AnxietyPanel
-@onready var anxiety_header: Label = $HudRoot/AnxietyPanel/VBox/AnxietyHeader
-@onready var anxiety_bar: ProgressBar = $HudRoot/AnxietyPanel/VBox/AnxietyBar
-@onready var breathe_hint_lbl: Label = $HudRoot/AnxietyPanel/VBox/BreatheHintLbl
 
 @onready var top_right_row: HBoxContainer = $HudRoot/TopRightRow
 @onready var phone_btn: Button = $HudRoot/TopRightRow/PhoneBtn
@@ -43,10 +38,7 @@ const UITheme := preload("res://scripts/ui/ui_theme_helper.gd")
 @onready var title_card_sub: Label = $SceneFader/TitleCardBox/VBox/TitleSub
 
 var _shader_mat: ShaderMaterial = null
-var _pulse_time: float = 0.0
 var _toast_tween: Tween = null
-var _bar_fill_style: StyleBoxFlat = null
-var _displayed_anxiety: float = 0.0
 
 
 func _ready() -> void:
@@ -59,8 +51,7 @@ func _ready() -> void:
 	_refresh_hud_texts()
 	hud_root.visible = show_gameplay_hud
 	keepsake_toast.visible = false
-	_displayed_anxiety = GameState.anxiety
-	_update_anxiety_visuals()
+	_update_shader_uniforms()
 	_handle_entry_fade_and_title_card()
 
 
@@ -87,24 +78,6 @@ func _apply_styles() -> void:
 	UITheme.style_label(location_lbl, 12, UITheme.COL_TEXT_AMBER)
 	UITheme.style_label(objective_lbl, 12, Color(0.84, 0.85, 0.89, 0.90))
 
-	anxiety_panel.add_theme_stylebox_override(
-		"panel", UITheme.make_panel_style(Color(0.05, 0.06, 0.10, 0.86), UITheme.COL_BORDER_MUTED, 1, 10, 6, 4)
-	)
-	UITheme.style_label(anxiety_header, 12, UITheme.COL_TEXT_MAIN)
-	UITheme.style_label(breathe_hint_lbl, 11, UITheme.COL_TEXT_CRIMSON)
-
-	var bar_bg := StyleBoxFlat.new()
-	bar_bg.bg_color = Color(0.12, 0.13, 0.18, 0.9)
-	bar_bg.border_color = Color(0.28, 0.30, 0.40, 0.9)
-	bar_bg.set_border_width_all(1)
-	bar_bg.set_corner_radius_all(2)
-	anxiety_bar.add_theme_stylebox_override("background", bar_bg)
-
-	_bar_fill_style = StyleBoxFlat.new()
-	_bar_fill_style.bg_color = Color(0.45, 0.72, 0.62, 1.0)
-	_bar_fill_style.set_corner_radius_all(2)
-	anxiety_bar.add_theme_stylebox_override("fill", _bar_fill_style)
-
 	UITheme.apply_button_styles(phone_btn, false, 11, 10, 3)
 	UITheme.apply_button_styles(bag_btn, false, 11, 10, 3)
 	UITheme.apply_button_styles(pause_btn, false, 11, 10, 3)
@@ -125,7 +98,6 @@ func _connect_signals() -> void:
 	pause_btn.pressed.connect(_toggle_pause)
 
 	if GameState:
-		GameState.anxiety_changed.connect(_on_anxiety_changed)
 		GameState.objective_changed.connect(_on_objective_changed)
 		GameState.keepsake_added.connect(_on_keepsake_added)
 		GameState.phone_updated.connect(_on_phone_updated)
@@ -134,82 +106,23 @@ func _connect_signals() -> void:
 		DialogueRunner.dialogue_finished.connect(func(_id): _update_top_buttons_visibility())
 
 
-func _process(delta: float) -> void:
-	_pulse_time += delta
-	_displayed_anxiety = lerpf(_displayed_anxiety, GameState.anxiety, clampf(delta * 8.0, 0.0, 1.0))
+func _process(_delta: float) -> void:
 	_update_shader_uniforms()
-	_update_anxiety_visuals()
 
 
 func _update_shader_uniforms() -> void:
 	if not _shader_mat:
 		return
-	var anx_n: float = clampf(_displayed_anxiety / 100.0, 0.0, 1.0)
-	var stat: float = GameState.static_intensity
-	var pulse: float = 0.0
-	if _displayed_anxiety >= 65.0 and not GameState.anxiety_locked_zero:
-		pulse = 0.10 * (0.5 + 0.5 * sin(_pulse_time * 7.5))
-
-	var vig: float = 0.24 + anx_n * 0.85 + stat * 0.45
-	var crim: float = clampf((_displayed_anxiety - 45.0) / 55.0, 0.0, 1.0) * 0.85 + pulse
-	if GameState.anxiety_locked_zero:
-		crim = 0.0
-	var grain: float = 0.025 + anx_n * 0.04 + stat * 0.09
-	var desat: float = clampf((_displayed_anxiety - 60.0) / 40.0, 0.0, 0.30) + stat * 0.40
+	var stat: float = GameState.static_intensity if GameState else 0.0
+	var vig: float = 0.24 + stat * 0.45
+	var grain: float = 0.025 + stat * 0.09
+	var desat: float = stat * 0.40
 
 	_shader_mat.set_shader_parameter("vignette_strength", vig)
-	_shader_mat.set_shader_parameter("crimson_intensity", crim)
+	_shader_mat.set_shader_parameter("crimson_intensity", 0.0)
 	_shader_mat.set_shader_parameter("grain_amount", grain)
 	_shader_mat.set_shader_parameter("static_amount", stat)
 	_shader_mat.set_shader_parameter("desaturate", desat)
-
-
-func _update_anxiety_visuals() -> void:
-	if not show_gameplay_hud:
-		anxiety_panel.visible = false
-		return
-	var anx: float = GameState.anxiety
-	var frozen: bool = GameState.anxiety_frozen
-	var locked_zero: bool = GameState.anxiety_locked_zero
-
-	var should_show: bool = (anx > 0.5 and not locked_zero) or frozen
-	anxiety_panel.visible = should_show
-	if not should_show:
-		return
-
-	anxiety_bar.value = _displayed_anxiety
-
-	var suffix := ""
-	if locked_zero:
-		suffix = "  [STEADY]"
-	elif frozen:
-		suffix = "  [FROZEN]"
-	anxiety_header.text = "ANXIETY  %d%%%s" % [int(round(anx)), suffix]
-
-	if locked_zero or anx < 35.0:
-		anxiety_panel.modulate.a = 0.72
-		_bar_fill_style.bg_color = Color(0.45, 0.74, 0.64, 1.0)
-	elif anx < 62.0:
-		anxiety_panel.modulate.a = 0.94
-		_bar_fill_style.bg_color = Color(0.92, 0.72, 0.34, 1.0)
-	else:
-		var pulse_a: float = 0.88 + 0.12 * sin(_pulse_time * 8.0)
-		anxiety_panel.modulate.a = pulse_a
-		_bar_fill_style.bg_color = Color(0.90, 0.24, 0.28, 1.0)
-
-	if frozen and not locked_zero:
-		_bar_fill_style.bg_color = Color(0.55, 0.74, 0.88, 1.0)
-
-	var show_breathe: bool = (
-		anx >= 55.0
-		and not frozen
-		and not locked_zero
-		and not DialogueRunner.is_active
-		and not GameState.modal_open
-	)
-	breathe_hint_lbl.visible = show_breathe
-	if show_breathe:
-		breathe_hint_lbl.modulate.a = 0.75 + 0.25 * (0.5 + 0.5 * sin(_pulse_time * 6.0))
 
 
 func _unhandled_input(event: InputEvent) -> void:
@@ -277,10 +190,6 @@ func _toggle_pause() -> void:
 		if inventory_overlay.visible:
 			inventory_overlay.close()
 		pause_overlay.open(false)
-
-
-func _on_anxiety_changed(_val: float, _frozen: bool) -> void:
-	_update_anxiety_visuals()
 
 
 func _on_objective_changed(_loc: String, _obj: String) -> void:

@@ -7,17 +7,15 @@ const UITheme := preload("res://scripts/ui/ui_theme_helper.gd")
 @onready var left_btn: Button = $LeftBtn
 @onready var right_btn: Button = $RightBtn
 @onready var interact_btn: Button = $InteractBtn
-@onready var breathe_btn: Button = $BreatheBtn
 
 
 func _ready() -> void:
-	for btn in [left_btn, right_btn, interact_btn, breathe_btn]:
+	for btn in [left_btn, right_btn, interact_btn]:
 		UITheme.apply_button_styles(btn, btn == interact_btn, 15, 12, 8)
 		btn.modulate.a = 0.80
 
 	_bind_hold_action(left_btn, "move_left")
 	_bind_hold_action(right_btn, "move_right")
-	_bind_hold_action(breathe_btn, "hold_breathe")
 	interact_btn.pressed.connect(func():
 		Input.action_press("interact")
 		get_tree().create_timer(0.06).timeout.connect(func(): Input.action_release("interact"))

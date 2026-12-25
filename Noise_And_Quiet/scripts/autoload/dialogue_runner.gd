@@ -379,17 +379,9 @@ func _execute_step(step: Dictionary, exec_id: int) -> bool:
 			return exec_id == _execution_id
 
 		"set_anxiety":
-			if step.has("value"):
-				var lock_zero: bool = bool(step.get("lock_zero", false))
-				GameState.set_anxiety(float(step["value"]), lock_zero)
-			elif step.has("lock_zero"):
-				GameState.lock_anxiety_zero(bool(step["lock_zero"]))
-			if step.has("freeze"):
-				GameState.freeze_anxiety(bool(step["freeze"]))
 			return true
 
 		"add_anxiety":
-			GameState.add_anxiety(float(step.get("delta", 0.0)))
 			return true
 
 		"set_static":

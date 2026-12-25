@@ -1,6 +1,6 @@
 extends Node
 
-## Procedural lo-fi music, ambient beds, dynamic anxiety warping, and SFX synthesizer.
+## Procedural lo-fi music, ambient beds, and SFX synthesizer.
 
 const MIX_RATE: int = 22050
 const TWO_PI: float = TAU
@@ -17,8 +17,6 @@ var _sfx_streams: Dictionary = {}
 var current_music_name: String = ""
 var _base_music_db: float = -4.0
 var _silenced: bool = false
-var _heartbeat_timer: float = 0.0
-var _guitar_wobble_phase: float = 0.0
 var _rng := RandomNumberGenerator.new()
 
 
@@ -79,44 +77,6 @@ func _set_bus_db(bus_name: String, db: float) -> void:
 	if idx >= 0:
 		AudioServer.set_bus_volume_db(idx, db)
 		AudioServer.set_bus_mute(idx, db <= -39.5)
-
-
-func _process(delta: float) -> void:
-	if _silenced or not GameState:
-		return
-
-	var anx: float = GameState.anxiety
-
-	# Dynamic pitch & wobble warp on warm lo-fi guitar as public anxiety climbs.
-	if _music_player.playing and current_music_name in ["market_guitar", "market_guitar_bright"]:
-		var target_pitch: float = 1.0
-		if current_music_name == "market_guitar_bright":
-			target_pitch = 1.02
-		elif anx > 35.0:
-			var t: float = clampf((anx - 35.0) / 65.0, 0.0, 1.0)
-			target_pitch = lerpf(1.0, 0.74, t)
-			_guitar_wobble_phase += delta * lerpf(1.5, 5.5, t)
-			target_pitch += sin(_guitar_wobble_phase) * 0.015 * t
-		_music_player.pitch_scale = lerpf(_music_player.pitch_scale, target_pitch, clampf(delta * 4.5, 0.0, 1.0))
-
-	# Bazaar crowd hum swells and sharpens when anxiety rises.
-	var crowd_player: AudioStreamPlayer = _ambient_players.get("bazaar_crowd")
-	if crowd_player and crowd_player.playing:
-		var crowd_t: float = clampf((anx - 30.0) / 70.0, 0.0, 1.0)
-		crowd_player.pitch_scale = lerpf(0.95, 1.18, crowd_t)
-
-	# Dynamic anxiety heartbeat above 55% (skipped when frozen at low or locked at 0).
-	if anx >= 55.0 and not GameState.anxiety_locked_zero and not GameState.anxiety_frozen:
-		var t_hb: float = clampf((anx - 55.0) / 45.0, 0.0, 1.0)
-		var bpm: float = lerpf(72.0, 148.0, t_hb)
-		var interval: float = 60.0 / bpm
-		_heartbeat_timer += delta
-		if _heartbeat_timer >= interval:
-			_heartbeat_timer = 0.0
-			var vol_db: float = lerpf(-14.0, -2.5, t_hb)
-			play_sfx("heartbeat", 0.0, vol_db)
-	else:
-		_heartbeat_timer = 0.0
 
 
 func play_music(track_name: String, fade_sec: float = 0.6, volume_db: float = -4.0) -> void:

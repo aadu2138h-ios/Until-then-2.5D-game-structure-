@@ -1,6 +1,6 @@
 extends Node
 
-## Global persistent state, flags, anxiety meter, keepsakes, phone threads, and save/load manager.
+## Global persistent state, flags, keepsakes, phone threads, and save/load manager.
 
 signal anxiety_changed(new_value: float, is_frozen: bool)
 signal static_changed(new_value: float)
@@ -25,7 +25,7 @@ var pending_title_card: Dictionary = {}
 var story_flags: Dictionary = {}
 var keepsakes: Array = []
 
-var anxiety: float = 18.0
+var anxiety: float = 0.0
 var anxiety_frozen: bool = false
 var anxiety_locked_zero: bool = false
 
@@ -63,7 +63,7 @@ func reset_new_game() -> void:
 	pending_title_card = {}
 	story_flags.clear()
 	keepsakes.clear()
-	anxiety = 18.0
+	anxiety = 0.0
 	anxiety_frozen = false
 	anxiety_locked_zero = false
 	camera_shake_strength = 0.0
@@ -148,36 +148,21 @@ func has_keepsake(id: String) -> bool:
 	return false
 
 
-func set_anxiety(val: float, lock_zero: bool = false) -> void:
-	if lock_zero:
-		anxiety_locked_zero = true
-		anxiety = 0.0
-	else:
-		if val > 0.0:
-			anxiety_locked_zero = false
-		anxiety = clampf(val, 0.0, 100.0)
-	anxiety_changed.emit(anxiety, anxiety_frozen)
+func set_anxiety(_val: float = 0.0, _lock_zero: bool = false) -> void:
+	anxiety = 0.0
 
 
-func add_anxiety(delta: float) -> void:
-	if anxiety_frozen or anxiety_locked_zero:
-		return
-	var next_val: float = clampf(anxiety + delta, 0.0, 100.0)
-	if not is_equal_approx(next_val, anxiety):
-		anxiety = next_val
-		anxiety_changed.emit(anxiety, anxiety_frozen)
+func add_anxiety(_delta: float = 0.0) -> void:
+	anxiety = 0.0
 
 
-func freeze_anxiety(frozen: bool) -> void:
-	anxiety_frozen = frozen
-	anxiety_changed.emit(anxiety, anxiety_frozen)
+func freeze_anxiety(_frozen: bool = false) -> void:
+	anxiety_frozen = false
 
 
-func lock_anxiety_zero(locked: bool) -> void:
-	anxiety_locked_zero = locked
-	if locked:
-		anxiety = 0.0
-	anxiety_changed.emit(anxiety, anxiety_frozen)
+func lock_anxiety_zero(_locked: bool = false) -> void:
+	anxiety = 0.0
+	anxiety_locked_zero = false
 
 
 func set_static_intensity(val: float) -> void:
@@ -379,9 +364,9 @@ func load_slot(slot: int, change_scene_now: bool = true) -> bool:
 	var keepsakes_val: Variant = data.get("keepsakes", [])
 	keepsakes = keepsakes_val.duplicate(true) if keepsakes_val is Array else []
 
-	anxiety = clampf(float(data.get("anxiety", 0.0)), 0.0, 100.0)
-	anxiety_frozen = bool(data.get("anxiety_frozen", false))
-	anxiety_locked_zero = bool(data.get("anxiety_locked_zero", false))
+	anxiety = 0.0
+	anxiety_frozen = false
+	anxiety_locked_zero = false
 	static_intensity = clampf(float(data.get("static_intensity", 0.0)), 0.0, 1.0)
 	camera_shake_strength = 0.0
 	modal_open = false
